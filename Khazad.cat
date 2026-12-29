@@ -1,0 +1,396 @@
+<?xml version='1.0' encoding='utf-8'?>
+<catalogue id="849f-8102-f2c8-6cba" name="Khazâd" revision="1" battleScribeVersion="2.03" gameSystemId="6e44-54cf-a3e9-0c43" gameSystemRevision="1" library="false" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <selectionEntries>
+    <selectionEntry id="688d-b64c-fec7-2508" name="Commander (1d6+2)" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="d5bd-bcfb-645c-475a" name="Commander (1d6+2)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6+2</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">1</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">3d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">6</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="a37a-6d26-009c-5836" name="Commander" targetId="3785-08b2-e8a0-fffb" primary="true" hidden="false" />
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="75bf-9c42-0888-be82" name="Formation" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="d3dd-c582-d28b-6f4f" type="max" field="selections" scope="parent" value="1" shared="false" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <entryLinks>
+            <entryLink id="20d5-1426-9268-7e76" name="Formed" targetId="6e01-f9f1-bab0-5a1f" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="1418-cff4-2446-7281" name="Hill walkers" targetId="391e-60b2-c33a-2e63" type="selectionEntry" hidden="false" collective="false" import="true" />
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="a36c-dde1-86ed-f7e7" name="Fierce" targetId="7d46-dfc9-6c2c-75be" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="983a-e432-4aac-4e51" name="Powerful" targetId="9e0f-d311-9bc3-85d7" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="12e6-5e8b-fdb9-86cd" name="Resolute" targetId="9498-bea1-424b-6dc4" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="d898-3cfb-2e87-5cbd" name="Shieldwall" targetId="54a5-f7c8-12c7-78ac" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="117" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="eb4d-eb95-e7a2-54fd" name="Commander (1d6+1)" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="28d1-69d4-d9b5-2d7b" name="Commander (1d6+1)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6+1</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">1</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">3d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">6</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="5109-09de-4dfd-2996" name="Commander" targetId="3785-08b2-e8a0-fffb" primary="true" hidden="false" />
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="8a95-7039-e906-eaf3" name="Formation" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="c085-b0cd-9813-6f86" type="max" field="selections" scope="parent" value="1" shared="false" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <entryLinks>
+            <entryLink id="0e00-60b5-0ae6-0a57" name="Formed" targetId="6e01-f9f1-bab0-5a1f" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="379a-5889-03f0-dc13" name="Hill walkers" targetId="391e-60b2-c33a-2e63" type="selectionEntry" hidden="false" collective="false" import="true" />
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="5fdd-48d1-a8e3-ef4e" name="Fierce" targetId="7d46-dfc9-6c2c-75be" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="cdac-da00-11c7-9feb" name="Powerful" targetId="9e0f-d311-9bc3-85d7" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="6176-27a6-ed71-c0ef" name="Resolute" targetId="9498-bea1-424b-6dc4" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="5321-2b88-74e5-8ab0" name="Shieldwall" targetId="54a5-f7c8-12c7-78ac" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="106" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="8a9c-b13d-77a2-a0a8" name="Commander (1d6)" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="aa9e-75a1-c9f8-7da0" name="Commander (1d6)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">1</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">3d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">6</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="51b0-d7d4-b864-e94a" name="Commander" targetId="3785-08b2-e8a0-fffb" primary="true" hidden="false" />
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="c845-0942-885f-3811" name="Formation" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="4478-e263-0692-999d" type="max" field="selections" scope="parent" value="1" shared="false" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <entryLinks>
+            <entryLink id="6353-5d37-da81-b2ba" name="Formed" targetId="6e01-f9f1-bab0-5a1f" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="5401-cadb-347c-5801" name="Hill walkers" targetId="391e-60b2-c33a-2e63" type="selectionEntry" hidden="false" collective="false" import="true" />
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="1f77-7b11-25e0-85d6" name="Fierce" targetId="7d46-dfc9-6c2c-75be" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="74df-168b-646f-daa8" name="Powerful" targetId="9e0f-d311-9bc3-85d7" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="8513-ada2-f372-40f4" name="Resolute" targetId="9498-bea1-424b-6dc4" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="d070-1e8c-9f23-42b2" name="Shieldwall" targetId="54a5-f7c8-12c7-78ac" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="95" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="8ea6-e317-b639-355b" name="Wizard" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="76ad-776d-45b1-88ff" name="Wizard" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6-1</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Magic</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="18b1-c1c7-302a-e7d3" name="Magic User" targetId="9dd3-ddfe-630b-65c6" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="68" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="5517-339a-cd6c-cccc" name="Warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="83c3-eb07-7c9b-1765" name="Warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">1</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">3d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="afc4-0993-457f-9bdf" name="Core Units" targetId="fd78-7310-aaf1-d819" primary="true" hidden="false" />
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="4c21-772d-26e6-c197" name="Formation" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="2571-8411-ecc6-f985" type="max" field="selections" scope="parent" value="1" shared="false" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <entryLinks>
+            <entryLink id="254f-81aa-9512-724c" name="Formed" targetId="6e01-f9f1-bab0-5a1f" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="6c65-bca4-360b-265d" name="Hill walkers" targetId="391e-60b2-c33a-2e63" type="selectionEntry" hidden="false" collective="false" import="true" />
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="d070-2fb5-9303-e82a" name="Fierce" targetId="7d46-dfc9-6c2c-75be" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="4394-cecc-115c-ceca" name="Powerful" targetId="9e0f-d311-9bc3-85d7" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="d185-9b7d-4db3-c8c6" name="Resolute" targetId="9498-bea1-424b-6dc4" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="eeb8-0295-6f53-f3bb" name="Shieldwall" targetId="54a5-f7c8-12c7-78ac" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="9839-916f-a94e-db75" name="Hero" targetId="608f-ab52-dc86-3b65" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="41" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="611e-da37-16c8-c384" name="Archers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="4aff-3942-9b7a-3cbf" name="Archers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">3</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="512f-aaf8-38cd-b6a6" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="a738-12c3-f638-3950" name="Formation" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="c3b3-8d6e-4399-8bc2" type="max" field="selections" scope="parent" value="1" shared="false" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <entryLinks>
+            <entryLink id="44a6-f69a-ee9c-7c62" name="Formed" targetId="6e01-f9f1-bab0-5a1f" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="d48c-6bb8-840f-a200" name="Hill walkers" targetId="391e-60b2-c33a-2e63" type="selectionEntry" hidden="false" collective="false" import="true" />
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="36" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="4a3b-e224-5e7c-3a9e" name="Elite warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="3ab6-9d18-ba4c-3101" name="Elite warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">1d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">1</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">4d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">4d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">5</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="a4de-5adf-423b-85de" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="ad1d-8aeb-31de-7552" name="Formation" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="b438-8c8e-474c-f6c0" type="max" field="selections" scope="parent" value="1" shared="false" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <entryLinks>
+            <entryLink id="ae33-3d65-01b6-2a46" name="Formed" targetId="6e01-f9f1-bab0-5a1f" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="6658-70e5-08cd-a859" name="Hill walkers" targetId="391e-60b2-c33a-2e63" type="selectionEntry" hidden="false" collective="false" import="true" />
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="15b4-063e-5330-d028" name="Fear" targetId="4aa9-1b1b-a357-90dc" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="ba3d-6b1d-1321-cf83" name="Fierce" targetId="7d46-dfc9-6c2c-75be" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="ae11-a2bc-958c-0d1d" name="Powerful" targetId="9e0f-d311-9bc3-85d7" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="c661-2a9c-7b2a-b20c" name="Resolute" targetId="9498-bea1-424b-6dc4" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="6b09-e617-4546-7ad9" name="Shieldwall" targetId="54a5-f7c8-12c7-78ac" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="abe8-6073-c770-2cb8" name="Hero" targetId="608f-ab52-dc86-3b65" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="65" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="fd28-09ba-ba25-9c35" name="Heavy warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="3eed-f5e8-6042-2ffe" name="Heavy warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">1d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">1</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">3d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">4d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="2b79-77f4-da54-b9b6" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="4eb9-eb0f-cee3-95bc" name="Formation" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="083a-9765-3159-0b63" type="max" field="selections" scope="parent" value="1" shared="false" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <entryLinks>
+            <entryLink id="6315-d5a8-85b7-2a19" name="Formed" targetId="6e01-f9f1-bab0-5a1f" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="f016-1bd0-7999-dd71" name="Hill walkers" targetId="391e-60b2-c33a-2e63" type="selectionEntry" hidden="false" collective="false" import="true" />
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="f106-8a11-dd5e-60bc" name="Fierce" targetId="7d46-dfc9-6c2c-75be" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="79eb-5f8c-2ca0-e077" name="Powerful" targetId="9e0f-d311-9bc3-85d7" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="9765-c20e-977d-9cc4" name="Resolute" targetId="9498-bea1-424b-6dc4" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="bbc1-0c3b-9b0a-004b" name="Shieldwall" targetId="54a5-f7c8-12c7-78ac" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="6e8a-e18e-dbb2-d66e" name="Hero" targetId="608f-ab52-dc86-3b65" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="55" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="5a9a-3cf9-4e21-2801" name="Scouts on ponies" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="3e15-5f33-e927-3467" name="Scouts on ponies" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Skirmish</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="5549-19fe-00e2-4d4e" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="26" />
+      </costs>
+    </selectionEntry>
+  </selectionEntries>
+  <sharedSelectionEntries>
+    <selectionEntry id="6e01-f9f1-bab0-5a1f" name="Formed" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="4dd9-f66a-291e-bc24" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="391e-60b2-c33a-2e63" name="Hill walkers" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="67a6-b5e5-3a34-276b" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="7d46-dfc9-6c2c-75be" name="Fierce" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="fd7a-8003-7cd2-9409" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="9e0f-d311-9bc3-85d7" name="Powerful" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="9871-5442-c558-fe68" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="9498-bea1-424b-6dc4" name="Resolute" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="bbb0-dbe2-e654-f052" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="54a5-f7c8-12c7-78ac" name="Shieldwall" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="71d9-90a6-1713-fe97" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="4aa9-1b1b-a357-90dc" name="Fear" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="9966-f2a5-9019-f106" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="10" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="608f-ab52-dc86-3b65" name="Hero" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="6b75-5804-e4b3-4f72" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+        <constraint id="b9fc-2ed2-0f6b-de66" type="max" field="selections" scope="roster" value="1" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="true" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="10" />
+      </costs>
+    </selectionEntry>
+  </sharedSelectionEntries>
+</catalogue>
