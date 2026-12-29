@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="bb98-ac9e-6161-bb5a" name="Hill Dwarves" revision="2" battleScribeVersion="2.03" gameSystemId="6e44-54cf-a3e9-0c43" gameSystemRevision="2" library="false">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="bb98-ac9e-6161-bb5a" name="Hill Dwarves" revision="3" battleScribeVersion="2.03" gameSystemId="6e44-54cf-a3e9-0c43" gameSystemRevision="2" library="false">
   <selectionEntries>
     <selectionEntry id="ee4b-c39f-d44e-4434" name="General (1d6+2)" type="unit" hidden="false" collective="false" import="true">
       <profiles>
@@ -140,6 +140,14 @@
       <costs>
         <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="64" />
       </costs>
+      <infoLinks>
+        <infoLink id="a5f1-be4e-a2ad-5eb8" name="Storm of Stones (1 MP)" hidden="false" type="rule" targetId="4fc2-8ae3-ad09-5270" />
+        <infoLink id="11ef-f24d-ff20-50ef" name="Ancestral Paths (2 MP)" hidden="false" type="rule" targetId="a109-42cd-7edd-5f1a" />
+        <infoLink id="28ab-f21f-4c03-5bb1" name="Anvil of Fate (3 MP)" hidden="false" type="rule" targetId="aba1-452d-c569-5ca3" />
+        <infoLink id="54b9-4659-4c5f-5e1d" name="Granite Aspect (4 MP)" hidden="false" type="rule" targetId="7431-f349-e4cf-51eb" />
+        <infoLink id="dd7f-363b-ce1c-5b3a" name="Spirit of the Stone Guardians (5 MP)" hidden="false" type="rule" targetId="a091-e2b0-8d60-5576" />
+        <infoLink id="ffba-c0d3-2a2f-5962" name="Earthquake (6 MP)" hidden="false" type="rule" targetId="6f5f-b342-9ab0-5054" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="7e90-bb20-5b9f-56db" name="Spell-crafter (1d6-1)" type="unit" hidden="false" collective="false" import="true">
       <profiles>
@@ -166,6 +174,14 @@
       <costs>
         <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="60" />
       </costs>
+      <infoLinks>
+        <infoLink id="3800-b5ce-b8f6-57e8" name="Storm of Stones (1 MP)" hidden="false" type="rule" targetId="4fc2-8ae3-ad09-5270" />
+        <infoLink id="f79e-ce04-1cd9-57bd" name="Ancestral Paths (2 MP)" hidden="false" type="rule" targetId="a109-42cd-7edd-5f1a" />
+        <infoLink id="4cb3-eb20-c19b-5475" name="Anvil of Fate (3 MP)" hidden="false" type="rule" targetId="aba1-452d-c569-5ca3" />
+        <infoLink id="fa7c-9e5a-38c7-5d0a" name="Granite Aspect (4 MP)" hidden="false" type="rule" targetId="7431-f349-e4cf-51eb" />
+        <infoLink id="ca46-ed14-6b71-583c" name="Spirit of the Stone Guardians (5 MP)" hidden="false" type="rule" targetId="a091-e2b0-8d60-5576" />
+        <infoLink id="d5b9-98bc-0b43-5de4" name="Earthquake (6 MP)" hidden="false" type="rule" targetId="6f5f-b342-9ab0-5054" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="7443-0167-ce4c-4ecf" name="Archers" type="unit" hidden="false" collective="false" import="true">
       <profiles>
@@ -505,4 +521,24 @@
       </costs>
     </selectionEntry>
   </sharedSelectionEntries>
+  <sharedRules>
+    <rule id="4fc2-8ae3-ad09-5270" name="Storm of Stones (1 MP)" hidden="false">
+      <description>Casting cost: 1 MP. Shooting phase. The spell-crafter unit gains a shooting attack (Shooting 1d6, Range 2) for this shooting phase. This shooting attack can be modified by spending further magic points as follows: +1MP gives Shooting +1d6, +1MP gives Range +1, +1MP gives the powerful special ability.</description>
+    </rule>
+    <rule id="a109-42cd-7edd-5f1a" name="Ancestral Paths (2 MP)" hidden="false">
+      <description>Casting cost: 2 MP. Movement phase. Choose the spell-crafter unit or a friendly unit within 2BW of the spell-crafter unit. The unit chosen gains the hill walkers special ability this turn.</description>
+    </rule>
+    <rule id="aba1-452d-c569-5ca3" name="Anvil of Fate (3 MP)" hidden="false">
+      <description>Casting cost: 3 MP. Initiative phase. The enemy commander unit immediately loses one command point, or the friendly commander unit immediately gains one command point; or the enemy magic user immediately loses one magic point.</description>
+    </rule>
+    <rule id="7431-f349-e4cf-51eb" name="Granite Aspect (4 MP)" hidden="false">
+      <description>Casting cost: 4 MP. Initiative phase. Choose any number of friendly units within 3BW of the spell-crafter unit. Any chosen unit gains Protection +1d6 and the resolute special ability this turn, provided it does not make a basic move, restricted move, or charge move.</description>
+    </rule>
+    <rule id="a091-e2b0-8d60-5576" name="Spirit of the Stone Guardians (5 MP)" hidden="false">
+      <description>Casting cost: 5 MP. Initiative phase. All friendly units within 3BW of the spell-crafter unit gain Protection +1d6 and the hill walkers and powerful special abilities this turn. They may also gain the fear special ability this turn, but if so the spell-crafter unit takes 2 automatic hits.</description>
+    </rule>
+    <rule id="6f5f-b342-9ab0-5054" name="Earthquake (6 MP)" hidden="false">
+      <description>Casting cost: 6 MP. Initiative phase. The spell-crafter unit and all friendly and enemy units within 4BW of the spell-crafter unit suffer Motivation -1d6 and 1 automatic hit this turn; or place one small crevice terrain piece on the battlefield. This is placed according to the usual rules on placing terrain at the start of a battle (see placing terrain). Friendly and enemy units count as ‘existing terrain’ for the placement of this crevice. The crevice remains for the rest of the battle, or until the spell-crafter unit casts this spell again to place another crevice, in which case the previous crevice is removed (it closes up).</description>
+    </rule>
+  </sharedRules>
 </catalogue>

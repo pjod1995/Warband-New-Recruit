@@ -1,4 +1,4 @@
-# Dwarven Armies — New Recruit data (v1.1)
+# Dwarven Armies — New Recruit data (v1.2)
 
 An independent game system with a unique system ID and two independent, non-library catalogues. It has no dependencies on any other data repository.
 
@@ -34,6 +34,12 @@ Each army has four categories:
 - Optional Units: no more than 200 points.
 
 The selected upgrades add their indicated costs to the owning unit; spending limits include those upgrades. Hero (+10 pts) can be selected once in the roster on an eligible unit. Formed (free) and Hill walkers (+5 pts) are mutually exclusive where available as a choice, but neither is compulsory. All optional upgrade selections are limited to one per unit. The Hill Dwarf Archer's free Powerful with Slow shot is one paired option.
+
+## Magic spells
+
+Both armies’ magic users automatically receive their six faction-specific spells as reference rules. Each spell includes the casting cost in Magic Points (MP), casting phase, and complete effect from the supplied army-list pages. The Khazâd Wizard knows Stone Storm, Mountain Wandering, Children of the Iron Hills, Tunnels Under the Mountain, Avalanche, and Aulë’s Bastion. Both Hill Dwarf Spell-crafter variants know Storm of Stones, Ancestral Paths, Anvil of Fate, Granite Aspect, Spirit of the Stone Guardians, and Earthquake.
+
+Spells are not paid roster upgrades and do not affect army points. MP are spent during play, not in the army builder.
 
 ## Source interpretation
 
