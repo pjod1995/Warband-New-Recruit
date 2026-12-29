@@ -1,9 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalogue id="849f-8102-f2c8-6cba" name="Khazâd" revision="4" battleScribeVersion="2.03" gameSystemId="6e44-54cf-a3e9-0c43" gameSystemRevision="3" library="false" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue id="849f-8102-f2c8-6cba" name="Khazâd" revision="5" battleScribeVersion="2.03" gameSystemId="6e44-54cf-a3e9-0c43" gameSystemRevision="3" library="false" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <publications>
+    <publication id="5520-5158-2a2f-5b15" name="Warband: Armies of the War of the Ring (2016)" publisher="Stephen Hardy" publicationDate="2016" />
+  </publications>
   <selectionEntries>
     <selectionEntry id="688d-b64c-fec7-2508" name="Commander (1d6+2)" type="unit" hidden="false" collective="false" import="true">
       <profiles>
-        <profile id="d5bd-bcfb-645c-475a" name="Commander (1d6+2)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit">
+        <profile id="d5bd-bcfb-645c-475a" name="Commander (1d6+2)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="5520-5158-2a2f-5b15" page="18">
           <characteristics>
             <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6+2</characteristic>
             <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
@@ -43,7 +46,7 @@
     </selectionEntry>
     <selectionEntry id="eb4d-eb95-e7a2-54fd" name="Commander (1d6+1)" type="unit" hidden="false" collective="false" import="true">
       <profiles>
-        <profile id="28d1-69d4-d9b5-2d7b" name="Commander (1d6+1)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit">
+        <profile id="28d1-69d4-d9b5-2d7b" name="Commander (1d6+1)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="5520-5158-2a2f-5b15" page="18">
           <characteristics>
             <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6+1</characteristic>
             <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
@@ -83,7 +86,7 @@
     </selectionEntry>
     <selectionEntry id="8a9c-b13d-77a2-a0a8" name="Commander (1d6)" type="unit" hidden="false" collective="false" import="true">
       <profiles>
-        <profile id="aa9e-75a1-c9f8-7da0" name="Commander (1d6)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit">
+        <profile id="aa9e-75a1-c9f8-7da0" name="Commander (1d6)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="5520-5158-2a2f-5b15" page="18">
           <characteristics>
             <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6</characteristic>
             <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
@@ -123,7 +126,7 @@
     </selectionEntry>
     <selectionEntry id="8ea6-e317-b639-355b" name="Wizard" type="unit" hidden="false" collective="false" import="true">
       <profiles>
-        <profile id="76ad-776d-45b1-88ff" name="Wizard" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit">
+        <profile id="76ad-776d-45b1-88ff" name="Wizard" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="5520-5158-2a2f-5b15" page="18">
           <characteristics>
             <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6-1</characteristic>
             <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
@@ -155,7 +158,7 @@
     </selectionEntry>
     <selectionEntry id="5517-339a-cd6c-cccc" name="Warriors" type="unit" hidden="false" collective="false" import="true">
       <profiles>
-        <profile id="83c3-eb07-7c9b-1765" name="Warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit">
+        <profile id="83c3-eb07-7c9b-1765" name="Warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="5520-5158-2a2f-5b15" page="18">
           <characteristics>
             <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
             <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
@@ -196,7 +199,7 @@
     </selectionEntry>
     <selectionEntry id="611e-da37-16c8-c384" name="Archers" type="unit" hidden="false" collective="false" import="true">
       <profiles>
-        <profile id="4aff-3942-9b7a-3cbf" name="Archers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit">
+        <profile id="4aff-3942-9b7a-3cbf" name="Archers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="5520-5158-2a2f-5b15" page="18">
           <characteristics>
             <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
             <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
@@ -230,7 +233,7 @@
     </selectionEntry>
     <selectionEntry id="4a3b-e224-5e7c-3a9e" name="Elite warriors" type="unit" hidden="false" collective="false" import="true">
       <profiles>
-        <profile id="3ab6-9d18-ba4c-3101" name="Elite warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit">
+        <profile id="3ab6-9d18-ba4c-3101" name="Elite warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="5520-5158-2a2f-5b15" page="18">
           <characteristics>
             <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
             <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">1d6</characteristic>
@@ -272,7 +275,7 @@
     </selectionEntry>
     <selectionEntry id="fd28-09ba-ba25-9c35" name="Heavy warriors" type="unit" hidden="false" collective="false" import="true">
       <profiles>
-        <profile id="3eed-f5e8-6042-2ffe" name="Heavy warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit">
+        <profile id="3eed-f5e8-6042-2ffe" name="Heavy warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="5520-5158-2a2f-5b15" page="18">
           <characteristics>
             <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
             <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">1d6</characteristic>
@@ -313,7 +316,7 @@
     </selectionEntry>
     <selectionEntry id="5a9a-3cf9-4e21-2801" name="Scouts on ponies" type="unit" hidden="false" collective="false" import="true">
       <profiles>
-        <profile id="3e15-5f33-e927-3467" name="Scouts on ponies" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit">
+        <profile id="3e15-5f33-e927-3467" name="Scouts on ponies" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="5520-5158-2a2f-5b15" page="18">
           <characteristics>
             <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
             <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
@@ -430,22 +433,22 @@
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedRules>
-    <rule id="8890-c5e6-889e-5461" name="Stone Storm (1 MP)" hidden="false">
-      <description>Casting cost: 1 MP. Shooting phase. The wizard unit gains a shooting attack (SH 1d6, RA 2) for this shooting phase. This shooting attack can be modified by spending further magic points as follows: +1MP gives Shooting +1d6, +1MP gives Range +1, +1MP gives the powerful special ability.</description>
+    <rule id="8890-c5e6-889e-5461" name="Stone Storm (1 MP)" hidden="false" publicationId="5520-5158-2a2f-5b15" page="18">
+      <description>Casting cost: 1 MP. Shooting phase. The wizard unit gains a shooting attack (SH 1d6, RA 2) for this shooting phase. This shooting attack can be modified by spending further magic points as follows: +1MP give Shooting +1d6, +1MP gives Range +1, +1MP gives the powerful special ability.</description>
     </rule>
-    <rule id="17a3-edf5-1f45-5c44" name="Mountain Wandering (2 MP)" hidden="false">
+    <rule id="17a3-edf5-1f45-5c44" name="Mountain Wandering (2 MP)" hidden="false" publicationId="5520-5158-2a2f-5b15" page="18">
       <description>Casting cost: 2 MP. Movement phase. Choose a friendly unit with hill walkers within 2BW of the wizard unit. The unit chosen gains Motivation +1d6, or Motivation +2d6 if it is within any hill or wooded hill terrain.</description>
     </rule>
-    <rule id="4734-a1aa-0746-5eb0" name="Children of the Iron Hills (3 MP)" hidden="false">
+    <rule id="4734-a1aa-0746-5eb0" name="Children of the Iron Hills (3 MP)" hidden="false" publicationId="5520-5158-2a2f-5b15" page="18">
       <description>Casting cost: 3 MP. Movement phase. Choose the wizard unit or any friendly unit. That unit does not suffer Motivation -1d6 if there are no friendly units within 2BW, or Protection -1d6 if there are no friendly units within 2BW of the unit this turn.</description>
     </rule>
-    <rule id="e880-c2c9-76f6-5294" name="Tunnels Under the Mountain (4 MP)" hidden="false">
+    <rule id="e880-c2c9-76f6-5294" name="Tunnels Under the Mountain (4 MP)" hidden="false" publicationId="5520-5158-2a2f-5b15" page="19">
       <description>Casting cost: 4 MP. Movement phase. Choose one friendly unit within 2BW of the wizard unit that is within any hill or wooded hill terrain, and is not locked in melee. That unit makes an immediate motivated: basic move with an unlimited distance to any other position within any hill or wooded hill terrain.</description>
     </rule>
-    <rule id="4d7b-911c-d2e7-59a6" name="Avalanche (4 MP)" hidden="false">
+    <rule id="4d7b-911c-d2e7-59a6" name="Avalanche (4 MP)" hidden="false" publicationId="5520-5158-2a2f-5b15" page="19">
       <description>Casting cost: 4 MP. Melee phase. All enemy units within any hill or wooded hill terrain suffer two automatic hits.</description>
     </rule>
-    <rule id="91db-b1d1-30e2-5a4b" name="Aulë’s Bastion (5 MP)" hidden="false">
+    <rule id="91db-b1d1-30e2-5a4b" name="Aulë’s Bastion (5 MP)" hidden="false" publicationId="5520-5158-2a2f-5b15" page="19">
       <description>Casting cost: 5 MP. Protection and Morale phase. All friendly units gain Protection +1d6 and the regenerate special ability this turn. Also the commander unit may spend Command Points on the rally inspiration on any friendly unit (not just those within 4BW this turn).</description>
     </rule>
   </sharedRules>

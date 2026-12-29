@@ -1,0 +1,658 @@
+<?xml version='1.0' encoding='utf-8'?>
+<catalogue id="8da5-33e2-7614-5f1a" name="Goblin Tribes" revision="1" battleScribeVersion="2.03" gameSystemId="6e44-54cf-a3e9-0c43" gameSystemRevision="3" library="false" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <publications>
+    <publication id="fc82-368d-d2cb-5fd5" name="Warband: Armies of the War of the Ring (2016)" publisher="Stephen Hardy" publicationDate="2016" />
+  </publications>
+  <selectionEntries>
+    <selectionEntry id="a960-1979-5f81-5f8f" name="Chief (1d6)" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="03fb-c627-b2d8-5d61" name="Chief (1d6)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="fc82-368d-d2cb-5fd5" page="10">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">5</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="aa85-44d9-5915-5b1e" name="Commander" targetId="3785-08b2-e8a0-fffb" primary="true" hidden="false" />
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="6d00-915b-a224-510f" name="Choose up to one" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="fc4d-2dd2-467e-547e" type="max" field="selections" scope="parent" value="1" shared="false" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <entryLinks>
+            <entryLink id="741c-b754-63eb-5c08" name="Swift" targetId="4722-f610-1fcb-5851" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="23e8-8cea-f9d1-5ac7" name="Hill walkers" targetId="a820-f407-342c-584f" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="789f-3ebf-e8d4-59c2" name="Skirmish" targetId="bc90-9a6c-2837-5813" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="d6e2-aaae-00f8-5df7" name="Swift + Hill walkers" targetId="3921-7434-d13f-5fab" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="1d9e-ce83-e46b-55fe" name="Swift + Skirmish" targetId="f7f4-10dd-2788-5d2c" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="c2a7-e200-fcdb-5d36" name="Formed" targetId="0742-92b2-0131-5841" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="4677-7a88-cf6d-5720" name="Shieldwall" targetId="e7b2-b7f9-860a-536b" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="1944-bc24-049a-5dd8" name="Formed + Shieldwall" targetId="598e-d07e-18f5-5bda" type="selectionEntry" hidden="false" collective="false" import="true" />
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="65" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="bba9-b807-a228-584c" name="Chief (1d6-1)" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="e489-2c40-e267-5b4d" name="Chief (1d6-1)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="fc82-368d-d2cb-5fd5" page="10">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6-1</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">5</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="a795-a030-44fd-5c85" name="Commander" targetId="3785-08b2-e8a0-fffb" primary="true" hidden="false" />
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="4b7f-18cd-1df5-554e" name="Choose up to one" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="2f36-2851-2d7d-5f4d" type="max" field="selections" scope="parent" value="1" shared="false" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <entryLinks>
+            <entryLink id="cb0b-48f5-ac76-5c0f" name="Swift" targetId="4722-f610-1fcb-5851" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="6e99-db83-ef3e-59cb" name="Hill walkers" targetId="a820-f407-342c-584f" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="3487-a8c0-4e06-5c53" name="Skirmish" targetId="bc90-9a6c-2837-5813" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="b19b-e76d-cdea-5f93" name="Swift + Hill walkers" targetId="3921-7434-d13f-5fab" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="3f07-1b3e-40ab-539a" name="Swift + Skirmish" targetId="f7f4-10dd-2788-5d2c" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="262a-e867-4133-50fd" name="Formed" targetId="0742-92b2-0131-5841" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="504a-0c0e-b000-5926" name="Shieldwall" targetId="e7b2-b7f9-860a-536b" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="d20b-490b-88f8-5a37" name="Formed + Shieldwall" targetId="598e-d07e-18f5-5bda" type="selectionEntry" hidden="false" collective="false" import="true" />
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="60" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="d6d7-a727-b54c-5477" name="Shaman (1d6)" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="73b2-ed17-6434-57f8" name="Shaman (1d6)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="fc82-368d-d2cb-5fd5" page="10">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Magic</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="454b-1e1e-4de0-5588" name="Magic User" targetId="9dd3-ddfe-630b-65c6" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="64" />
+      </costs>
+      <infoLinks>
+        <infoLink id="4ccc-bd21-7e7a-5d1e" name="Magic" hidden="false" type="rule" targetId="d9f4-5ce0-d99e-5a6f" />
+        <infoLink id="1357-2c3b-69b9-5da5" name="Morgoth’s Sparks (1 MP)" hidden="false" type="rule" targetId="0204-a02f-e75c-5f61" />
+        <infoLink id="8ed9-a39e-6438-526b" name="Mountain Swarm (2 MP)" hidden="false" type="rule" targetId="968e-658a-8748-50b6" />
+        <infoLink id="e9c2-0b2f-076f-581e" name="Gundabad Blades (3 MP)" hidden="false" type="rule" targetId="cf8e-6dfc-d08b-5cfe" />
+        <infoLink id="aaab-9934-0691-5092" name="Morgoth’s Earth-Made (4 MP)" hidden="false" type="rule" targetId="8675-a4b9-926f-57e5" />
+        <infoLink id="62e0-bea0-a4db-59bb" name="Gloom Clouds Cover (4 MP)" hidden="false" type="rule" targetId="eb26-0c2e-f4a0-501a" />
+        <infoLink id="effe-189b-b187-5c19" name="Explosive Devices (6 MP)" hidden="false" type="rule" targetId="72ac-9476-a04e-5656" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="2e17-479f-70d7-522f" name="Shaman (1d6-1)" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="9240-fbf5-9045-5a7b" name="Shaman (1d6-1)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="fc82-368d-d2cb-5fd5" page="10">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6-1</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Magic</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="d088-3e12-a781-591a" name="Magic User" targetId="9dd3-ddfe-630b-65c6" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="60" />
+      </costs>
+      <infoLinks>
+        <infoLink id="7e8d-6754-6533-529e" name="Magic" hidden="false" type="rule" targetId="d9f4-5ce0-d99e-5a6f" />
+        <infoLink id="f415-c119-25e2-549b" name="Morgoth’s Sparks (1 MP)" hidden="false" type="rule" targetId="0204-a02f-e75c-5f61" />
+        <infoLink id="3750-d864-cda2-59f5" name="Mountain Swarm (2 MP)" hidden="false" type="rule" targetId="968e-658a-8748-50b6" />
+        <infoLink id="e6e8-d5a0-8cd3-5906" name="Gundabad Blades (3 MP)" hidden="false" type="rule" targetId="cf8e-6dfc-d08b-5cfe" />
+        <infoLink id="e231-f341-afcb-5559" name="Morgoth’s Earth-Made (4 MP)" hidden="false" type="rule" targetId="8675-a4b9-926f-57e5" />
+        <infoLink id="faa1-4773-6f57-55f2" name="Gloom Clouds Cover (4 MP)" hidden="false" type="rule" targetId="eb26-0c2e-f4a0-501a" />
+        <infoLink id="34dd-49fd-5729-5daa" name="Explosive Devices (6 MP)" hidden="false" type="rule" targetId="72ac-9476-a04e-5656" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="2e58-18ea-36c6-5839" name="Archers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="561d-2cdc-143d-599d" name="Archers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="fc82-368d-d2cb-5fd5" page="10">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">4</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="2c45-17f8-680e-560e" name="Core Units" targetId="fd78-7310-aaf1-d819" primary="true" hidden="false" />
+      </categoryLinks>
+      <entryLinks>
+        <entryLink id="fd98-74bd-24c7-51f8" name="Swift" targetId="4722-f610-1fcb-5851" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="97ed-a01f-97a1-5c78" name="Hill walkers" targetId="a820-f407-342c-584f" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="27" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="11c9-a08d-eb82-536f" name="Skirmishers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="53ce-2edb-83d3-5f1f" name="Skirmishers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="fc82-368d-d2cb-5fd5" page="10">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">2</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Skirmish</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="eec4-7605-84b2-5b3a" name="Core Units" targetId="fd78-7310-aaf1-d819" primary="true" hidden="false" />
+      </categoryLinks>
+      <entryLinks>
+        <entryLink id="2dd5-d998-f9a3-5611" name="Parting shot" targetId="a5e0-b3a8-d869-5ab5" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="157c-ad5c-e5b5-5233" name="Swift" targetId="4722-f610-1fcb-5851" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="29" />
+      </costs>
+      <infoLinks>
+        <infoLink id="58de-ea55-2f7b-51c8" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="1993-3fbd-5c2b-5c8c" name="Warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="d896-6fc1-c03b-5416" name="Warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="fc82-368d-d2cb-5fd5" page="10">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="f8ef-1ae5-b08d-5876" name="Core Units" targetId="fd78-7310-aaf1-d819" primary="true" hidden="false" />
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="019b-ce0a-5551-5d80" name="Choose up to one" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="65f8-e9a2-a89e-545d" type="max" field="selections" scope="parent" value="1" shared="false" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <entryLinks>
+            <entryLink id="e907-e88b-54aa-5fb3" name="Swift" targetId="4722-f610-1fcb-5851" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="c64a-8a2d-4f9e-599c" name="Hill walkers" targetId="a820-f407-342c-584f" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="0136-ed35-a10e-5f4a" name="Swift + Hill walkers" targetId="3921-7434-d13f-5fab" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="7c09-9ae6-ea84-5352" name="Formed" targetId="0742-92b2-0131-5841" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="4552-fa45-fa96-5540" name="Shieldwall" targetId="e7b2-b7f9-860a-536b" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="bb7e-0862-843e-5edf" name="Formed + Shieldwall" targetId="598e-d07e-18f5-5bda" type="selectionEntry" hidden="false" collective="false" import="true" />
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="5636-d8a9-deec-512a" name="Hero" targetId="6218-a34d-d3c9-5b78" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="21" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="7e81-3614-dd91-5b6e" name="Wolf riders" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="9052-654e-72b1-553f" name="Wolf riders" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="fc82-368d-d2cb-5fd5" page="10">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fierce, Skirmish</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="20da-340a-04d2-500e" name="Core Units" targetId="fd78-7310-aaf1-d819" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="28" />
+      </costs>
+      <infoLinks>
+        <infoLink id="4cd1-191f-c431-5538" name="Fierce" hidden="false" type="rule" targetId="0b40-8f83-f3d3-545f" />
+        <infoLink id="deec-5af8-36e1-53fc" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="0f08-0257-cb2f-532a" name="Great goblins" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="d3ae-fed4-eef0-58b2" name="Great goblins" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="fc82-368d-d2cb-5fd5" page="10">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">1</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="132c-dd23-5bf3-5eab" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="d743-3098-0d61-5bc8" name="Choose up to one" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="477b-b839-b447-5474" type="max" field="selections" scope="parent" value="1" shared="false" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <entryLinks>
+            <entryLink id="38a3-a884-f641-5284" name="Hill walkers" targetId="a820-f407-342c-584f" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="becf-4ad1-8f56-587b" name="Formed" targetId="0742-92b2-0131-5841" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="2810-d959-43a1-5182" name="Shieldwall" targetId="e7b2-b7f9-860a-536b" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="f77c-a970-1e6f-5522" name="Formed + Shieldwall" targetId="598e-d07e-18f5-5bda" type="selectionEntry" hidden="false" collective="false" import="true" />
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="104e-396a-7603-5a9f" name="Hero" targetId="6218-a34d-d3c9-5b78" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="32" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="21b7-13b6-0f45-5c6c" name="The chief’s bodyguards" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="4016-e12e-7edf-5914" name="The chief’s bodyguards" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="fc82-368d-d2cb-5fd5" page="10">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">5</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="4193-b68a-0270-5689" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="409d-681c-9815-5bc3" name="Choose up to one" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="7fe9-6537-eea4-5e76" type="max" field="selections" scope="parent" value="1" shared="false" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <entryLinks>
+            <entryLink id="0e57-c079-7e69-531e" name="Hill walkers" targetId="a820-f407-342c-584f" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="4121-69f0-92e1-5d1d" name="Formed" targetId="0742-92b2-0131-5841" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="f6dd-b82b-4924-5eae" name="Powerful" targetId="e662-76a5-d11f-51fc" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="8fda-a603-3e58-5ebe" name="Shieldwall" targetId="e7b2-b7f9-860a-536b" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="af48-0f9d-100a-59d0" name="Formed + Powerful" targetId="8fbf-1a53-0ce3-5d08" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="3c0e-8405-d495-5979" name="Formed + Shieldwall" targetId="598e-d07e-18f5-5bda" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="e310-28a2-dabc-5353" name="Powerful + Shieldwall" targetId="fa24-4779-785f-583f" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="940f-8b5e-2d26-5607" name="Formed + Powerful + Shieldwall" targetId="507e-df1b-a6ad-590c" type="selectionEntry" hidden="false" collective="false" import="true" />
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="7541-ff67-22bd-55c7" name="Hero" targetId="6218-a34d-d3c9-5b78" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="35" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="0e9c-6c1b-e3af-504d" name="Tribal dregs" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="579e-2182-d919-55a7" name="Tribal dregs" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="fc82-368d-d2cb-5fd5" page="10">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">1d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">5</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="9f82-fceb-371e-570f" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <entryLinks>
+        <entryLink id="c0c6-314b-483b-52c8" name="Regenerate" targetId="eefe-f41a-393d-55d0" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="9048-2eae-17a4-5f1d" name="Swift" targetId="4722-f610-1fcb-5851" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="20" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="5d42-b121-fb38-5bad" name="Trolls" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="84bc-2acd-9245-5fe3" name="Trolls" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="fc82-368d-d2cb-5fd5" page="10">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">1</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">3d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">3d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">5</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Powerful</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="1be0-a3b4-afc7-56c8" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="64e7-9992-a31d-50e9" name="Choose up to one" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="3f56-1cf0-8145-5e17" type="max" field="selections" scope="parent" value="1" shared="false" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <entryLinks>
+            <entryLink id="6bb1-3124-f76c-5501" name="Forest walkers" targetId="e597-0e75-c72c-5126" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="1ba7-c37e-d37b-5f4e" name="Hill walkers" targetId="a820-f407-342c-584f" type="selectionEntry" hidden="false" collective="false" import="true" />
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="80" />
+      </costs>
+      <infoLinks>
+        <infoLink id="2648-0648-25e3-5df5" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="9626-3970-561d-59f0" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="54ba-df38-9fa0-5d32" name="Wargs" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="2bad-1a5a-b749-5374" name="Wargs" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="fc82-368d-d2cb-5fd5" page="10">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">1d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">4</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fierce, Impetuous, Skirmish</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="9205-fbc5-7af3-5dae" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="39" />
+      </costs>
+      <infoLinks>
+        <infoLink id="51a7-8c20-6aa8-577f" name="Fierce" hidden="false" type="rule" targetId="0b40-8f83-f3d3-545f" />
+        <infoLink id="97b4-9ddb-99d5-5081" name="Impetuous" hidden="false" type="rule" targetId="920f-7faf-bf5d-5038" />
+        <infoLink id="13c6-45b2-f010-5bd7" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
+    </selectionEntry>
+  </selectionEntries>
+  <sharedSelectionEntries>
+    <selectionEntry id="4722-f610-1fcb-5851" name="Swift" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="8e30-e2f3-324c-52d9" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+      <infoLinks>
+        <infoLink id="c80a-58ae-e6e3-5bf8" name="Swift" hidden="false" type="rule" targetId="75eb-885d-7ac1-52e1" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="a820-f407-342c-584f" name="Hill walkers" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="e56b-44b6-c871-525b" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+      <infoLinks>
+        <infoLink id="6148-c105-8659-53e8" name="Hill walkers" hidden="false" type="rule" targetId="75c4-6d37-a1e5-9b02" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="bc90-9a6c-2837-5813" name="Skirmish" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="8631-e0b8-591c-5adf" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+      <infoLinks>
+        <infoLink id="f85c-7af9-3704-51d5" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="3921-7434-d13f-5fab" name="Swift + Hill walkers" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="01a8-06b7-7cb9-5e21" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="10" />
+      </costs>
+      <infoLinks>
+        <infoLink id="0fca-52e1-8ea2-5e01" name="Swift" hidden="false" type="rule" targetId="75eb-885d-7ac1-52e1" />
+        <infoLink id="9e25-5845-4333-570f" name="Hill walkers" hidden="false" type="rule" targetId="75c4-6d37-a1e5-9b02" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="f7f4-10dd-2788-5d2c" name="Swift + Skirmish" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="71d6-3108-4e45-5739" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="10" />
+      </costs>
+      <infoLinks>
+        <infoLink id="675d-780e-a615-5611" name="Swift" hidden="false" type="rule" targetId="75eb-885d-7ac1-52e1" />
+        <infoLink id="2064-33ea-3277-53db" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="0742-92b2-0131-5841" name="Formed" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="05a9-55e9-1167-5897" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="0" />
+      </costs>
+      <infoLinks>
+        <infoLink id="9781-12a1-6184-5745" name="Formed" hidden="false" type="rule" targetId="a823-1d3a-5f08-b8c2" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="e7b2-b7f9-860a-536b" name="Shieldwall" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="4308-d10f-5d92-5706" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+      <infoLinks>
+        <infoLink id="196c-5886-2fe7-5a2f" name="Shieldwall" hidden="false" type="rule" targetId="c852-f667-5cad-5e14" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="598e-d07e-18f5-5bda" name="Formed + Shieldwall" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="141e-0ed4-d624-5ad0" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+      <infoLinks>
+        <infoLink id="b488-5323-3906-596e" name="Formed" hidden="false" type="rule" targetId="a823-1d3a-5f08-b8c2" />
+        <infoLink id="6bcc-167c-366b-5554" name="Shieldwall" hidden="false" type="rule" targetId="c852-f667-5cad-5e14" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="a5e0-b3a8-d869-5ab5" name="Parting shot" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="7e4b-1322-1e3b-5a9f" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+      <infoLinks>
+        <infoLink id="4b24-beda-265f-5aec" name="Parting shot" hidden="false" type="rule" targetId="8f9d-1ba8-41d8-5bbd" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="6218-a34d-d3c9-5b78" name="Hero" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="0df1-4410-9631-5b66" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+        <constraint id="e28c-d046-0e39-5085" type="max" field="selections" scope="roster" value="1" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="true" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="10" />
+      </costs>
+      <infoLinks>
+        <infoLink id="7f17-469a-0a8c-55f3" name="Hero" hidden="false" type="rule" targetId="80b3-46c5-8aa9-205f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="e662-76a5-d11f-51fc" name="Powerful" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="2c00-3175-e3f8-5519" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+      <infoLinks>
+        <infoLink id="fd3d-056f-82d5-59d3" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="8fbf-1a53-0ce3-5d08" name="Formed + Powerful" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="60dc-79ae-ea88-5508" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+      <infoLinks>
+        <infoLink id="ea15-7712-d03c-5efc" name="Formed" hidden="false" type="rule" targetId="a823-1d3a-5f08-b8c2" />
+        <infoLink id="8285-07ce-51cf-5e4c" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="fa24-4779-785f-583f" name="Powerful + Shieldwall" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="33d1-4b7d-9d1c-518c" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="10" />
+      </costs>
+      <infoLinks>
+        <infoLink id="8036-3180-f7a3-57fa" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+        <infoLink id="c239-c057-2421-587d" name="Shieldwall" hidden="false" type="rule" targetId="c852-f667-5cad-5e14" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="507e-df1b-a6ad-590c" name="Formed + Powerful + Shieldwall" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="3e9d-4e2b-8eec-504e" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="10" />
+      </costs>
+      <infoLinks>
+        <infoLink id="9ead-5368-d5e2-5f3e" name="Formed" hidden="false" type="rule" targetId="a823-1d3a-5f08-b8c2" />
+        <infoLink id="9f46-f836-f54a-541c" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+        <infoLink id="8be9-0b50-d5ea-5c8a" name="Shieldwall" hidden="false" type="rule" targetId="c852-f667-5cad-5e14" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="eefe-f41a-393d-55d0" name="Regenerate" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="0701-e65d-ff6b-5a56" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="10" />
+      </costs>
+      <infoLinks>
+        <infoLink id="5804-9990-5b90-589f" name="Regenerate" hidden="false" type="rule" targetId="64cf-fc6b-b5ff-5ea4" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="e597-0e75-c72c-5126" name="Forest walkers" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="51f5-8420-a44e-532f" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+      <infoLinks>
+        <infoLink id="d88c-ffb1-d86c-5e77" name="Forest walkers" hidden="false" type="rule" targetId="effc-e175-075b-5037" />
+      </infoLinks>
+    </selectionEntry>
+  </sharedSelectionEntries>
+  <sharedRules>
+    <rule id="0204-a02f-e75c-5f61" name="Morgoth’s Sparks (1 MP)" hidden="false" publicationId="fc82-368d-d2cb-5fd5" page="11">
+      <description>Casting cost: 1 MP. Shooting phase. The shaman unit gains a shooting attack (SH 1d6, RA 2) for this shooting phase. This shooting attack can be modified by spending further magic points as follows: +1MP give Shooting +1d6, +1MP gives Range +1, +1MP gives the powerful special ability.</description>
+    </rule>
+    <rule id="968e-658a-8748-50b6" name="Mountain Swarm (2 MP)" hidden="false" publicationId="fc82-368d-d2cb-5fd5" page="11">
+      <description>Casting cost: 2 MP. Initiative phase. Any friendly unit currently on hill or wooded hill terrain gains the swift special ability this turn.</description>
+    </rule>
+    <rule id="cf8e-6dfc-d08b-5cfe" name="Gundabad Blades (3 MP)" hidden="false" publicationId="fc82-368d-d2cb-5fd5" page="11">
+      <description>Casting cost: 3 MP. Melee phase. Choose a friendly unit within 3BW of the shaman unit. That unit gains Melee +1d6, Protection +1d6, and the powerful special ability this turn.</description>
+    </rule>
+    <rule id="8675-a4b9-926f-57e5" name="Morgoth’s Earth-Made (4 MP)" hidden="false" publicationId="fc82-368d-d2cb-5fd5" page="11">
+      <description>Casting cost: 4 MP. Protection and Morale phase. Choose up to three friendly units within 2BW of the shaman. Those units unit gain the regenerate special ability this turn.</description>
+    </rule>
+    <rule id="eb26-0c2e-f4a0-501a" name="Gloom Clouds Cover (4 MP)" hidden="false" publicationId="fc82-368d-d2cb-5fd5" page="11">
+      <description>Casting cost: 4 MP. Movement phase. Choose a friendly unit within 2BW of the shaman. That unit gains Motivation +1d6, Move +1, and the swift special ability this turn.</description>
+    </rule>
+    <rule id="72ac-9476-a04e-5656" name="Explosive Devices (6 MP)" hidden="false" publicationId="fc82-368d-d2cb-5fd5" page="11">
+      <description>Casting cost: 6 MP. Shooting phase. The shaman unit gains a shooting attack (Shooting 4d6, Range 6, powerful) for this shooting phase. If any unit suffers at least two hits from this attack, then every other unit within 1BW of that unit takes 1 automatic hit. Or, instead of this shooting attack choose any Rocky outcrop / crags, Settlement, or Settlement, hilltop terrain in play. Replace it with an equal sized area of rough ground. Any unit within that terrain takes 3 automatic hits.</description>
+    </rule>
+  </sharedRules>
+</catalogue>

@@ -1,4 +1,4 @@
-# Warband — New Recruit data (v2.0)
+# Warband — New Recruit data (v3.0)
 
 A standalone game system, previously named Dwarven Armies. All existing game-system and catalogue IDs remain stable; the game selector now displays **Warband**. No dependencies on other projects or repositories.
 
@@ -12,24 +12,35 @@ A standalone game system, previously named Dwarven Armies. All existing game-sys
 
 ## Included armies
 
-| Army | Unit types | Selectable profile variants |
-| --- | ---: | ---: |
-| Amazons | 17 | 21 |
-| Barbarian Men | 13 | 19 |
-| Dark Elves | 13 | 16 |
-| Dragon Men | 17 | 23 |
-| Eldritch Vampires | 12 | 16 |
-| Goblins & Orcs | 12 | 17 |
-| High Elves | 14 | 18 |
-| Hill Dwarves | 11 | 14 |
-| Khazâd | 7 | 9 |
-| Lizardmen | 11 | 16 |
-| Samurai Apes | 12 | 15 |
-| Taurians | 10 | 14 |
-| Undead | 18 | 22 |
-| Wood Elves | 12 | 15 |
+| Army | Range | Unit types | Selectable profile variants |
+| --- | --- | ---: | ---: |
+| Amazons | Fantasy | 17 | 21 |
+| Angmar | Middle-earth | 17 | 24 |
+| Barbarian Men | Fantasy | 13 | 19 |
+| Dark Elves | Fantasy | 13 | 16 |
+| Dragon Men | Fantasy | 17 | 23 |
+| Dunlendings | Middle-earth | 11 | 19 |
+| Easterlings of Rhûn | Middle-earth | 14 | 20 |
+| Eldritch Vampires | Fantasy | 12 | 16 |
+| Goblin Tribes | Middle-earth | 11 | 13 |
+| Goblins & Orcs | Fantasy | 12 | 17 |
+| Gondor | Middle-earth | 19 | 26 |
+| Haradrim | Middle-earth | 9 | 17 |
+| High Elves | Fantasy | 14 | 18 |
+| Hill Dwarves | Fantasy | 11 | 14 |
+| Isengard | Middle-earth | 17 | 23 |
+| Khazâd | Middle-earth | 7 | 9 |
+| Laiquendi Elves | Middle-earth | 12 | 17 |
+| Lizardmen | Fantasy | 11 | 16 |
+| Mordor | Middle-earth | 17 | 20 |
+| Rohan | Middle-earth | 12 | 16 |
+| Samurai Apes | Fantasy | 12 | 15 |
+| Taurians | Fantasy | 10 | 14 |
+| Undead | Fantasy | 18 | 22 |
+| Wood Elves | Fantasy | 12 | 15 |
 
-All twelve army lists from Stephen Hardy's *Warband Fantasy Rules* (2015), the separately supplied Khazâd list, and the publisher's 2026 Amazons supplemental list. All 235 profiles, printed stats, inherent abilities and eligible unambiguous upgrades are represented. All eight stat columns and Notes remain in the profiles. Each caster automatically receives the six spells of its army as non-costed reference rules. All 20 core special abilities are linked to units and purchased upgrades.
+All twelve original Fantasy armies, the Amazons supplement, and all eleven *Armies of the War of the Ring* (2016) lists. Total: 24 army catalogues, 430 selectable profiles and 156 spell reference entries, including the distinct Gandalf list in Gondor and Rohan. All eight stat columns and printed Notes, eligible unambiguous upgrades, and 20 core special abilities are represented. Casting spells does not cost army roster points.
+
 
 ## Army structure
 
@@ -48,7 +59,9 @@ Where the lists state alternative options, they are mutually exclusive; where an
 ## Sources and clarifications
 
 - Stephen Hardy, *Warband Fantasy Rules* (2015), pp. 9–12 (special abilities), p. 35 (composition), pp. 36–59 (army lists). Data verified against the uploaded rulebook. The rulebook itself is not redistributed here.
-- Khazâd: supplied army and spell pages; other Middle-earth army catalogues await the corresponding army-list supplement. 
+- Stephen Hardy, *Warband: Armies of the War of the Ring* (2016), pp. 4–25 (eleven army lists) and p. 34 (Gandalf's separate spell list). The existing Khazâd catalogue was verified against the supplement; its original IDs are retained.
+- Middle-earth source interpretations: Angmar's Formed option is assigned to the named non-flying Witch king, not the separately printed flying-beast profile. Dunlendings' “armoured warriors” option has no separate printed profile; the description identifies Chief’s picked men as the armoured warriors, so no duplicate profile is created. Goblin Tribes' “goblin heavy archers” option has no corresponding profile and is not assigned. Haradrim's skirmishers are the second Archers profile (identified by the description), and only that variant receives the Parting shot option. Haradrim's last spell says “necromancer”; it is interpreted as the casting sorcerer. Isengard's one Uruk-hai limit applies to a single distinguished unit that can buy Fear, Hero, or both; Gondor's City elites (Fear + Powerful, +15 pts) is limited to one Knights unit. Mordor's Shieldwall option for Orc warriors requires Formed. Printed profiles with repeated names are distinguished with CP/MP, equipment, or printed characteristics; named commanders retain their names.
+- The supplement's historical battle scenarios (pp. 26–33) are not selectable army presets. Standard roster composition is used.
 - Amazons: [publisher's official supplemental army list, version 2 (2026)](https://www.pendraken.co.uk/user/downloads/WarbandAmazonsArmyList.pdf). It references an Archers option despite no Archers profile, so that option is not assigned. Scout (+5 pts for Terror bird riders) is retained as printed; Scout and Wavering are not defined in the supplied 2015 core rulebook, so their detailed effects require the relevant updated rules. All six spell effects are included.
 - Goblins & Orcs: Bolt shooters already list Defensive as inherent; the options also list Defensive for -5 pts. The redundant discount is not selectable until clarified. Wolf chariots are mentioned in the Hero option but have no separate profile (Wolf riders includes chariots in the unit description).
 - Undead: the printed “Skirmishers” notes/options are treated as the Skirmish ability. The two Vampire Lord profiles and two Undead Lord profiles are distinct, as are the Liche and Necromancer. The last spell retains the printed Liche-specific wording.
@@ -56,7 +69,7 @@ Where the lists state alternative options, they are mutually exclusive; where an
 
 ## Validation
 
-Offline checks parsed every XML file, verified all IDs and references, matched all 205 original Fantasy unit variants to the source table (including the existing Hill Dwarves), checked 191 newly added unit option sets, and confirmed 84 caster spells, 20 core rules, 500-point default, and all category links. Prior data IDs are retained. Live New Recruit import, every UI constraint, and roster output have not been independently tested in this release.
+Offline checks verify all 24 army-catalogue XML files, IDs, references, printed unit characteristics/points for all eleven Middle-earth lists, option eligibility and costs, the distinct Gandalf and ordinary wizard spell lists, and the 500-point default. Prior Fantasy and Khazâd IDs remain stable. Live New Recruit import, every UI constraint, and roster output have not been independently tested in this release.
 
 Publisher rulebook information: https://www.pendraken.co.uk/rules-warband
 New Recruit import guidance: https://www.newrecruit.eu/tutorials/data
