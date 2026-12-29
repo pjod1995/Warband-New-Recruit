@@ -1,4 +1,4 @@
-# Dwarven Armies — New Recruit data (v1.0)
+# Dwarven Armies — New Recruit data (v1.1)
 
 An independent game system with a unique system ID and two independent, non-library catalogues. It has no dependencies on any other data repository.
 
@@ -8,7 +8,7 @@ An independent game system with a unique system ID and two independent, non-libr
 2. Enter `https://github.com/pjod1995/Dwarven-Armies-New-Recruit` and confirm.
 3. Select **Dwarven Armies** from the game selector, then create a new list.
 4. Select either **Khazâd** or **Hill Dwarves** as your army catalogue. Use one Army force per roster; no allied-army rules are supplied.
-5. Set the overall points limit for your chosen game if desired.
+5. New rosters default to a 500-point limit; adjust the list points limit for a different game size.
 
 Data files (keep them together):
 - Dwarven Armies.gst
@@ -38,8 +38,8 @@ The selected upgrades add their indicated costs to the owning unit; spending lim
 ## Source interpretation
 
 - The Hill Dwarf table calls the magic user “Spell-crafter”; the options text calls it “spell-smith”. The latter is treated as the same unit.
-- No overall army points limit appears on the supplied pages. The game system therefore has no default total points cap; set the roster limit yourself.
-- The source does not supply definitions or mechanical effects of special rules. The data retains the rule names and points; it does not invent descriptions, spells, or mechanical stat modifiers.
+- The standard roster points target defaults to 500 and remains editable through the New Recruit list settings. The army composition rules and individual unit prices have not changed.
+- Formed, Hero, and Hill walkers have concise, independently worded rules summaries based on Stephen Hardy’s *Warband Fantasy Rules* (Pendraken, 2015), Abilities, p. 10. Hill walkers is also linked directly to the Boulder elementals’ built-in ability. The other special abilities retain their existing names and costs. See the [publisher’s rulebook page](https://www.pendraken.co.uk/rules-warband) for the complete rules.
 - The game system name “Dwarven Armies” is a neutral working title rather than an inferred ruleset title.
 - A single Army force is intended per roster. No allied-contingent system is included.
 
@@ -47,6 +47,7 @@ The selected upgrades add their indicated costs to the owning unit; spending lim
 
 The XML uses the BattleScribe 2.03 format that New Recruit supports. IDs are deterministic and distinct from other game systems.
 
-Offline validation checked all 23 unit-profile variants, upgrade eligibility and costs, XML references and unique IDs, and 19 composition fixtures including points boundaries, Hero duplication and formation exclusivity. The data files have been checked offline; actual New Recruit import and in-app error display still need to be confirmed.
+Offline validation checked all 23 unit-profile variants, upgrade eligibility and costs, XML references and unique IDs, and 19 composition fixtures including points boundaries, Hero duplication and formation exclusivity. The data files have been checked offline; the repository has been imported successfully into New Recruit; individual validation behaviour may depend on the builder version.
 
 This repository is an independent game system.
+

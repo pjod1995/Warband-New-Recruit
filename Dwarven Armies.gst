@@ -1,7 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
-<gameSystem id="6e44-54cf-a3e9-0c43" name="Dwarven Armies" revision="1" battleScribeVersion="2.03" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
+<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" id="6e44-54cf-a3e9-0c43" name="Dwarven Armies" revision="2" battleScribeVersion="2.03">
+  <publications>
+    <publication id="e074-a1b5-83b9-0fd2" name="Warband Fantasy Rules (2015)" publisher="Pendraken Miniatures" publicationDate="2015" />
+  </publications>
   <costTypes>
-    <costType id="78cb-7318-bcb7-bcf0" name="pts" defaultCostLimit="-1" hidden="false" />
+    <costType id="78cb-7318-bcb7-bcf0" name="pts" defaultCostLimit="500" hidden="false" />
   </costTypes>
   <profileTypes>
     <profileType id="4382-6da2-ee53-5398" name="Unit">
@@ -51,4 +54,15 @@
       </categoryLinks>
     </forceEntry>
   </forceEntries>
+  <sharedRules>
+    <rule id="a823-1d3a-5f08-b8c2" name="Formed" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="10">
+      <description>Starting a turn in limiting terrain reduces Motivation by 1d6. A direct charge through any limiting ground loses its charge bonus. While moving in open ground, one 180° pivot costs no base width (BW). Before melee, if only a single flank or the rear is contacted, the unit may freely pivot to face the attacker and align front-to-front if space permits, cancelling the flanking advantage.</description>
+    </rule>
+    <rule id="80b3-46c5-8aa9-205f" name="Hero" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="10">
+      <description>During the initiative phase’s command-point roll, receive 1 CP unless the unit began the turn routed. Only this unit may use that point, and it expires at the end of the turn if not spent.</description>
+    </rule>
+    <rule id="75c4-6d37-a1e5-9b02" name="Hill walkers" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="10">
+      <description>For movement purposes, hills count as open ground. Wooded hills also count as open ground if the unit has Forest Walkers. With the uphill combat advantage, its Melee bonus is +2d6 rather than the normal +1d6.</description>
+    </rule>
+  </sharedRules>
 </gameSystem>
