@@ -1,78 +1,112 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="2313-a788-eb55-6c2a" name="Amazons" revision="1" battleScribeVersion="2.03" gameSystemId="6e44-54cf-a3e9-0c43" gameSystemRevision="2" library="false">
-  <publications><publication id="ac00-80d0-2848-a559" name="Warband - Amazons (Version 2)" publisher="Stephen Hardy" publicationDate="2026" /></publications>
+<catalogue id="2313-a788-eb55-6c2a" name="Amazons" revision="2" battleScribeVersion="2.03" gameSystemId="6e44-54cf-a3e9-0c43" gameSystemRevision="3" library="false" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <publications>
+    <publication id="ac00-80d0-2848-a559" name="Warband - Amazons (Version 2)" publisher="Stephen Hardy" publicationDate="2026" />
+  </publications>
   <selectionEntries>
     <selectionEntry id="d408-eac2-901a-3c3a" name="Queen (1d6+1)" type="unit" hidden="false" collective="false" import="true">
-      <profiles><profile id="82c5-15ef-25f2-e42b" name="Queen (1d6+1)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1"><characteristics>
-        <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6+1</characteristic>
-        <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
-        <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
-        <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
-        <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
-        <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
-        <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
-        <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">5</characteristic>
-        <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
-      </characteristics></profile></profiles>
-      <categoryLinks><categoryLink id="d2ba-90ff-41f4-2dcc" name="Commander" targetId="3785-08b2-e8a0-fffb" primary="true" hidden="false" /></categoryLinks>
+      <profiles>
+        <profile id="82c5-15ef-25f2-e42b" name="Queen (1d6+1)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6+1</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">5</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="d2ba-90ff-41f4-2dcc" name="Commander" targetId="3785-08b2-e8a0-fffb" primary="true" hidden="false" />
+      </categoryLinks>
       <entryLinks>
         <entryLink id="78e0-ff12-d172-865f" name="Forest walkers" targetId="3df1-67a9-e6cd-bf1a" type="selectionEntry" hidden="false" collective="false" import="true" />
       </entryLinks>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="80" /></costs>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="80" />
+      </costs>
     </selectionEntry>
     <selectionEntry id="0ca3-8573-0550-4802" name="Queen (1d6)" type="unit" hidden="false" collective="false" import="true">
-      <profiles><profile id="a189-dce0-35b3-f74b" name="Queen (1d6)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1"><characteristics>
-        <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6</characteristic>
-        <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
-        <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
-        <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
-        <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
-        <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
-        <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
-        <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">5</characteristic>
-        <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
-      </characteristics></profile></profiles>
-      <categoryLinks><categoryLink id="6aa1-540d-b72f-1248" name="Commander" targetId="3785-08b2-e8a0-fffb" primary="true" hidden="false" /></categoryLinks>
+      <profiles>
+        <profile id="a189-dce0-35b3-f74b" name="Queen (1d6)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">5</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="6aa1-540d-b72f-1248" name="Commander" targetId="3785-08b2-e8a0-fffb" primary="true" hidden="false" />
+      </categoryLinks>
       <entryLinks>
         <entryLink id="b42e-294e-a0c2-d3d3" name="Forest walkers" targetId="3df1-67a9-e6cd-bf1a" type="selectionEntry" hidden="false" collective="false" import="true" />
       </entryLinks>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="65" /></costs>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="65" />
+      </costs>
     </selectionEntry>
     <selectionEntry id="c1dc-74c2-8591-74a4" name="Queen (1d6-1)" type="unit" hidden="false" collective="false" import="true">
-      <profiles><profile id="94f1-8bef-307b-abc1" name="Queen (1d6-1)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1"><characteristics>
-        <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6-1</characteristic>
-        <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
-        <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
-        <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
-        <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
-        <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
-        <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
-        <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">5</characteristic>
-        <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
-      </characteristics></profile></profiles>
-      <categoryLinks><categoryLink id="e47a-86ff-4c20-fd02" name="Commander" targetId="3785-08b2-e8a0-fffb" primary="true" hidden="false" /></categoryLinks>
+      <profiles>
+        <profile id="94f1-8bef-307b-abc1" name="Queen (1d6-1)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6-1</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">5</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="e47a-86ff-4c20-fd02" name="Commander" targetId="3785-08b2-e8a0-fffb" primary="true" hidden="false" />
+      </categoryLinks>
       <entryLinks>
         <entryLink id="a7de-150d-b245-a5ed" name="Forest walkers" targetId="3df1-67a9-e6cd-bf1a" type="selectionEntry" hidden="false" collective="false" import="true" />
       </entryLinks>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="60" /></costs>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="60" />
+      </costs>
     </selectionEntry>
     <selectionEntry id="fc2c-c784-27f8-d984" name="Priestess (1d6+1)" type="unit" hidden="false" collective="false" import="true">
-      <profiles><profile id="41b0-48f7-c560-2649" name="Priestess (1d6+1)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1"><characteristics>
-        <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6+1</characteristic>
-        <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
-        <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
-        <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
-        <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
-        <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
-        <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
-        <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
-        <characteristic name="Notes" typeId="2710-22c1-de58-116c">Magic</characteristic>
-      </characteristics></profile></profiles>
-      <categoryLinks><categoryLink id="ee9c-d378-ee18-dd32" name="Magic User" targetId="9dd3-ddfe-630b-65c6" primary="true" hidden="false" /></categoryLinks>
+      <profiles>
+        <profile id="41b0-48f7-c560-2649" name="Priestess (1d6+1)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6+1</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Magic</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="ee9c-d378-ee18-dd32" name="Magic User" targetId="9dd3-ddfe-630b-65c6" primary="true" hidden="false" />
+      </categoryLinks>
       <entryLinks>
         <entryLink id="cd3a-13c7-86ec-167d" name="Forest walkers" targetId="3df1-67a9-e6cd-bf1a" type="selectionEntry" hidden="false" collective="false" import="true" />
       </entryLinks>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="43" /></costs>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="43" />
+      </costs>
       <infoLinks>
         <infoLink id="0361-7ab0-9852-11c7" name="Stinging Swarm (1 MP)" hidden="false" type="rule" targetId="1831-fa38-08ba-9ac8" />
         <infoLink id="7b0c-95f4-cc74-a6e0" name="Etheric Wander (2 MP)" hidden="false" type="rule" targetId="f293-6d63-17aa-62ff" />
@@ -80,25 +114,34 @@
         <infoLink id="4fb3-bf69-5cf6-7013" name="Scorned Vengeance (4 MP)" hidden="false" type="rule" targetId="acef-fbf8-b0ba-96ee" />
         <infoLink id="4e8d-ea77-011f-eeb5" name="Jungle Savagery (5 MP)" hidden="false" type="rule" targetId="5312-7963-8b93-29c4" />
         <infoLink id="741c-e8ce-1c11-4112" name="Boundless Fertility (8 MP)" hidden="false" type="rule" targetId="f466-f9e1-c610-1edf" />
+        <infoLink id="13d7-38db-ec92-53e6" name="Magic" hidden="false" type="rule" targetId="d9f4-5ce0-d99e-5a6f" />
       </infoLinks>
     </selectionEntry>
     <selectionEntry id="a8b4-cd57-f2a3-98b0" name="Priestess (1d6)" type="unit" hidden="false" collective="false" import="true">
-      <profiles><profile id="7123-fe3e-8eb4-7755" name="Priestess (1d6)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1"><characteristics>
-        <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6</characteristic>
-        <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
-        <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
-        <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
-        <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
-        <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
-        <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
-        <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
-        <characteristic name="Notes" typeId="2710-22c1-de58-116c">Magic</characteristic>
-      </characteristics></profile></profiles>
-      <categoryLinks><categoryLink id="ef93-43e9-813d-100a" name="Magic User" targetId="9dd3-ddfe-630b-65c6" primary="true" hidden="false" /></categoryLinks>
+      <profiles>
+        <profile id="7123-fe3e-8eb4-7755" name="Priestess (1d6)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Magic</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="ef93-43e9-813d-100a" name="Magic User" targetId="9dd3-ddfe-630b-65c6" primary="true" hidden="false" />
+      </categoryLinks>
       <entryLinks>
         <entryLink id="4554-8a84-a5a6-45d5" name="Forest walkers" targetId="3df1-67a9-e6cd-bf1a" type="selectionEntry" hidden="false" collective="false" import="true" />
       </entryLinks>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="34" /></costs>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="34" />
+      </costs>
       <infoLinks>
         <infoLink id="b74e-dfb1-2250-707f" name="Stinging Swarm (1 MP)" hidden="false" type="rule" targetId="1831-fa38-08ba-9ac8" />
         <infoLink id="3bef-7938-f57d-5e98" name="Etheric Wander (2 MP)" hidden="false" type="rule" targetId="f293-6d63-17aa-62ff" />
@@ -106,25 +149,34 @@
         <infoLink id="79b8-bef3-80ba-a08b" name="Scorned Vengeance (4 MP)" hidden="false" type="rule" targetId="acef-fbf8-b0ba-96ee" />
         <infoLink id="b873-d99a-82c6-562d" name="Jungle Savagery (5 MP)" hidden="false" type="rule" targetId="5312-7963-8b93-29c4" />
         <infoLink id="0196-33d6-75d9-a74a" name="Boundless Fertility (8 MP)" hidden="false" type="rule" targetId="f466-f9e1-c610-1edf" />
+        <infoLink id="4d37-61a2-3435-576a" name="Magic" hidden="false" type="rule" targetId="d9f4-5ce0-d99e-5a6f" />
       </infoLinks>
     </selectionEntry>
     <selectionEntry id="0ca6-3d84-3110-0c9a" name="Priestess (1d6-1)" type="unit" hidden="false" collective="false" import="true">
-      <profiles><profile id="3136-d2f7-bc48-f333" name="Priestess (1d6-1)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1"><characteristics>
-        <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6-1</characteristic>
-        <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
-        <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
-        <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
-        <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
-        <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
-        <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
-        <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
-        <characteristic name="Notes" typeId="2710-22c1-de58-116c">Magic</characteristic>
-      </characteristics></profile></profiles>
-      <categoryLinks><categoryLink id="dcdd-1d78-e3ec-7abc" name="Magic User" targetId="9dd3-ddfe-630b-65c6" primary="true" hidden="false" /></categoryLinks>
+      <profiles>
+        <profile id="3136-d2f7-bc48-f333" name="Priestess (1d6-1)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6-1</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Magic</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="dcdd-1d78-e3ec-7abc" name="Magic User" targetId="9dd3-ddfe-630b-65c6" primary="true" hidden="false" />
+      </categoryLinks>
       <entryLinks>
         <entryLink id="0442-8bd7-32e5-70ef" name="Forest walkers" targetId="3df1-67a9-e6cd-bf1a" type="selectionEntry" hidden="false" collective="false" import="true" />
       </entryLinks>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="20" /></costs>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="20" />
+      </costs>
       <infoLinks>
         <infoLink id="ff6c-591e-664d-59dd" name="Stinging Swarm (1 MP)" hidden="false" type="rule" targetId="1831-fa38-08ba-9ac8" />
         <infoLink id="03ec-ef77-7f19-18c6" name="Etheric Wander (2 MP)" hidden="false" type="rule" targetId="f293-6d63-17aa-62ff" />
@@ -132,325 +184,587 @@
         <infoLink id="f72b-c3cb-8432-c7e5" name="Scorned Vengeance (4 MP)" hidden="false" type="rule" targetId="acef-fbf8-b0ba-96ee" />
         <infoLink id="c2d7-4b54-b3e4-d453" name="Jungle Savagery (5 MP)" hidden="false" type="rule" targetId="5312-7963-8b93-29c4" />
         <infoLink id="f6a0-250f-0fce-4fc0" name="Boundless Fertility (8 MP)" hidden="false" type="rule" targetId="f466-f9e1-c610-1edf" />
+        <infoLink id="503d-726c-dd08-519b" name="Magic" hidden="false" type="rule" targetId="d9f4-5ce0-d99e-5a6f" />
       </infoLinks>
     </selectionEntry>
     <selectionEntry id="8823-4f9a-436e-2c83" name="Crossbow warriors" type="unit" hidden="false" collective="false" import="true">
-      <profiles><profile id="bb3a-0acf-b49e-5e3a" name="Crossbow warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1"><characteristics>
-        <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
-        <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
-        <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
-        <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">2d6</characteristic>
-        <characteristic name="RA" typeId="b61f-d033-f928-87f2">4</characteristic>
-        <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
-        <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
-        <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
-        <characteristic name="Notes" typeId="2710-22c1-de58-116c">Powerful, Slow shot</characteristic>
-      </characteristics></profile></profiles>
-      <categoryLinks><categoryLink id="1c6c-c2a5-8e90-da81" name="Core Units" targetId="fd78-7310-aaf1-d819" primary="true" hidden="false" /></categoryLinks>
+      <profiles>
+        <profile id="bb3a-0acf-b49e-5e3a" name="Crossbow warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">2d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">4</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Powerful, Slow shot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="1c6c-c2a5-8e90-da81" name="Core Units" targetId="fd78-7310-aaf1-d819" primary="true" hidden="false" />
+      </categoryLinks>
       <entryLinks>
         <entryLink id="9691-8e8d-e4e5-9918" name="Forest walkers" targetId="3df1-67a9-e6cd-bf1a" type="selectionEntry" hidden="false" collective="false" import="true" />
         <entryLink id="651e-5e7c-eca0-21a2" name="Hero" targetId="5196-b704-c744-e3dc" type="selectionEntry" hidden="false" collective="false" import="true" />
       </entryLinks>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="30" /></costs>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="30" />
+      </costs>
+      <infoLinks>
+        <infoLink id="9257-7cee-e295-5b3d" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+        <infoLink id="1959-dfe4-3873-5fcd" name="Slow shot" hidden="false" type="rule" targetId="7c83-1a18-cb39-5149" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="7ab1-c369-33a3-5f28" name="Shield maidens" type="unit" hidden="false" collective="false" import="true">
-      <profiles><profile id="19e9-b9b3-1b37-14b7" name="Shield maidens" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1"><characteristics>
-        <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
-        <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
-        <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
-        <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
-        <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
-        <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
-        <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
-        <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
-        <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
-      </characteristics></profile></profiles>
-      <categoryLinks><categoryLink id="a924-a44b-5b77-7526" name="Core Units" targetId="fd78-7310-aaf1-d819" primary="true" hidden="false" /></categoryLinks>
+      <profiles>
+        <profile id="19e9-b9b3-1b37-14b7" name="Shield maidens" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="a924-a44b-5b77-7526" name="Core Units" targetId="fd78-7310-aaf1-d819" primary="true" hidden="false" />
+      </categoryLinks>
       <entryLinks>
         <entryLink id="f045-2ba1-7eda-a459" name="Forest walkers" targetId="3df1-67a9-e6cd-bf1a" type="selectionEntry" hidden="false" collective="false" import="true" />
         <entryLink id="ce11-4488-d3aa-7d42" name="Shieldwall" targetId="ca01-0a65-626b-95ed" type="selectionEntry" hidden="false" collective="false" import="true" />
         <entryLink id="54e4-7e4b-78ff-eebf" name="Hero" targetId="5196-b704-c744-e3dc" type="selectionEntry" hidden="false" collective="false" import="true" />
       </entryLinks>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="27" /></costs>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="27" />
+      </costs>
     </selectionEntry>
     <selectionEntry id="bfb7-33b4-6f19-ed2f" name="Warriors" type="unit" hidden="false" collective="false" import="true">
-      <profiles><profile id="391d-6ec4-f84d-9180" name="Warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1"><characteristics>
-        <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
-        <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
-        <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
-        <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
-        <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
-        <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
-        <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
-        <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
-        <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
-      </characteristics></profile></profiles>
-      <categoryLinks><categoryLink id="b3bf-bfa4-a5d3-9f19" name="Core Units" targetId="fd78-7310-aaf1-d819" primary="true" hidden="false" /></categoryLinks>
+      <profiles>
+        <profile id="391d-6ec4-f84d-9180" name="Warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="b3bf-bfa4-a5d3-9f19" name="Core Units" targetId="fd78-7310-aaf1-d819" primary="true" hidden="false" />
+      </categoryLinks>
       <entryLinks>
         <entryLink id="abc1-5878-8c95-a470" name="Forest walkers" targetId="3df1-67a9-e6cd-bf1a" type="selectionEntry" hidden="false" collective="false" import="true" />
         <entryLink id="deac-16ae-cbd1-85ca" name="Hero" targetId="5196-b704-c744-e3dc" type="selectionEntry" hidden="false" collective="false" import="true" />
       </entryLinks>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="24" /></costs>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="24" />
+      </costs>
     </selectionEntry>
     <selectionEntry id="85a4-194b-a3de-5e13" name="Anima warriors" type="unit" hidden="false" collective="false" import="true">
-      <profiles><profile id="fcc0-5458-eee6-3050" name="Anima warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1"><characteristics>
-        <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
-        <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
-        <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
-        <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
-        <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
-        <characteristic name="ML" typeId="991f-9f38-f25a-c335">3d6</characteristic>
-        <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
-        <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
-        <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
-      </characteristics></profile></profiles>
-      <categoryLinks><categoryLink id="55b2-30c1-25fe-5521" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" /></categoryLinks>
-      <selectionEntryGroups><selectionEntryGroup id="e7f9-8611-3c12-7521" name="Anima form" hidden="false" collective="false" import="true"><constraints><constraint id="d9d1-9419-f09d-ec30" type="max" field="selections" scope="parent" value="1" shared="false" percentValue="false" includeChildSelections="false" includeChildForces="false" /></constraints><entryLinks>
-        <entryLink id="ffec-8976-366f-73c1" name="Eagle warriors (Flyers)" targetId="8e75-9d3d-850f-6c0f" type="selectionEntry" hidden="false" collective="false" import="true" />
-        <entryLink id="c99a-8c46-1bb4-06e8" name="Lizard warriors (Fear, Forest walkers)" targetId="076c-fb91-a70c-5242" type="selectionEntry" hidden="false" collective="false" import="true" />
-        <entryLink id="3003-33d6-7763-d77a" name="Snake warriors (Forest walkers, Powerful)" targetId="2062-92b9-27c4-2d7c" type="selectionEntry" hidden="false" collective="false" import="true" />
-      </entryLinks></selectionEntryGroup></selectionEntryGroups>
+      <profiles>
+        <profile id="fcc0-5458-eee6-3050" name="Anima warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">3d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="55b2-30c1-25fe-5521" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="e7f9-8611-3c12-7521" name="Anima form" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="d9d1-9419-f09d-ec30" type="max" field="selections" scope="parent" value="1" shared="false" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <entryLinks>
+            <entryLink id="ffec-8976-366f-73c1" name="Eagle warriors (Flyers)" targetId="8e75-9d3d-850f-6c0f" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="c99a-8c46-1bb4-06e8" name="Lizard warriors (Fear, Forest walkers)" targetId="076c-fb91-a70c-5242" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="3003-33d6-7763-d77a" name="Snake warriors (Forest walkers, Powerful)" targetId="2062-92b9-27c4-2d7c" type="selectionEntry" hidden="false" collective="false" import="true" />
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
       <entryLinks>
         <entryLink id="b35e-ac7a-a040-2342" name="Hero" targetId="5196-b704-c744-e3dc" type="selectionEntry" hidden="false" collective="false" import="true" />
       </entryLinks>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="32" /></costs>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="32" />
+      </costs>
     </selectionEntry>
     <selectionEntry id="f14d-a62a-949c-d0fc" name="Flying snakes" type="unit" hidden="false" collective="false" import="true">
-      <profiles><profile id="ba28-3b6d-159d-1a5d" name="Flying snakes" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1"><characteristics>
-        <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
-        <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
-        <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">3</characteristic>
-        <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
-        <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
-        <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
-        <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
-        <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">2</characteristic>
-        <characteristic name="Notes" typeId="2710-22c1-de58-116c">Flyers</characteristic>
-      </characteristics></profile></profiles>
-      <categoryLinks><categoryLink id="0527-99ee-a5a2-b9d6" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" /></categoryLinks>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="26" /></costs>
+      <profiles>
+        <profile id="ba28-3b6d-159d-1a5d" name="Flying snakes" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">3</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">2</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Flyers</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="0527-99ee-a5a2-b9d6" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="26" />
+      </costs>
+      <infoLinks>
+        <infoLink id="d1ce-d35d-97ac-54d2" name="Flyers" hidden="false" type="rule" targetId="b0a8-7b43-d356-5566" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="b04c-73c8-dbc7-e0fe" name="Forest eagles" type="unit" hidden="false" collective="false" import="true">
-      <profiles><profile id="206a-a48a-8235-2b13" name="Forest eagles" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1"><characteristics>
-        <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
-        <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">3d6</characteristic>
-        <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">3</characteristic>
-        <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
-        <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
-        <characteristic name="ML" typeId="991f-9f38-f25a-c335">3d6</characteristic>
-        <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
-        <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">2</characteristic>
-        <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fierce, Flyers</characteristic>
-      </characteristics></profile></profiles>
-      <categoryLinks><categoryLink id="8d78-d224-f49c-98fc" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" /></categoryLinks>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="35" /></costs>
+      <profiles>
+        <profile id="206a-a48a-8235-2b13" name="Forest eagles" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">3d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">3</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">3d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">2</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fierce, Flyers</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="8d78-d224-f49c-98fc" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="35" />
+      </costs>
+      <infoLinks>
+        <infoLink id="d970-aa5d-142f-502e" name="Fierce" hidden="false" type="rule" targetId="0b40-8f83-f3d3-545f" />
+        <infoLink id="229e-7d40-00b0-5cc3" name="Flyers" hidden="false" type="rule" targetId="b0a8-7b43-d356-5566" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="70b1-2502-c5aa-f09b" name="Forest scorpions" type="unit" hidden="false" collective="false" import="true">
-      <profiles><profile id="e3ce-23b5-d029-bbe4" name="Forest scorpions" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1"><characteristics>
-        <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
-        <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
-        <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
-        <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
-        <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
-        <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
-        <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
-        <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
-        <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Forest walkers, Powerful</characteristic>
-      </characteristics></profile></profiles>
-      <categoryLinks><categoryLink id="c3a8-d03e-f0a7-af29" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" /></categoryLinks>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="44" /></costs>
+      <profiles>
+        <profile id="e3ce-23b5-d029-bbe4" name="Forest scorpions" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Forest walkers, Powerful</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="c3a8-d03e-f0a7-af29" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="44" />
+      </costs>
+      <infoLinks>
+        <infoLink id="c2f1-5b4b-5b03-5784" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="3b70-4b96-e7f3-5bd2" name="Forest walkers" hidden="false" type="rule" targetId="effc-e175-075b-5037" />
+        <infoLink id="253d-be90-b20d-58a8" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="0284-633b-b6b5-8913" name="Forest trolls" type="unit" hidden="false" collective="false" import="true">
-      <profiles><profile id="4e20-cd2d-a8a9-681e" name="Forest trolls" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1"><characteristics>
-        <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
-        <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">1d6</characteristic>
-        <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
-        <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
-        <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
-        <characteristic name="ML" typeId="991f-9f38-f25a-c335">3d6</characteristic>
-        <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">3d6</characteristic>
-        <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">5</characteristic>
-        <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Forest walkers, Powerful, Regenerate</characteristic>
-      </characteristics></profile></profiles>
-      <categoryLinks><categoryLink id="349f-6252-b53b-75e5" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" /></categoryLinks>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="70" /></costs>
+      <profiles>
+        <profile id="4e20-cd2d-a8a9-681e" name="Forest trolls" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">1d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">3d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">3d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">5</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Forest walkers, Powerful, Regenerate</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="349f-6252-b53b-75e5" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="70" />
+      </costs>
+      <infoLinks>
+        <infoLink id="0a82-6de0-8046-5c66" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="47a7-9099-6b71-5a27" name="Forest walkers" hidden="false" type="rule" targetId="effc-e175-075b-5037" />
+        <infoLink id="c7aa-72e7-f8db-57b0" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+        <infoLink id="e56c-3a93-b812-583e" name="Regenerate" hidden="false" type="rule" targetId="64cf-fc6b-b5ff-5ea4" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="1570-46bf-b4f1-cd51" name="Jungle swarm" type="unit" hidden="false" collective="false" import="true">
-      <profiles><profile id="2fba-943c-8ec4-1a92" name="Jungle swarm" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1"><characteristics>
-        <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
-        <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">1d6</characteristic>
-        <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">3</characteristic>
-        <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
-        <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
-        <characteristic name="ML" typeId="991f-9f38-f25a-c335">3d6</characteristic>
-        <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
-        <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">5</characteristic>
-        <characteristic name="Notes" typeId="2710-22c1-de58-116c">Impetuous, Powerful, Skirmish</characteristic>
-      </characteristics></profile></profiles>
-      <categoryLinks><categoryLink id="9feb-c6bf-47fd-b44b" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" /></categoryLinks>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="50" /></costs>
+      <profiles>
+        <profile id="2fba-943c-8ec4-1a92" name="Jungle swarm" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">1d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">3</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">3d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">5</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Impetuous, Powerful, Skirmish</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="9feb-c6bf-47fd-b44b" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="50" />
+      </costs>
+      <infoLinks>
+        <infoLink id="a2b2-10cb-2361-543b" name="Impetuous" hidden="false" type="rule" targetId="920f-7faf-bf5d-5038" />
+        <infoLink id="b5a4-f0e6-71b9-5db2" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+        <infoLink id="1932-bc02-af6e-5da8" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="23f0-a54c-e268-aa57" name="Scouts" type="unit" hidden="false" collective="false" import="true">
-      <profiles><profile id="9a65-e3ee-4709-9a6c" name="Scouts" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1"><characteristics>
-        <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
-        <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
-        <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
-        <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
-        <characteristic name="RA" typeId="b61f-d033-f928-87f2">3</characteristic>
-        <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
-        <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
-        <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">2</characteristic>
-        <characteristic name="Notes" typeId="2710-22c1-de58-116c">Forest walkers, Powerful, Slow shot</characteristic>
-      </characteristics></profile></profiles>
-      <categoryLinks><categoryLink id="fad2-c65d-13f0-3861" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" /></categoryLinks>
+      <profiles>
+        <profile id="9a65-e3ee-4709-9a6c" name="Scouts" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">3</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">2</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Forest walkers, Powerful, Slow shot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="fad2-c65d-13f0-3861" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
       <entryLinks>
         <entryLink id="999c-86b1-2544-525f" name="Parting shot" targetId="3049-3f1e-3358-61e5" type="selectionEntry" hidden="false" collective="false" import="true" />
         <entryLink id="a6fd-85cf-a107-393d" name="Swift" targetId="dd5f-0c36-d0b1-ec57" type="selectionEntry" hidden="false" collective="false" import="true" />
       </entryLinks>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="23" /></costs>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="23" />
+      </costs>
+      <infoLinks>
+        <infoLink id="6bfa-3064-4384-51c3" name="Forest walkers" hidden="false" type="rule" targetId="effc-e175-075b-5037" />
+        <infoLink id="6485-1022-4910-537e" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+        <infoLink id="f63b-3bd2-1e97-5185" name="Slow shot" hidden="false" type="rule" targetId="7c83-1a18-cb39-5149" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="8c10-68d8-8101-4af4" name="Terror bird flock" type="unit" hidden="false" collective="false" import="true">
-      <profiles><profile id="c543-d144-ac38-e401" name="Terror bird flock" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1"><characteristics>
-        <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
-        <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">3d6</characteristic>
-        <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
-        <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
-        <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
-        <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
-        <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
-        <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
-        <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fierce, Impetuous, Powerful</characteristic>
-      </characteristics></profile></profiles>
-      <categoryLinks><categoryLink id="db7b-a9fa-4bfe-3a42" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" /></categoryLinks>
+      <profiles>
+        <profile id="c543-d144-ac38-e401" name="Terror bird flock" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">3d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fierce, Impetuous, Powerful</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="db7b-a9fa-4bfe-3a42" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
       <entryLinks>
         <entryLink id="5062-d912-9f19-63d9" name="Fear" targetId="9213-5e3a-7bcd-2bd6" type="selectionEntry" hidden="false" collective="false" import="true" />
       </entryLinks>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="39" /></costs>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="39" />
+      </costs>
+      <infoLinks>
+        <infoLink id="7179-086b-fdef-5c70" name="Fierce" hidden="false" type="rule" targetId="0b40-8f83-f3d3-545f" />
+        <infoLink id="a863-54b2-cfe9-50f9" name="Impetuous" hidden="false" type="rule" targetId="920f-7faf-bf5d-5038" />
+        <infoLink id="8148-62a1-3712-5b1f" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="4a31-76a9-7084-be7a" name="Terror bird riders" type="unit" hidden="false" collective="false" import="true">
-      <profiles><profile id="8ee8-c0ce-68cc-a1c5" name="Terror bird riders" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1"><characteristics>
-        <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
-        <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">3d6</characteristic>
-        <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
-        <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
-        <characteristic name="RA" typeId="b61f-d033-f928-87f2">2</characteristic>
-        <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
-        <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
-        <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
-        <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fierce, Powerful</characteristic>
-      </characteristics></profile></profiles>
-      <categoryLinks><categoryLink id="9e12-d346-f523-4778" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" /></categoryLinks>
+      <profiles>
+        <profile id="8ee8-c0ce-68cc-a1c5" name="Terror bird riders" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">3d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">2</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fierce, Powerful</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="9e12-d346-f523-4778" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
       <entryLinks>
         <entryLink id="2a70-ae77-3437-b9ff" name="Fear" targetId="9213-5e3a-7bcd-2bd6" type="selectionEntry" hidden="false" collective="false" import="true" />
         <entryLink id="171a-525a-a784-fc1d" name="Scout" targetId="4379-17d1-950d-b43e" type="selectionEntry" hidden="false" collective="false" import="true" />
         <entryLink id="0fcf-3301-a848-0ad0" name="Swift" targetId="dd5f-0c36-d0b1-ec57" type="selectionEntry" hidden="false" collective="false" import="true" />
       </entryLinks>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="45" /></costs>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="45" />
+      </costs>
+      <infoLinks>
+        <infoLink id="a620-24dc-4d62-5bc6" name="Fierce" hidden="false" type="rule" targetId="0b40-8f83-f3d3-545f" />
+        <infoLink id="1e4e-3c43-4ca0-5a71" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="56c6-d159-abe2-a3a6" name="Tree elementals" type="unit" hidden="false" collective="false" import="true">
-      <profiles><profile id="fd6c-72c3-2b58-e497" name="Tree elementals" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1"><characteristics>
-        <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
-        <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
-        <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
-        <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
-        <characteristic name="RA" typeId="b61f-d033-f928-87f2">1</characteristic>
-        <characteristic name="ML" typeId="991f-9f38-f25a-c335">3d6</characteristic>
-        <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">3d6</characteristic>
-        <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">5</characteristic>
-        <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Forest walkers, Powerful</characteristic>
-      </characteristics></profile></profiles>
-      <categoryLinks><categoryLink id="918b-0261-61c9-61b8" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" /></categoryLinks>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="70" /></costs>
+      <profiles>
+        <profile id="fd6c-72c3-2b58-e497" name="Tree elementals" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">1</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">3d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">3d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">5</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Forest walkers, Powerful</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="918b-0261-61c9-61b8" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="70" />
+      </costs>
+      <infoLinks>
+        <infoLink id="0216-98dd-8989-5001" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="63f5-f762-146b-5cea" name="Forest walkers" hidden="false" type="rule" targetId="effc-e175-075b-5037" />
+        <infoLink id="6e92-3114-22ee-5754" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="318c-7dd3-9c1f-5d79" name="Ziggurat guards" type="unit" hidden="false" collective="false" import="true">
-      <profiles><profile id="fbc5-2c43-a9e3-8734" name="Ziggurat guards" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1"><characteristics>
-        <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
-        <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
-        <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
-        <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
-        <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
-        <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
-        <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
-        <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
-        <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Resolute</characteristic>
-      </characteristics></profile></profiles>
-      <categoryLinks><categoryLink id="6eaf-8af1-4e09-18c3" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" /></categoryLinks>
+      <profiles>
+        <profile id="fbc5-2c43-a9e3-8734" name="Ziggurat guards" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Resolute</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="6eaf-8af1-4e09-18c3" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
       <entryLinks>
         <entryLink id="4f52-ef3c-a46b-cd3a" name="Forest walkers" targetId="3df1-67a9-e6cd-bf1a" type="selectionEntry" hidden="false" collective="false" import="true" />
         <entryLink id="005c-00fd-2cd9-450d" name="Shieldwall" targetId="ca01-0a65-626b-95ed" type="selectionEntry" hidden="false" collective="false" import="true" />
         <entryLink id="712a-79a3-0998-dafc" name="Hero" targetId="5196-b704-c744-e3dc" type="selectionEntry" hidden="false" collective="false" import="true" />
       </entryLinks>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="43" /></costs>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="43" />
+      </costs>
+      <infoLinks>
+        <infoLink id="c23f-d32d-cddb-51e4" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="6a0d-72a3-40e2-557e" name="Resolute" hidden="false" type="rule" targetId="a140-3a16-229b-5a42" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="ffee-193d-5793-44f8" name="Ziggurat male guards" type="unit" hidden="false" collective="false" import="true">
-      <profiles><profile id="778d-9f31-734b-cf93" name="Ziggurat male guards" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1"><characteristics>
-        <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
-        <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
-        <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
-        <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
-        <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
-        <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
-        <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
-        <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
-        <characteristic name="Notes" typeId="2710-22c1-de58-116c">Resolute</characteristic>
-      </characteristics></profile></profiles>
-      <categoryLinks><categoryLink id="efe4-2e11-ca8d-32be" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" /></categoryLinks>
+      <profiles>
+        <profile id="778d-9f31-734b-cf93" name="Ziggurat male guards" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Resolute</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="efe4-2e11-ca8d-32be" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
       <entryLinks>
         <entryLink id="d9a5-bbd8-fd52-a061" name="Forest walkers" targetId="3df1-67a9-e6cd-bf1a" type="selectionEntry" hidden="false" collective="false" import="true" />
         <entryLink id="cdfb-0cdd-bf96-4caa" name="Shieldwall" targetId="ca01-0a65-626b-95ed" type="selectionEntry" hidden="false" collective="false" import="true" />
       </entryLinks>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="33" /></costs>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="33" />
+      </costs>
+      <infoLinks>
+        <infoLink id="ad1c-09ce-4b65-590e" name="Resolute" hidden="false" type="rule" targetId="a140-3a16-229b-5a42" />
+      </infoLinks>
     </selectionEntry>
   </selectionEntries>
   <sharedSelectionEntries>
     <selectionEntry id="3df1-67a9-e6cd-bf1a" name="Forest walkers" type="upgrade" hidden="false" collective="false" import="true">
-      <constraints><constraint id="b1ad-5d62-5870-24d0" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" /></constraints>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" /></costs>
+      <constraints>
+        <constraint id="b1ad-5d62-5870-24d0" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+      <infoLinks>
+        <infoLink id="01a3-715c-299d-5ba0" name="Forest walkers" hidden="false" type="rule" targetId="effc-e175-075b-5037" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="ca01-0a65-626b-95ed" name="Shieldwall" type="upgrade" hidden="false" collective="false" import="true">
-      <constraints><constraint id="b579-5700-940f-db03" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" /></constraints>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" /></costs>
+      <constraints>
+        <constraint id="b579-5700-940f-db03" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+      <infoLinks>
+        <infoLink id="dfcf-f6a2-7bdd-5750" name="Shieldwall" hidden="false" type="rule" targetId="c852-f667-5cad-5e14" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="5196-b704-c744-e3dc" name="Hero" type="upgrade" hidden="false" collective="false" import="true">
-      <constraints><constraint id="7e40-7bef-9811-d1aa" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" /><constraint id="00fe-bcaf-4846-d927" type="max" field="selections" scope="roster" value="1" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="true" /></constraints>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="10" /></costs>
-      <infoLinks><infoLink id="589c-844a-3597-365c" name="Hero" hidden="false" type="rule" targetId="80b3-46c5-8aa9-205f" /></infoLinks>
+      <constraints>
+        <constraint id="7e40-7bef-9811-d1aa" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+        <constraint id="00fe-bcaf-4846-d927" type="max" field="selections" scope="roster" value="1" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="true" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="10" />
+      </costs>
+      <infoLinks>
+        <infoLink id="589c-844a-3597-365c" name="Hero" hidden="false" type="rule" targetId="80b3-46c5-8aa9-205f" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="3049-3f1e-3358-61e5" name="Parting shot" type="upgrade" hidden="false" collective="false" import="true">
-      <constraints><constraint id="1bdf-3f52-dd36-eb27" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" /></constraints>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" /></costs>
+      <constraints>
+        <constraint id="1bdf-3f52-dd36-eb27" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+      <infoLinks>
+        <infoLink id="7184-1dc1-fa54-5412" name="Parting shot" hidden="false" type="rule" targetId="8f9d-1ba8-41d8-5bbd" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="dd5f-0c36-d0b1-ec57" name="Swift" type="upgrade" hidden="false" collective="false" import="true">
-      <constraints><constraint id="56cc-e972-a9e6-cce5" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" /></constraints>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" /></costs>
+      <constraints>
+        <constraint id="56cc-e972-a9e6-cce5" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+      <infoLinks>
+        <infoLink id="38dc-55ad-bab0-5ab0" name="Swift" hidden="false" type="rule" targetId="75eb-885d-7ac1-52e1" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="9213-5e3a-7bcd-2bd6" name="Fear" type="upgrade" hidden="false" collective="false" import="true">
-      <constraints><constraint id="bcf0-e342-f53b-1dfc" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" /></constraints>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="10" /></costs>
+      <constraints>
+        <constraint id="bcf0-e342-f53b-1dfc" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="10" />
+      </costs>
+      <infoLinks>
+        <infoLink id="829a-3713-71f7-586d" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="4379-17d1-950d-b43e" name="Scout" type="upgrade" hidden="false" collective="false" import="true">
-      <constraints><constraint id="7eb3-90cb-bb08-b79c" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" /></constraints>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" /></costs>
+      <constraints>
+        <constraint id="7eb3-90cb-bb08-b79c" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
     </selectionEntry>
     <selectionEntry id="8e75-9d3d-850f-6c0f" name="Eagle warriors (Flyers)" type="upgrade" hidden="false" collective="false" import="true">
-      <constraints><constraint id="c9bf-9a3a-c270-87c9" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" /></constraints>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="10" /></costs>
+      <constraints>
+        <constraint id="c9bf-9a3a-c270-87c9" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="10" />
+      </costs>
+      <infoLinks>
+        <infoLink id="a5f5-e70e-cf67-5272" name="Flyers" hidden="false" type="rule" targetId="b0a8-7b43-d356-5566" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="076c-fb91-a70c-5242" name="Lizard warriors (Fear, Forest walkers)" type="upgrade" hidden="false" collective="false" import="true">
-      <constraints><constraint id="570c-7968-12fc-c140" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" /></constraints>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="15" /></costs>
+      <constraints>
+        <constraint id="570c-7968-12fc-c140" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="15" />
+      </costs>
+      <infoLinks>
+        <infoLink id="ef00-eb38-27f4-537e" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="3261-ad4e-2bab-59fc" name="Forest walkers" hidden="false" type="rule" targetId="effc-e175-075b-5037" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="2062-92b9-27c4-2d7c" name="Snake warriors (Forest walkers, Powerful)" type="upgrade" hidden="false" collective="false" import="true">
-      <constraints><constraint id="a58a-78ef-c45a-ded2" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" /></constraints>
-      <costs><cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="10" /></costs>
+      <constraints>
+        <constraint id="a58a-78ef-c45a-ded2" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="10" />
+      </costs>
+      <infoLinks>
+        <infoLink id="164c-0be0-ecbe-53b1" name="Forest walkers" hidden="false" type="rule" targetId="effc-e175-075b-5037" />
+        <infoLink id="9d88-2601-c230-5061" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+      </infoLinks>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedRules>
-    <rule id="1831-fa38-08ba-9ac8" name="Stinging Swarm (1 MP)" hidden="false" publicationId="ac00-80d0-2848-a559" page="2"><description>Shooting phase. The priestess gains a ranged attack (SH 1d6, RA 2) for this phase. Extra MP may improve the attack: 2 MP per +1d6 SH, 1 MP per +1 RA, or 1 MP for Powerful.</description></rule>
-    <rule id="f293-6d63-17aa-62ff" name="Etheric Wander (2 MP)" hidden="false" publicationId="ac00-80d0-2848-a559" page="2"><description>Movement phase. Select a friendly unit within 2 BW of the priestess. For this turn, increase its MT by 1d6 and MV by 1.</description></rule>
-    <rule id="f97e-34e1-b7db-e183" name="Venomise (3 MP)" hidden="false" publicationId="ac00-80d0-2848-a559" page="2"><description>Melee phase. Grant Powerful for this turn to every friendly unit within 3 BW of the priestess.</description></rule>
-    <rule id="acef-fbf8-b0ba-96ee" name="Scorned Vengeance (4 MP)" hidden="false" publicationId="ac00-80d0-2848-a559" page="2"><description>Protection and morale phase. Each enemy within 3 BW of the priestess that was hit this turn suffers one extra automatic hit. If the priestess was hit this turn, each enemy unit responsible for hitting her also suffers one extra automatic hit.</description></rule>
-    <rule id="5312-7963-8b93-29c4" name="Jungle Savagery (5 MP)" hidden="false" publicationId="ac00-80d0-2848-a559" page="2"><description>Protection and morale phase. Enemies inside woodland or wooded hills, or no more than 1 BW from either, suffer one automatic hit and gain Wavering for the turn; Resolute is temporarily removed if present.</description></rule>
-    <rule id="f466-f9e1-c610-1edf" name="Boundless Fertility (8 MP)" hidden="false" publicationId="ac00-80d0-2848-a559" page="2"><description>Initiative phase. This turn, the friendly queen uses Rally for 2 CP rather than 3 CP. The priestess, plus every friendly unit in woodland or wooded hills, receives PR +1d6, Resolute and Regenerate until the turn ends.</description></rule>
+    <rule id="1831-fa38-08ba-9ac8" name="Stinging Swarm (1 MP)" hidden="false" publicationId="ac00-80d0-2848-a559" page="2">
+      <description>Shooting phase. The priestess gains a ranged attack (SH 1d6, RA 2) for this phase. Extra MP may improve the attack: 2 MP per +1d6 SH, 1 MP per +1 RA, or 1 MP for Powerful.</description>
+    </rule>
+    <rule id="f293-6d63-17aa-62ff" name="Etheric Wander (2 MP)" hidden="false" publicationId="ac00-80d0-2848-a559" page="2">
+      <description>Movement phase. Select a friendly unit within 2 BW of the priestess. For this turn, increase its MT by 1d6 and MV by 1.</description>
+    </rule>
+    <rule id="f97e-34e1-b7db-e183" name="Venomise (3 MP)" hidden="false" publicationId="ac00-80d0-2848-a559" page="2">
+      <description>Melee phase. Grant Powerful for this turn to every friendly unit within 3 BW of the priestess.</description>
+    </rule>
+    <rule id="acef-fbf8-b0ba-96ee" name="Scorned Vengeance (4 MP)" hidden="false" publicationId="ac00-80d0-2848-a559" page="2">
+      <description>Protection and morale phase. Each enemy within 3 BW of the priestess that was hit this turn suffers one extra automatic hit. If the priestess was hit this turn, each enemy unit responsible for hitting her also suffers one extra automatic hit.</description>
+    </rule>
+    <rule id="5312-7963-8b93-29c4" name="Jungle Savagery (5 MP)" hidden="false" publicationId="ac00-80d0-2848-a559" page="2">
+      <description>Protection and morale phase. Enemies inside woodland or wooded hills, or no more than 1 BW from either, suffer one automatic hit and gain Wavering for the turn; Resolute is temporarily removed if present.</description>
+    </rule>
+    <rule id="f466-f9e1-c610-1edf" name="Boundless Fertility (8 MP)" hidden="false" publicationId="ac00-80d0-2848-a559" page="2">
+      <description>Initiative phase. This turn, the friendly queen uses Rally for 2 CP rather than 3 CP. The priestess, plus every friendly unit in woodland or wooded hills, receives PR +1d6, Resolute and Regenerate until the turn ends.</description>
+    </rule>
   </sharedRules>
 </catalogue>

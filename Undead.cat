@@ -1,0 +1,800 @@
+<?xml version='1.0' encoding='utf-8'?>
+<catalogue id="f5cb-f3c0-7860-51fd" name="Undead" revision="1" battleScribeVersion="2.03" gameSystemId="6e44-54cf-a3e9-0c43" gameSystemRevision="3" library="false" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <selectionEntries>
+    <selectionEntry id="c02c-ba5d-bf98-5dbb" name="Vampire Lord (1d6+2)" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="89e7-fe24-2a52-53a1" name="Vampire Lord (1d6+2)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6+2</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">3d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">3d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">6</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Undead</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="aade-f84c-1637-5ddc" name="Commander" targetId="3785-08b2-e8a0-fffb" primary="true" hidden="false" />
+      </categoryLinks>
+      <entryLinks>
+        <entryLink id="881d-838a-6e86-5134" name="Flyers" targetId="3b80-3cc6-975a-5afb" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="ae49-f67b-82a1-536a" name="Powerful" targetId="a40e-0fed-96cb-5583" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="9281-0d5e-401a-5a0d" name="Regenerate" targetId="1c54-5bdb-8a5c-51d6" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="fb4f-9748-fa9b-56e7" name="Skirmish" targetId="e86d-1fd4-281d-5a96" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="148" />
+      </costs>
+      <infoLinks>
+        <infoLink id="0096-42cb-ae3a-5d0d" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="7df0-e57a-e9ff-5770" name="Undead" hidden="false" type="rule" targetId="5509-c240-e10d-54f5" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="89e0-f6a8-5034-552c" name="Vampire Lord (1d6+1)" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="1d22-85ae-6b03-54ef" name="Vampire Lord (1d6+1)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6+1</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">3d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">3d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">6</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Undead</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="735f-5fd8-dc20-5948" name="Commander" targetId="3785-08b2-e8a0-fffb" primary="true" hidden="false" />
+      </categoryLinks>
+      <entryLinks>
+        <entryLink id="a714-de39-111e-5b54" name="Flyers" targetId="3b80-3cc6-975a-5afb" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="d3ba-a680-0208-519c" name="Powerful" targetId="a40e-0fed-96cb-5583" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="7e8e-4e8e-facd-5da9" name="Regenerate" targetId="1c54-5bdb-8a5c-51d6" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="2ad7-b9dc-879a-534f" name="Skirmish" targetId="e86d-1fd4-281d-5a96" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="127" />
+      </costs>
+      <infoLinks>
+        <infoLink id="095b-376c-454b-5ba9" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="bd68-6818-99c6-5640" name="Undead" hidden="false" type="rule" targetId="5509-c240-e10d-54f5" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="0481-da23-f8ee-5b06" name="Undead Lord (1d6)" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="2d38-9d4d-a15a-56e6" name="Undead Lord (1d6)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">6</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Undead</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="1ee0-a814-eae5-5e7d" name="Commander" targetId="3785-08b2-e8a0-fffb" primary="true" hidden="false" />
+      </categoryLinks>
+      <entryLinks>
+        <entryLink id="b8f0-7d6e-9a9b-50c1" name="Powerful" targetId="a40e-0fed-96cb-5583" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="2cf5-2dab-34f7-5c9d" name="Regenerate" targetId="1c54-5bdb-8a5c-51d6" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="88" />
+      </costs>
+      <infoLinks>
+        <infoLink id="de9f-8475-ef54-550e" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="8acd-4848-7789-5625" name="Undead" hidden="false" type="rule" targetId="5509-c240-e10d-54f5" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="3bb3-f1fd-1b2b-5af2" name="Undead Lord (1d6-1)" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="e785-5fee-eb36-597b" name="Undead Lord (1d6-1)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6-1</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">6</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Undead</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="248d-fa4a-726f-553c" name="Commander" targetId="3785-08b2-e8a0-fffb" primary="true" hidden="false" />
+      </categoryLinks>
+      <entryLinks>
+        <entryLink id="0d9a-a9df-f3b8-5f01" name="Powerful" targetId="a40e-0fed-96cb-5583" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="8bed-c194-aefc-5950" name="Regenerate" targetId="1c54-5bdb-8a5c-51d6" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="82" />
+      </costs>
+      <infoLinks>
+        <infoLink id="540d-6a0b-8855-528b" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="5040-9e78-78c5-5de3" name="Undead" hidden="false" type="rule" targetId="5509-c240-e10d-54f5" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="fbde-643b-d43b-52a4" name="Liche (1d6+2)" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="65fb-f600-8c31-5560" name="Liche (1d6+2)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6+2</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">6</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Magic, Undead</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="86ad-a3dc-3a2d-5d98" name="Magic User" targetId="9dd3-ddfe-630b-65c6" primary="true" hidden="false" />
+      </categoryLinks>
+      <entryLinks>
+        <entryLink id="76b6-c56c-1eb3-5294" name="Regenerate" targetId="1c54-5bdb-8a5c-51d6" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="118" />
+      </costs>
+      <infoLinks>
+        <infoLink id="d3c9-a185-9eb2-5b70" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="05cf-4a01-4379-584b" name="Magic" hidden="false" type="rule" targetId="d9f4-5ce0-d99e-5a6f" />
+        <infoLink id="ff2d-ed12-5698-5978" name="Undead" hidden="false" type="rule" targetId="5509-c240-e10d-54f5" />
+        <infoLink id="7627-61bf-d130-5195" name="Necrotic Blast (1 MP)" hidden="false" type="rule" targetId="d94f-cdc2-4463-5e1b" />
+        <infoLink id="69dd-962e-8c73-54b3" name="Drive Forth The Restless Dead (2 MP)" hidden="false" type="rule" targetId="8494-1f52-ca50-5a6e" />
+        <infoLink id="d14f-c72b-3203-5f19" name="Dominate The Lifeless Host (3 MP)" hidden="false" type="rule" targetId="9739-9141-6352-5723" />
+        <infoLink id="59a3-dc03-721c-5957" name="Rotting Touch (4 MP)" hidden="false" type="rule" targetId="d2ab-11e8-cf78-5bb6" />
+        <infoLink id="43a6-f19e-6683-52c0" name="Summon The Fresh Dead (6 MP)" hidden="false" type="rule" targetId="cd6b-80d2-aef1-5fb2" />
+        <infoLink id="6a32-278d-896a-55de" name="Onward The Shambling Horde (8 MP)" hidden="false" type="rule" targetId="cba1-d1c6-c29e-52cf" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="f930-3ac0-6117-5b8f" name="Liche (1d6+1)" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="21fd-efd3-60af-5969" name="Liche (1d6+1)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6+1</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">6</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Magic, Undead</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="0b78-8d51-8b6d-55fd" name="Magic User" targetId="9dd3-ddfe-630b-65c6" primary="true" hidden="false" />
+      </categoryLinks>
+      <entryLinks>
+        <entryLink id="2110-01f2-328e-5a1e" name="Regenerate" targetId="1c54-5bdb-8a5c-51d6" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="107" />
+      </costs>
+      <infoLinks>
+        <infoLink id="520c-81b3-cec8-5df2" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="adc4-d66c-39a7-53f6" name="Magic" hidden="false" type="rule" targetId="d9f4-5ce0-d99e-5a6f" />
+        <infoLink id="140d-bc2d-e2b9-5a95" name="Undead" hidden="false" type="rule" targetId="5509-c240-e10d-54f5" />
+        <infoLink id="57a0-be86-3828-51f8" name="Necrotic Blast (1 MP)" hidden="false" type="rule" targetId="d94f-cdc2-4463-5e1b" />
+        <infoLink id="7ba0-2021-70cd-5e00" name="Drive Forth The Restless Dead (2 MP)" hidden="false" type="rule" targetId="8494-1f52-ca50-5a6e" />
+        <infoLink id="a708-0e9f-28f9-59c5" name="Dominate The Lifeless Host (3 MP)" hidden="false" type="rule" targetId="9739-9141-6352-5723" />
+        <infoLink id="f193-9c9d-187f-5a31" name="Rotting Touch (4 MP)" hidden="false" type="rule" targetId="d2ab-11e8-cf78-5bb6" />
+        <infoLink id="0b9c-3847-9911-5fb1" name="Summon The Fresh Dead (6 MP)" hidden="false" type="rule" targetId="cd6b-80d2-aef1-5fb2" />
+        <infoLink id="dbd3-6d3f-e977-571f" name="Onward The Shambling Horde (8 MP)" hidden="false" type="rule" targetId="cba1-d1c6-c29e-52cf" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="bc0a-ce7a-b5eb-5774" name="Necromancer (1d6)" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="0091-a516-1b7b-58ce" name="Necromancer (1d6)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Magic</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="977d-ffc0-70b3-5d6d" name="Magic User" targetId="9dd3-ddfe-630b-65c6" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="64" />
+      </costs>
+      <infoLinks>
+        <infoLink id="8627-6ac8-925c-550f" name="Magic" hidden="false" type="rule" targetId="d9f4-5ce0-d99e-5a6f" />
+        <infoLink id="acbf-1493-200c-5086" name="Necrotic Blast (1 MP)" hidden="false" type="rule" targetId="d94f-cdc2-4463-5e1b" />
+        <infoLink id="3a00-e3ab-0801-542a" name="Drive Forth The Restless Dead (2 MP)" hidden="false" type="rule" targetId="8494-1f52-ca50-5a6e" />
+        <infoLink id="9b98-60c1-de57-5d28" name="Dominate The Lifeless Host (3 MP)" hidden="false" type="rule" targetId="9739-9141-6352-5723" />
+        <infoLink id="39e7-11bf-ac44-5658" name="Rotting Touch (4 MP)" hidden="false" type="rule" targetId="d2ab-11e8-cf78-5bb6" />
+        <infoLink id="6d2c-9858-e92d-54e1" name="Summon The Fresh Dead (6 MP)" hidden="false" type="rule" targetId="cd6b-80d2-aef1-5fb2" />
+        <infoLink id="ccbc-462b-970a-5fd2" name="Onward The Shambling Horde (8 MP)" hidden="false" type="rule" targetId="cba1-d1c6-c29e-52cf" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="b7c5-b630-00b0-598c" name="Necromancer (1d6-1)" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="b084-1ce2-2d67-5044" name="Necromancer (1d6-1)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6-1</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Magic</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="e724-9224-cbaf-5f5f" name="Magic User" targetId="9dd3-ddfe-630b-65c6" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="60" />
+      </costs>
+      <infoLinks>
+        <infoLink id="06cb-2c9d-6e8e-54bb" name="Magic" hidden="false" type="rule" targetId="d9f4-5ce0-d99e-5a6f" />
+        <infoLink id="8654-3861-7914-5f32" name="Necrotic Blast (1 MP)" hidden="false" type="rule" targetId="d94f-cdc2-4463-5e1b" />
+        <infoLink id="c89c-2fe6-284c-515a" name="Drive Forth The Restless Dead (2 MP)" hidden="false" type="rule" targetId="8494-1f52-ca50-5a6e" />
+        <infoLink id="245b-0ea0-9ada-572c" name="Dominate The Lifeless Host (3 MP)" hidden="false" type="rule" targetId="9739-9141-6352-5723" />
+        <infoLink id="f5e2-ff45-96bc-548d" name="Rotting Touch (4 MP)" hidden="false" type="rule" targetId="d2ab-11e8-cf78-5bb6" />
+        <infoLink id="09bb-6321-d5a4-5da7" name="Summon The Fresh Dead (6 MP)" hidden="false" type="rule" targetId="cd6b-80d2-aef1-5fb2" />
+        <infoLink id="c599-ab62-b7fc-56b9" name="Onward The Shambling Horde (8 MP)" hidden="false" type="rule" targetId="cba1-d1c6-c29e-52cf" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="658b-b96e-d384-599a" name="Skeletal archers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="45ed-8b2d-767a-54e3" name="Skeletal archers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">1d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">2d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">3</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">6</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Undead</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="4ce9-6c19-60d2-55e8" name="Core Units" targetId="fd78-7310-aaf1-d819" primary="true" hidden="false" />
+      </categoryLinks>
+      <entryLinks>
+        <entryLink id="0cbf-fdc3-a6a1-5c77" name="Powerful + Slow shot" targetId="7610-471a-fbed-5765" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="49be-cb4b-bc0a-5d8d" name="Regenerate" targetId="1c54-5bdb-8a5c-51d6" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="30d2-726a-c0fe-58fd" name="Choose up to one" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="77e9-4310-808b-55d3" type="max" field="selections" scope="parent" value="1" shared="false" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <entryLinks>
+            <entryLink id="adf5-3792-8b8f-5c8d" name="Skirmish" targetId="e86d-1fd4-281d-5a96" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="88e1-7506-dd73-5456" name="Water walkers" targetId="4feb-3a20-0e6b-5b2b" type="selectionEntry" hidden="false" collective="false" import="true" />
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="58" />
+      </costs>
+      <infoLinks>
+        <infoLink id="4d04-dad4-88e1-58ab" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="fefe-4b64-20ee-5a5c" name="Undead" hidden="false" type="rule" targetId="5509-c240-e10d-54f5" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="66c4-90db-7a86-5fcf" name="Skeletal riders" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="59d9-4402-289b-5e6d" name="Skeletal riders" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">1d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">6</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Undead</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="a459-896f-a1f6-537b" name="Core Units" targetId="fd78-7310-aaf1-d819" primary="true" hidden="false" />
+      </categoryLinks>
+      <entryLinks>
+        <entryLink id="c99c-efb9-07db-536b" name="Regenerate" targetId="1c54-5bdb-8a5c-51d6" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="b8ba-d657-8f04-5cff" name="Skirmish" targetId="e86d-1fd4-281d-5a96" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="46" />
+      </costs>
+      <infoLinks>
+        <infoLink id="d0cf-1304-0d51-5115" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="de98-6dbb-c80b-5af0" name="Undead" hidden="false" type="rule" targetId="5509-c240-e10d-54f5" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="037c-a430-840d-5afd" name="Skeletal warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="f060-cc77-71d6-5c04" name="Skeletal warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">1d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">6</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Undead</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="5654-0db6-8b6a-5787" name="Core Units" targetId="fd78-7310-aaf1-d819" primary="true" hidden="false" />
+      </categoryLinks>
+      <entryLinks>
+        <entryLink id="7b2c-4879-0270-5059" name="Regenerate" targetId="1c54-5bdb-8a5c-51d6" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="7aa7-260c-3089-56b9" name="Choose up to one" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="1251-3840-a5d4-59f9" type="max" field="selections" scope="parent" value="1" shared="false" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <entryLinks>
+            <entryLink id="8020-000b-202a-5122" name="Skirmish" targetId="e86d-1fd4-281d-5a96" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="ac6d-043d-3d69-58ad" name="Water walkers" targetId="4feb-3a20-0e6b-5b2b" type="selectionEntry" hidden="false" collective="false" import="true" />
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="34" />
+      </costs>
+      <infoLinks>
+        <infoLink id="0f66-3059-8eaf-562f" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="a60b-cfd0-9d39-5c42" name="Undead" hidden="false" type="rule" targetId="5509-c240-e10d-54f5" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="5288-ae95-d468-5a65" name="Zombies" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="3924-29b5-a283-56f9" name="Zombies" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">1d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">6</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Undead</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="a4e7-79c3-ec5e-5bf1" name="Core Units" targetId="fd78-7310-aaf1-d819" primary="true" hidden="false" />
+      </categoryLinks>
+      <entryLinks>
+        <entryLink id="a82c-2006-3e1a-5f33" name="Regenerate" targetId="1c54-5bdb-8a5c-51d6" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="7066-f5f2-34bd-5e5a" name="Impetuous" targetId="78e8-8aad-a9a7-5768" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="40" />
+      </costs>
+      <infoLinks>
+        <infoLink id="3fcb-1602-8258-5e61" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="6ad3-dc9d-7e7f-527e" name="Undead" hidden="false" type="rule" targetId="5509-c240-e10d-54f5" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="b9b9-9eeb-4914-5a4f" name="Bat swarms" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="c389-4912-da98-5053" name="Bat swarms" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">4</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Flyers</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="9012-d4a8-e1f7-5635" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="54" />
+      </costs>
+      <infoLinks>
+        <infoLink id="097e-404e-2eab-5d98" name="Flyers" hidden="false" type="rule" targetId="b0a8-7b43-d356-5566" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="f218-8b6c-0acb-5329" name="Dire wolves" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="de96-8372-adb9-5f55" name="Dire wolves" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fierce, Impetuous</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="d0f6-0721-7b15-5726" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="26" />
+      </costs>
+      <infoLinks>
+        <infoLink id="a47d-3fa4-544b-54db" name="Fierce" hidden="false" type="rule" targetId="0b40-8f83-f3d3-545f" />
+        <infoLink id="1280-5d54-cae6-5a1c" name="Impetuous" hidden="false" type="rule" targetId="920f-7faf-bf5d-5038" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="cb30-0804-2b8d-59d1" name="Gargoyles" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="055f-55c0-050b-5e45" name="Gargoyles" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">3d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">3</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Flyers</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="6bfb-9dc9-9872-548b" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="60" />
+      </costs>
+      <infoLinks>
+        <infoLink id="007a-e2a7-b6ee-5afc" name="Flyers" hidden="false" type="rule" targetId="b0a8-7b43-d356-5566" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="118d-24f0-0f12-5cc7" name="Ghouls" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="e36b-1334-6806-55a0" name="Ghouls" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Skirmish</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="1a2c-2a16-d106-5f99" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="33" />
+      </costs>
+      <infoLinks>
+        <infoLink id="5482-0717-3c15-54f0" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="af5d-6b0a-e043-5a00" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="cb29-fc17-7b6f-5efd" name="Giant vultures" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="d3a0-92d6-de6d-594b" name="Giant vultures" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">3</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Flyers</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="f0de-cef8-6471-5bed" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="49" />
+      </costs>
+      <infoLinks>
+        <infoLink id="f1b3-7cd3-34c2-5313" name="Flyers" hidden="false" type="rule" targetId="b0a8-7b43-d356-5566" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="79e9-cd85-2302-520a" name="Grave grubs" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="a19a-5607-cec0-5e12" name="Grave grubs" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">1d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">3d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">5</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Skirmishers</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="cf1d-ee53-c129-5373" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="45" />
+      </costs>
+      <infoLinks>
+        <infoLink id="7baf-3499-b8ed-562a" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="6910-461d-fec7-5cf2" name="Undead ballistae" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="f433-9773-0093-56d6" name="Undead ballistae" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">1d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">2d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">5</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">6</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Undead</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="5612-aa2f-165d-5bc4" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <entryLinks>
+        <entryLink id="f784-22d9-ce28-5795" name="Defensive" targetId="69e1-3789-de6a-50e8" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="75" />
+      </costs>
+      <infoLinks>
+        <infoLink id="876c-e562-1370-5e82" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="8796-d83d-d845-516e" name="Undead" hidden="false" type="rule" targetId="5509-c240-e10d-54f5" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="7bf2-6017-f2a7-5f15" name="Undead catapults" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="0501-cebf-bb49-54c8" name="Undead catapults" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">1d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">3d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">6</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">6</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Defensive, Fear, Powerful, Slow shot, Undead</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="de6a-e557-4d9d-5a07" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="87" />
+      </costs>
+      <infoLinks>
+        <infoLink id="2804-2d44-7362-5205" name="Defensive" hidden="false" type="rule" targetId="ca8b-2d5f-019f-5877" />
+        <infoLink id="82f6-3257-0fcf-5864" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="3f5f-eb8f-3332-50da" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+        <infoLink id="dbd9-adf5-5916-5cfc" name="Slow shot" hidden="false" type="rule" targetId="7c83-1a18-cb39-5149" />
+        <infoLink id="be94-61b7-d1e2-56ee" name="Undead" hidden="false" type="rule" targetId="5509-c240-e10d-54f5" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="c411-6b62-8bf0-5315" name="Undead chariots" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="d8d7-2c8c-c125-51b4" name="Undead chariots" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">6</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Undead</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="4d24-804b-ac2d-5944" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="52" />
+      </costs>
+      <infoLinks>
+        <infoLink id="5f3a-18e9-688c-5868" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="4f32-453e-edeb-57ce" name="Undead" hidden="false" type="rule" targetId="5509-c240-e10d-54f5" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="42e1-e267-c6d7-5db1" name="Wraiths and spirits" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="63ff-019c-6a28-5cd0" name="Wraiths and spirits" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">3d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">3</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">4d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">6</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Skirmish, Undead</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="d5c1-a9ac-7074-52e6" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="101" />
+      </costs>
+      <infoLinks>
+        <infoLink id="012e-e3f2-5613-5650" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="2792-bdcc-fcdb-5939" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+        <infoLink id="1103-d640-2152-55e0" name="Undead" hidden="false" type="rule" targetId="5509-c240-e10d-54f5" />
+      </infoLinks>
+    </selectionEntry>
+  </selectionEntries>
+  <sharedSelectionEntries>
+    <selectionEntry id="3b80-3cc6-975a-5afb" name="Flyers" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="acef-9194-6ba7-525e" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="20" />
+      </costs>
+      <infoLinks>
+        <infoLink id="ca00-59ed-5ea0-5842" name="Flyers" hidden="false" type="rule" targetId="b0a8-7b43-d356-5566" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="a40e-0fed-96cb-5583" name="Powerful" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="5d30-79d8-d6d3-54cd" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+      <infoLinks>
+        <infoLink id="2516-f0f1-a6f8-52d2" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="1c54-5bdb-8a5c-51d6" name="Regenerate" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="0ca2-f1d1-281b-5afc" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="10" />
+      </costs>
+      <infoLinks>
+        <infoLink id="e722-f0c4-45b1-5243" name="Regenerate" hidden="false" type="rule" targetId="64cf-fc6b-b5ff-5ea4" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="e86d-1fd4-281d-5a96" name="Skirmish" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="c460-abf5-75c7-5030" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+      <infoLinks>
+        <infoLink id="f030-113f-5bc5-52a4" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="7610-471a-fbed-5765" name="Powerful + Slow shot" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="45b9-deef-fe4f-5472" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="0" />
+      </costs>
+      <infoLinks>
+        <infoLink id="f577-b46b-2cf7-5f5a" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+        <infoLink id="440b-55e2-26db-5239" name="Slow shot" hidden="false" type="rule" targetId="7c83-1a18-cb39-5149" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="4feb-3a20-0e6b-5b2b" name="Water walkers" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="5811-594a-03b6-5cf1" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+      <infoLinks>
+        <infoLink id="b43e-302c-6d25-56e1" name="Water walkers" hidden="false" type="rule" targetId="7faf-e5ce-8e5d-5da5" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="78e8-8aad-a9a7-5768" name="Impetuous" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="0d43-45b8-4334-5274" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="0" />
+      </costs>
+      <infoLinks>
+        <infoLink id="1ef3-2f3a-2617-5f84" name="Impetuous" hidden="false" type="rule" targetId="920f-7faf-bf5d-5038" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="69e1-3789-de6a-50e8" name="Defensive" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="db11-2e60-8137-597f" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="-5" />
+      </costs>
+      <infoLinks>
+        <infoLink id="caad-9df5-8460-50e1" name="Defensive" hidden="false" type="rule" targetId="ca8b-2d5f-019f-5877" />
+      </infoLinks>
+    </selectionEntry>
+  </sharedSelectionEntries>
+  <sharedRules>
+    <rule id="d94f-cdc2-4463-5e1b" name="Necrotic Blast (1 MP)" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="57">
+      <description>Casting cost: 1 MP. Shooting phase. The liche or necromancer unit gains a shooting attack (Shooting 1d6, Range 2) for this shooting phase. This shooting attack can be modified by spending further magic points as follows: +1MP gives Shooting +1d6, +1MP gives Range +1, +1MP gives the powerful special ability.</description>
+    </rule>
+    <rule id="8494-1f52-ca50-5a6e" name="Drive Forth The Restless Dead (2 MP)" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="57">
+      <description>Casting cost: 2 MP. Movement phase. Choose a friendly unit within 2BW of the liche or necromancer unit. The unit chosen gains Motivation +1d6 this turn.</description>
+    </rule>
+    <rule id="9739-9141-6352-5723" name="Dominate The Lifeless Host (3 MP)" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="57">
+      <description>Casting cost: 3 MP. Initiative phase. Choose any number of friendly units within 2BW of the liche or necromancer unit. The units chosen gain the hero special ability this turn.</description>
+    </rule>
+    <rule id="d2ab-11e8-cf78-5bb6" name="Rotting Touch (4 MP)" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="57">
+      <description>Casting cost: 4 MP. Melee phase. Choose up to three friendly units with the undead special ability within 2BW of the liche or necromancer unit. Those units gain Melee +1d6 and powerful special ability this turn.</description>
+    </rule>
+    <rule id="cd6b-80d2-aef1-5fb2" name="Summon The Fresh Dead (6 MP)" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="57">
+      <description>Casting cost: 6 MP. Protection and morale phase. All friendly units within 4BW of the liche or necromancer unit gain Protection +1d6 and the regenerate special ability; or, all friendly units within 4BW of the liche or necromancer unit automatically regain 1 lost Morale, and the liche or necromancer unit suffers 2 automatic hits.</description>
+    </rule>
+    <rule id="cba1-d1c6-c29e-52cf" name="Onward The Shambling Horde (8 MP)" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="57">
+      <description>Casting cost: 8 MP. Initiative phase. All friendly units with the undead special ability gain Motivation +1d6, Move +1, and the fierce special ability this turn. They may also gain the swift special ability but if so the liche unit suffers 2 automatic hits.</description>
+    </rule>
+  </sharedRules>
+</catalogue>

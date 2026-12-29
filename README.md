@@ -1,67 +1,62 @@
-# Dwarven Armies — New Recruit data (v1.3)
+# Warband — New Recruit data (v2.0)
 
-An independent game system with a unique system ID and three independent, non-library catalogues. It has no dependencies on any other data repository.
+A standalone game system, previously named Dwarven Armies. All existing game-system and catalogue IDs remain stable; the game selector now displays **Warband**. No dependencies on other projects or repositories.
 
-## Installation
+## Install or update
 
-1. In New Recruit, open **Games** (MySystems), click **Add games**, and choose **Add from GitHub**.
-2. Enter `https://github.com/pjod1995/Dwarven-Armies-New-Recruit` and confirm.
-3. Select **Dwarven Armies** from the game selector, then create a new list.
-4. Select **Khazâd**, **Hill Dwarves**, or **Amazons** as your army catalogue. Use one Army force per roster; no allied-army rules are supplied.
-5. New rosters default to a 500-point limit; adjust the list points limit for a different game size.
+1. In New Recruit, open **Games** (MySystems), choose **Add games**, and **Add from GitHub**.
+2. Enter `https://github.com/pjod1995/Dwarven-Armies-New-Recruit`.
+3. Select **Warband** and create a new roster. Existing users can refresh their installed game data.
+4. Select the army catalogue. One Army force per roster is the supported structure.
+5. The default roster limit is 500 pts, editable in list settings.
 
-Data files (keep them together):
-- Dwarven Armies.gst
-- Khazad.cat
-- Hill Dwarves.cat
-- Amazons.cat
-
-New Recruit supports importing .gst and .cat files from GitHub or local storage. Official import guidance: https://www.newrecruit.eu/tutorials/data
-
-## Included
+## Included armies
 
 | Army | Unit types | Selectable profile variants |
 | --- | ---: | ---: |
-| Khazâd | 7 | 9 |
-| Hill Dwarves | 11 | 14 |
 | Amazons | 17 | 21 |
+| Barbarian Men | 13 | 19 |
+| Dark Elves | 13 | 16 |
+| Dragon Men | 17 | 23 |
+| Eldritch Vampires | 12 | 16 |
+| Goblins & Orcs | 12 | 17 |
+| High Elves | 14 | 18 |
+| Hill Dwarves | 11 | 14 |
+| Khazâd | 7 | 9 |
+| Lizardmen | 11 | 16 |
+| Samurai Apes | 12 | 15 |
+| Taurians | 10 | 14 |
+| Undead | 18 | 22 |
+| Wood Elves | 12 | 15 |
 
-All eight printed stat columns (CP/MP, MT, MV, SH, RA, ML, PR, MO), printed inherent Notes, base points, and eligible paid/free upgrades are included.
+All twelve army lists from Stephen Hardy's *Warband Fantasy Rules* (2015), the separately supplied Khazâd list, and the publisher's 2026 Amazons supplemental list. All 235 profiles, printed stats, inherent abilities and eligible unambiguous upgrades are represented. All eight stat columns and Notes remain in the profiles. Each caster automatically receives the six spells of its army as non-costed reference rules. All 20 core special abilities are linked to units and purchased upgrades.
 
-Each army has four categories:
+## Army structure
 
-- Commander: exactly 1 (three separate CP/MP choices).
-- Magic User: 0–1 (the Hill Dwarves have two separate Spell-crafter choices).
-- Core Units: at least 200 points.
-- Optional Units: no more than 200 points.
+The source rulebook specifies the following for a 500-point army (p. 35):
 
-The selected upgrades add their indicated costs to the owning unit; spending limits include those upgrades. Hero (+10 pts) can be selected once in the roster on an eligible unit. Formed (free) and Hill walkers (+5 pts) are mutually exclusive where available as a choice, but neither is compulsory. All optional upgrade selections are limited to one per unit. The Hill Dwarf Archer's free Powerful with Slow shot is one paired option.
+- Exactly one commander unit.
+- Zero or one magic user unit.
+- Core units at least 200 points.
+- Optional units at most 200 points.
+- Upgrade costs count toward the owning unit and category limits.
 
-## Magic spells
+The points limit is editable; the category limits are currently fixed at the printed 500-point composition thresholds. Mixed-army allies and mercenaries (p. 35) are **not** implemented in this release. Use the standalone army catalogues; do not assume the builder validates allied contingents.
 
-Both dwarf armies’ magic users automatically receive their six faction-specific spells as reference rules. Each spell includes the casting cost in Magic Points (MP), casting phase, and complete effect from the supplied army-list pages. The Khazâd Wizard knows Stone Storm, Mountain Wandering, Children of the Iron Hills, Tunnels Under the Mountain, Avalanche, and Aulë’s Bastion. Both Hill Dwarf Spell-crafter variants know Storm of Stones, Ancestral Paths, Anvil of Fate, Granite Aspect, Spirit of the Stone Guardians, and Earthquake.
+Where the lists state alternative options, they are mutually exclusive; where an exclusive branch includes a number of optional abilities, combinations are represented as a single selection for the appropriate summed cost. Free options are selectable, not automatically applied. Hero is capped at one where the list gives a single army-wide pool. Dragon knights can separately buy Hero per unit; the Eldritch Vampire list gives Lesser vampires access to Hero per unit and specifies no army-wide pool.
 
-Spells are not paid roster upgrades and do not affect army points. MP are spent during play, not in the army builder.
+## Sources and clarifications
 
-## Supplemental faction: Amazons (2026)
+- Stephen Hardy, *Warband Fantasy Rules* (2015), pp. 9–12 (special abilities), p. 35 (composition), pp. 36–59 (army lists). Data verified against the uploaded rulebook. The rulebook itself is not redistributed here.
+- Khazâd: supplied army and spell pages; other Middle-earth army catalogues await the corresponding army-list supplement. 
+- Amazons: [publisher's official supplemental army list, version 2 (2026)](https://www.pendraken.co.uk/user/downloads/WarbandAmazonsArmyList.pdf). It references an Archers option despite no Archers profile, so that option is not assigned. Scout (+5 pts for Terror bird riders) is retained as printed; Scout and Wavering are not defined in the supplied 2015 core rulebook, so their detailed effects require the relevant updated rules. All six spell effects are included.
+- Goblins & Orcs: Bolt shooters already list Defensive as inherent; the options also list Defensive for -5 pts. The redundant discount is not selectable until clarified. Wolf chariots are mentioned in the Hero option but have no separate profile (Wolf riders includes chariots in the unit description).
+- Undead: the printed “Skirmishers” notes/options are treated as the Skirmish ability. The two Vampire Lord profiles and two Undead Lord profiles are distinct, as are the Liche and Necromancer. The last spell retains the printed Liche-specific wording.
+- Hill Dwarves: the “spell-smith” in the options is the Spell-crafter in the table. All earlier points and upgrade data retained and cross-checked against the Fantasy book.
 
-The Amazons catalogue follows the publisher-provided [Warband Amazons supplemental army list, version 2](https://www.pendraken.co.uk/user/downloads/WarbandAmazonsArmyList.pdf). It includes 21 profile variants, all unambiguous printed upgrades and their costs, innate ability names, and independently summarized effects for all six Priestess spells. The source references an Archers unit in its options but does not provide an Archers profile; that option is not assigned to any other unit. The Anima forms are optional and mutually exclusive. Hero is capped at one across the roster. Core ability descriptions other than previously verified rules still require the core rulebook.
+## Validation
 
-The remaining Fantasy and Middle-earth catalogues require source verification and are not yet included.
+Offline checks parsed every XML file, verified all IDs and references, matched all 205 original Fantasy unit variants to the source table (including the existing Hill Dwarves), checked 191 newly added unit option sets, and confirmed 84 caster spells, 20 core rules, 500-point default, and all category links. Prior data IDs are retained. Live New Recruit import, every UI constraint, and roster output have not been independently tested in this release.
 
-## Source interpretation
-
-- The Hill Dwarf table calls the magic user “Spell-crafter”; the options text calls it “spell-smith”. The latter is treated as the same unit.
-- The standard roster points target defaults to 500 and remains editable through the New Recruit list settings. The army composition rules and individual unit prices have not changed.
-- Formed, Hero, and Hill walkers have concise, independently worded rules summaries based on Stephen Hardy’s *Warband Fantasy Rules* (Pendraken, 2015), Abilities, p. 10. Hill walkers is also linked directly to the Boulder elementals’ built-in ability. The other special abilities retain their printed names and costs. See the [publisher’s rulebook page](https://www.pendraken.co.uk/rules-warband) for the complete rules.
-- The game system name “Dwarven Armies” is a neutral working title rather than an inferred ruleset title.
-- A single Army force is intended per roster. No allied-contingent system is included.
-
-## Maintenance and verification
-
-The XML uses the BattleScribe 2.03 format that New Recruit supports. IDs are deterministic and distinct from other game systems.
-
-Offline validation checked all 23 original dwarf unit-profile variants, upgrade eligibility and costs, XML references and unique IDs, and 19 composition fixtures including points boundaries, Hero duplication and formation exclusivity. The data files have been checked offline; the repository has been imported successfully into New Recruit; individual validation behaviour may depend on the builder version.
-
-This repository is an independent game system.
-
+Publisher rulebook information: https://www.pendraken.co.uk/rules-warband
+New Recruit import guidance: https://www.newrecruit.eu/tutorials/data

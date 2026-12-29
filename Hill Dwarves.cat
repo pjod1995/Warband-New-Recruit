@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="bb98-ac9e-6161-bb5a" name="Hill Dwarves" revision="3" battleScribeVersion="2.03" gameSystemId="6e44-54cf-a3e9-0c43" gameSystemRevision="2" library="false">
+<catalogue id="bb98-ac9e-6161-bb5a" name="Hill Dwarves" revision="4" battleScribeVersion="2.03" gameSystemId="6e44-54cf-a3e9-0c43" gameSystemRevision="3" library="false" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <selectionEntries>
     <selectionEntry id="ee4b-c39f-d44e-4434" name="General (1d6+2)" type="unit" hidden="false" collective="false" import="true">
       <profiles>
@@ -147,6 +147,7 @@
         <infoLink id="54b9-4659-4c5f-5e1d" name="Granite Aspect (4 MP)" hidden="false" type="rule" targetId="7431-f349-e4cf-51eb" />
         <infoLink id="dd7f-363b-ce1c-5b3a" name="Spirit of the Stone Guardians (5 MP)" hidden="false" type="rule" targetId="a091-e2b0-8d60-5576" />
         <infoLink id="ffba-c0d3-2a2f-5962" name="Earthquake (6 MP)" hidden="false" type="rule" targetId="6f5f-b342-9ab0-5054" />
+        <infoLink id="f9eb-67ce-ac8a-5a25" name="Magic" hidden="false" type="rule" targetId="d9f4-5ce0-d99e-5a6f" />
       </infoLinks>
     </selectionEntry>
     <selectionEntry id="7e90-bb20-5b9f-56db" name="Spell-crafter (1d6-1)" type="unit" hidden="false" collective="false" import="true">
@@ -181,6 +182,7 @@
         <infoLink id="fa7c-9e5a-38c7-5d0a" name="Granite Aspect (4 MP)" hidden="false" type="rule" targetId="7431-f349-e4cf-51eb" />
         <infoLink id="ca46-ed14-6b71-583c" name="Spirit of the Stone Guardians (5 MP)" hidden="false" type="rule" targetId="a091-e2b0-8d60-5576" />
         <infoLink id="d5b9-98bc-0b43-5de4" name="Earthquake (6 MP)" hidden="false" type="rule" targetId="6f5f-b342-9ab0-5054" />
+        <infoLink id="01d3-b7aa-70e8-551b" name="Magic" hidden="false" type="rule" targetId="d9f4-5ce0-d99e-5a6f" />
       </infoLinks>
     </selectionEntry>
     <selectionEntry id="7443-0167-ce4c-4ecf" name="Archers" type="unit" hidden="false" collective="false" import="true">
@@ -297,6 +299,11 @@
       <costs>
         <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="62" />
       </costs>
+      <infoLinks>
+        <infoLink id="3687-f2bb-05c5-5c54" name="Defensive" hidden="false" type="rule" targetId="ca8b-2d5f-019f-5877" />
+        <infoLink id="8bd8-5013-a8f9-5355" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+        <infoLink id="0264-b621-9649-5014" name="Slow shot" hidden="false" type="rule" targetId="7c83-1a18-cb39-5149" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="1ca4-c587-9e9a-dc52" name="Berserkers" type="unit" hidden="false" collective="false" import="true">
       <profiles>
@@ -324,6 +331,10 @@
       <costs>
         <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="58" />
       </costs>
+      <infoLinks>
+        <infoLink id="d788-d80c-416f-5a2c" name="Fierce" hidden="false" type="rule" targetId="0b40-8f83-f3d3-545f" />
+        <infoLink id="296f-59c3-5727-59bf" name="Impetuous" hidden="false" type="rule" targetId="920f-7faf-bf5d-5038" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="25a3-c662-2b55-dc2e" name="Boulder elementals" type="unit" hidden="false" collective="false" import="true">
       <profiles>
@@ -349,6 +360,8 @@
       </costs>
       <infoLinks>
         <infoLink id="aaad-a0a7-c44d-8a18" name="Hill walkers" hidden="false" type="rule" targetId="75c4-6d37-a1e5-9b02" />
+        <infoLink id="4b13-9ce0-30ad-52a6" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="0bb3-efeb-7e65-53b1" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
       </infoLinks>
     </selectionEntry>
     <selectionEntry id="7042-2527-932d-5a40" name="Gyrocopters" type="unit" hidden="false" collective="false" import="true">
@@ -373,6 +386,9 @@
       <costs>
         <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="57" />
       </costs>
+      <infoLinks>
+        <infoLink id="da6a-b339-7e92-5d15" name="Flyers" hidden="false" type="rule" targetId="b0a8-7b43-d356-5566" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="6f58-f406-9054-e572" name="Honour guards" type="unit" hidden="false" collective="false" import="true">
       <profiles>
@@ -410,6 +426,10 @@
       <costs>
         <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="79" />
       </costs>
+      <infoLinks>
+        <infoLink id="29fe-f034-ae8b-5970" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="f0ff-d7cd-7b9b-5324" name="Resolute" hidden="false" type="rule" targetId="a140-3a16-229b-5a42" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="1305-c7cb-e240-c385" name="Noble riders" type="unit" hidden="false" collective="false" import="true">
       <profiles>
@@ -459,6 +479,9 @@
       <costs>
         <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="29" />
       </costs>
+      <infoLinks>
+        <infoLink id="d976-e75c-1f98-58c3" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
     </selectionEntry>
   </selectionEntries>
   <sharedSelectionEntries>
@@ -491,6 +514,9 @@
       <costs>
         <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
       </costs>
+      <infoLinks>
+        <infoLink id="11bd-c7d1-25fa-5039" name="Resolute" hidden="false" type="rule" targetId="a140-3a16-229b-5a42" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="e398-abae-4dbe-5a37" name="Shieldwall" type="upgrade" hidden="false" collective="false" import="true">
       <constraints>
@@ -499,6 +525,9 @@
       <costs>
         <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
       </costs>
+      <infoLinks>
+        <infoLink id="a238-8688-e593-5bc1" name="Shieldwall" hidden="false" type="rule" targetId="c852-f667-5cad-5e14" />
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="135b-7383-c69b-89a4" name="Hero" type="upgrade" hidden="false" collective="false" import="true">
       <constraints>
@@ -519,6 +548,10 @@
       <costs>
         <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="0" />
       </costs>
+      <infoLinks>
+        <infoLink id="9f70-2fbc-5e8d-546a" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+        <infoLink id="fff0-7f06-9115-5286" name="Slow shot" hidden="false" type="rule" targetId="7c83-1a18-cb39-5149" />
+      </infoLinks>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedRules>

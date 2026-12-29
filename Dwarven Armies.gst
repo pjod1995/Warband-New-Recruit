@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" id="6e44-54cf-a3e9-0c43" name="Dwarven Armies" revision="2" battleScribeVersion="2.03">
+<gameSystem id="6e44-54cf-a3e9-0c43" name="Warband" revision="3" battleScribeVersion="2.03" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
   <publications>
     <publication id="e074-a1b5-83b9-0fd2" name="Warband Fantasy Rules (2015)" publisher="Pendraken Miniatures" publicationDate="2015" />
   </publications>
@@ -63,6 +63,57 @@
     </rule>
     <rule id="75c4-6d37-a1e5-9b02" name="Hill walkers" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="10">
       <description>For movement purposes, hills count as open ground. Wooded hills also count as open ground if the unit has Forest Walkers. With the uphill combat advantage, its Melee bonus is +2d6 rather than the normal +1d6.</description>
+    </rule>
+    <rule id="ca8b-2d5f-019f-5877" name="Defensive" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="9">
+      <description>Cannot make melee charge moves or receive the Get moving command inspiration (+1d6 Motivation).</description>
+    </rule>
+    <rule id="189b-641b-a4f2-5961" name="Fear" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="9">
+      <description>Enemy units locked in melee with this unit suffer -1d6 Melee, at most once per turn regardless of the number of Fear-causing units. This unit is immune to Fear effects.</description>
+    </rule>
+    <rule id="0b40-8f83-f3d3-545f" name="Fierce" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="10">
+      <description>On a direct charge, add a further +1d6 Melee, giving a total +2d6 charge bonus.</description>
+    </rule>
+    <rule id="b0a8-7b43-d356-5566" name="Flyers" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="10">
+      <description>Treat limiting and impassable terrain as open for movement. Ignore enemy non-flyers (and vice versa) when determining restricted moves. May move through enemy non-flyers, and they may move through this unit. Enemy flyers charge normally; non-flyers can charge it only if it is already locked in melee with an enemy non-flyer. Never gain direct-charge or flank/rear attack bonuses. Blocking terrain and intervening friends do not block shooting to or from flyers. Never rout: if at zero Morale at the start of rout and pursuit, remove the unit.</description>
+    </rule>
+    <rule id="effc-e175-075b-5037" name="Forest walkers" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="10">
+      <description>Treat woodland as open ground for movement; also treat wooded hills as open if the unit has Hill walkers. If behind defences in woodland or wooded hills, attackers suffer -2d6 Shooting or Melee instead of -1d6.</description>
+    </rule>
+    <rule id="920f-7faf-bf5d-5038" name="Impetuous" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="11">
+      <description>If the unit fails or does not attempt a Motivation test in its movement phase, it must make an impetuous move towards the nearest visible enemy: a melee charge with distance as if every Motivation die succeeded, even when contact is impossible. The move causes one automatic hit on the unit. Pursuit is mandatory when possible.</description>
+    </rule>
+    <rule id="d9f4-5ce0-d99e-5a6f" name="Magic" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="11">
+      <description>Generates Magic Points (MP) and can cast spells from its army list. MP are spent during battle, not on roster upgrades.</description>
+    </rule>
+    <rule id="8f9d-1ba8-41d8-5bbd" name="Parting shot" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="11">
+      <description>At the start of a shooting phase, the unit may make an extra 1 BW restricted move if not locked in melee and no enemy is both in its shooting lane and within range. The move must bring at least one unblocked enemy into range and lane, and the unit must shoot at that enemy this turn.</description>
+    </rule>
+    <rule id="adfa-fb14-2d85-5961" name="Powerful" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="11">
+      <description>If the unit scores at least one hit on an enemy this turn, that enemy suffers -1d6 to its Protection test. This penalty applies only once each turn regardless of how many Powerful units score hits.</description>
+    </rule>
+    <rule id="64cf-fc6b-b5ff-5ea4" name="Regenerate" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="11">
+      <description>At the end of its protection and morale: rally routed units phase, restore one Morale if the unit is not routing and suffered no Morale loss this turn.</description>
+    </rule>
+    <rule id="a140-3a16-229b-5a42" name="Resolute" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="11">
+      <description>May choose not to make a required fall back move.</description>
+    </rule>
+    <rule id="c852-f667-5cad-5e14" name="Shieldwall" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="11">
+      <description>Gain +1d6 Protection if the unit has made no basic, restricted or charge move this turn, and has no enemy in melee contact with either flank, rear edge or rear corners.</description>
+    </rule>
+    <rule id="697b-5ccc-9bd9-5d4f" name="Skirmish" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="11">
+      <description>Treat limiting terrain as open for movement and make one free 180-degree turn per move. May attempt one evade move per turn if not already moved, and cannot move again that turn after the attempt. Declare the evade immediately after an enemy declares a charge and before its Motivation roll. Interrupt play for a Motivation test; if successful, make an appropriate basic or restricted move. The evade need not be directly away from the attacker. See pp. 11–12.</description>
+    </rule>
+    <rule id="7c83-1a18-cb39-5149" name="Slow shot" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="12">
+      <description>Cannot shoot in any turn in which the unit makes a basic, restricted or melee charge move.</description>
+    </rule>
+    <rule id="75eb-885d-7ac1-52e1" name="Swift" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="12">
+      <description>Immediately after completing a successful basic move, the unit may attempt a second Motivation test for a basic move. CP spent on the first Motivation test do not apply to the second. The second attempt causes one hit, even if the test fails.</description>
+    </rule>
+    <rule id="5509-c240-e10d-54f5" name="Undead" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="12">
+      <description>Ignore the -1d6 Protection penalties for having no friendly unit within 2 BW or being within 1 BW of a table edge. Never rout: if at zero Morale at the beginning of rout and pursuit, destroy and remove the unit.</description>
+    </rule>
+    <rule id="7faf-e5ce-8e5d-5da5" name="Water walkers" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="12">
+      <description>Treat marsh, river, lake and open water as open terrain for movement. Gain the behind-defences combat bonus when more than half the base is in water feature terrain.</description>
     </rule>
   </sharedRules>
 </gameSystem>

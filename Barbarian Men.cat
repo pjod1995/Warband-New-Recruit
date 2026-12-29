@@ -1,0 +1,707 @@
+<?xml version='1.0' encoding='utf-8'?>
+<catalogue id="990e-2d1b-feed-5ada" name="Barbarian Men" revision="1" battleScribeVersion="2.03" gameSystemId="6e44-54cf-a3e9-0c43" gameSystemRevision="3" library="false" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <selectionEntries>
+    <selectionEntry id="d76e-282f-099c-5f5f" name="Chieftain (1d6+2)" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="98d5-d714-8d16-5af7" name="Chieftain (1d6+2)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="36">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6+2</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">5</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="f8f1-70ec-72b2-5d2a" name="Commander" targetId="3785-08b2-e8a0-fffb" primary="true" hidden="false" />
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="d694-f240-07b9-5f7a" name="Choose up to one" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="4de3-9893-9dfb-563d" type="max" field="selections" scope="parent" value="1" shared="false" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <entryLinks>
+            <entryLink id="9c44-2e08-1ace-5237" name="Fierce" targetId="9084-6d81-6ec6-5732" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="71e8-2edf-2cdc-51e7" name="Resolute" targetId="b275-234e-b7b8-592c" type="selectionEntry" hidden="false" collective="false" import="true" />
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="34f7-6fc7-3043-5b48" name="Skirmish" targetId="328d-3602-2e0d-5bbf" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="80" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="22aa-fdbf-7a2b-5d06" name="Chieftain (1d6+1)" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="2611-9182-0429-584a" name="Chieftain (1d6+1)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="36">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6+1</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">5</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="2c9e-718d-54ed-51a9" name="Commander" targetId="3785-08b2-e8a0-fffb" primary="true" hidden="false" />
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="b03e-6394-7652-5bda" name="Choose up to one" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="90b9-1247-9e29-5e55" type="max" field="selections" scope="parent" value="1" shared="false" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <entryLinks>
+            <entryLink id="b4b5-1317-c8a4-5350" name="Fierce" targetId="9084-6d81-6ec6-5732" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="1f90-2931-c92f-5eb0" name="Resolute" targetId="b275-234e-b7b8-592c" type="selectionEntry" hidden="false" collective="false" import="true" />
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="ccb5-9e2f-fa29-5597" name="Skirmish" targetId="328d-3602-2e0d-5bbf" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="70" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="7c83-e352-49ec-5398" name="Chieftain (1d6)" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="1d24-c818-7571-53eb" name="Chieftain (1d6)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="36">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">5</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="610f-e4cf-1fd6-57cb" name="Commander" targetId="3785-08b2-e8a0-fffb" primary="true" hidden="false" />
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="42b3-d159-f344-5339" name="Choose up to one" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="bfe1-8384-c65e-578a" type="max" field="selections" scope="parent" value="1" shared="false" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <entryLinks>
+            <entryLink id="2ec4-c48c-c8fb-5ccf" name="Fierce" targetId="9084-6d81-6ec6-5732" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="f4c2-980d-bb4c-59e8" name="Resolute" targetId="b275-234e-b7b8-592c" type="selectionEntry" hidden="false" collective="false" import="true" />
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="da96-d202-3d95-5e73" name="Skirmish" targetId="328d-3602-2e0d-5bbf" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="60" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="e9f5-9a26-f614-51cc" name="Chieftain (1d6-1)" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="858f-0a8a-e458-5455" name="Chieftain (1d6-1)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="36">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6-1</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">5</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="fec5-d502-e8b7-550b" name="Commander" targetId="3785-08b2-e8a0-fffb" primary="true" hidden="false" />
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="47d5-2834-9205-5328" name="Choose up to one" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="dd8c-aa84-c8bd-5676" type="max" field="selections" scope="parent" value="1" shared="false" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <entryLinks>
+            <entryLink id="d551-f662-4929-50ca" name="Fierce" targetId="9084-6d81-6ec6-5732" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="d75a-b730-3d4d-5543" name="Resolute" targetId="b275-234e-b7b8-592c" type="selectionEntry" hidden="false" collective="false" import="true" />
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="3671-839e-bc47-590a" name="Skirmish" targetId="328d-3602-2e0d-5bbf" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="55" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="4c85-173c-6849-58ba" name="Shaman (1d6+2)" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="e60b-75d0-bb27-52b6" name="Shaman (1d6+2)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="36">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6+2</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Magic</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="8874-304b-3612-5dfb" name="Magic User" targetId="9dd3-ddfe-630b-65c6" primary="true" hidden="false" />
+      </categoryLinks>
+      <entryLinks>
+        <entryLink id="b343-a068-8236-5f32" name="Skirmish" targetId="328d-3602-2e0d-5bbf" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="82" />
+      </costs>
+      <infoLinks>
+        <infoLink id="a0fc-919e-27ae-5197" name="Magic" hidden="false" type="rule" targetId="d9f4-5ce0-d99e-5a6f" />
+        <infoLink id="86e4-c907-9896-5a96" name="Fireball (1 MP)" hidden="false" type="rule" targetId="6195-00c6-8c19-5337" />
+        <infoLink id="96f2-4dd6-64a7-5776" name="Call Of The Icarusi (2 MP)" hidden="false" type="rule" targetId="0b5e-7506-71af-5af0" />
+        <infoLink id="d86c-be4c-5acb-5aa7" name="Fires Of Battle (3 MP)" hidden="false" type="rule" targetId="51f4-042c-9689-5d5d" />
+        <infoLink id="4b16-15fe-f0ac-503f" name="Flaming Shroud (4 MP)" hidden="false" type="rule" targetId="94bc-5b00-8608-560e" />
+        <infoLink id="4558-64e0-4509-5004" name="Conflagration (6 MP)" hidden="false" type="rule" targetId="57d1-73c4-e9bd-5085" />
+        <infoLink id="ad2c-383c-6fec-5c49" name="Summon The Gods Of Storm And Flame (8 MP)" hidden="false" type="rule" targetId="8138-cf7c-f80a-5a5b" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="67c2-b723-4971-5a24" name="Shaman (1d6+1)" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="e69e-d4c1-bea7-50e0" name="Shaman (1d6+1)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="36">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6+1</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Magic</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="ecd6-33ab-4135-5f78" name="Magic User" targetId="9dd3-ddfe-630b-65c6" primary="true" hidden="false" />
+      </categoryLinks>
+      <entryLinks>
+        <entryLink id="0851-f7f8-04e1-53cb" name="Skirmish" targetId="328d-3602-2e0d-5bbf" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="73" />
+      </costs>
+      <infoLinks>
+        <infoLink id="af54-8855-c6b6-5019" name="Magic" hidden="false" type="rule" targetId="d9f4-5ce0-d99e-5a6f" />
+        <infoLink id="18af-634e-240d-5085" name="Fireball (1 MP)" hidden="false" type="rule" targetId="6195-00c6-8c19-5337" />
+        <infoLink id="3520-8573-a715-5240" name="Call Of The Icarusi (2 MP)" hidden="false" type="rule" targetId="0b5e-7506-71af-5af0" />
+        <infoLink id="398d-7d6c-4419-5d1e" name="Fires Of Battle (3 MP)" hidden="false" type="rule" targetId="51f4-042c-9689-5d5d" />
+        <infoLink id="e1dc-d0f4-1103-5806" name="Flaming Shroud (4 MP)" hidden="false" type="rule" targetId="94bc-5b00-8608-560e" />
+        <infoLink id="5978-9e2e-e673-58f0" name="Conflagration (6 MP)" hidden="false" type="rule" targetId="57d1-73c4-e9bd-5085" />
+        <infoLink id="52a2-4e6b-61c2-50b2" name="Summon The Gods Of Storm And Flame (8 MP)" hidden="false" type="rule" targetId="8138-cf7c-f80a-5a5b" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="4b46-bc3b-9ff0-59f7" name="Shaman (1d6)" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="8b66-8430-1ff9-5fd1" name="Shaman (1d6)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="36">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Magic</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="3686-bf23-bfd6-5ea3" name="Magic User" targetId="9dd3-ddfe-630b-65c6" primary="true" hidden="false" />
+      </categoryLinks>
+      <entryLinks>
+        <entryLink id="0857-284e-aa0b-543d" name="Skirmish" targetId="328d-3602-2e0d-5bbf" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="64" />
+      </costs>
+      <infoLinks>
+        <infoLink id="98d9-820f-a72a-5e36" name="Magic" hidden="false" type="rule" targetId="d9f4-5ce0-d99e-5a6f" />
+        <infoLink id="2ac3-6622-c338-5a95" name="Fireball (1 MP)" hidden="false" type="rule" targetId="6195-00c6-8c19-5337" />
+        <infoLink id="29e4-67f8-95f4-5d7b" name="Call Of The Icarusi (2 MP)" hidden="false" type="rule" targetId="0b5e-7506-71af-5af0" />
+        <infoLink id="192b-f3ed-5c00-5555" name="Fires Of Battle (3 MP)" hidden="false" type="rule" targetId="51f4-042c-9689-5d5d" />
+        <infoLink id="0a84-e49e-059e-5d26" name="Flaming Shroud (4 MP)" hidden="false" type="rule" targetId="94bc-5b00-8608-560e" />
+        <infoLink id="5a74-a5db-1a53-59d9" name="Conflagration (6 MP)" hidden="false" type="rule" targetId="57d1-73c4-e9bd-5085" />
+        <infoLink id="40f1-0c34-c477-5567" name="Summon The Gods Of Storm And Flame (8 MP)" hidden="false" type="rule" targetId="8138-cf7c-f80a-5a5b" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="d09b-3f7d-31e0-557b" name="Shaman (1d6-1)" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="d568-c328-3893-56ff" name="Shaman (1d6-1)" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="36">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">1d6-1</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Magic</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="03d8-b703-3c6e-5b70" name="Magic User" targetId="9dd3-ddfe-630b-65c6" primary="true" hidden="false" />
+      </categoryLinks>
+      <entryLinks>
+        <entryLink id="ee07-65d7-066d-59be" name="Skirmish" targetId="328d-3602-2e0d-5bbf" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="60" />
+      </costs>
+      <infoLinks>
+        <infoLink id="f724-8006-f688-5ac8" name="Magic" hidden="false" type="rule" targetId="d9f4-5ce0-d99e-5a6f" />
+        <infoLink id="165c-bddb-acc0-504a" name="Fireball (1 MP)" hidden="false" type="rule" targetId="6195-00c6-8c19-5337" />
+        <infoLink id="75b4-b337-06c7-5b94" name="Call Of The Icarusi (2 MP)" hidden="false" type="rule" targetId="0b5e-7506-71af-5af0" />
+        <infoLink id="1baa-5a30-41e5-52b8" name="Fires Of Battle (3 MP)" hidden="false" type="rule" targetId="51f4-042c-9689-5d5d" />
+        <infoLink id="3d4b-79c4-5b52-53cf" name="Flaming Shroud (4 MP)" hidden="false" type="rule" targetId="94bc-5b00-8608-560e" />
+        <infoLink id="c800-de97-edc7-5188" name="Conflagration (6 MP)" hidden="false" type="rule" targetId="57d1-73c4-e9bd-5085" />
+        <infoLink id="4f5e-e5af-14fc-5418" name="Summon The Gods Of Storm And Flame (8 MP)" hidden="false" type="rule" targetId="8138-cf7c-f80a-5a5b" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="98db-9ad0-7d1c-5ede" name="Archers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="5e18-14e9-95b2-535f" name="Archers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="36">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">2d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">4</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="e0e6-748c-9726-5175" name="Core Units" targetId="fd78-7310-aaf1-d819" primary="true" hidden="false" />
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="2fc4-393b-45fb-50c3" name="Choose up to one" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="75bb-5fc9-04a6-53d2" type="max" field="selections" scope="parent" value="1" shared="false" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <entryLinks>
+            <entryLink id="40c1-faa7-adfb-5ae8" name="Resolute" targetId="b275-234e-b7b8-592c" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="c042-5e3b-f8e0-548a" name="Skirmish" targetId="328d-3602-2e0d-5bbf" type="selectionEntry" hidden="false" collective="false" import="true" />
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="40" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="a61a-6b47-3f2f-5b26" name="Bison riders" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="af83-5440-e922-567d" name="Bison riders" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="36">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">3d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fierce</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="f4f0-fa0b-9846-5224" name="Core Units" targetId="fd78-7310-aaf1-d819" primary="true" hidden="false" />
+      </categoryLinks>
+      <entryLinks>
+        <entryLink id="6701-2a50-2df3-548b" name="Hero" targetId="cb4f-5bc4-54b0-57c6" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="42" />
+      </costs>
+      <infoLinks>
+        <infoLink id="7de4-40e4-9b86-5fec" name="Fierce" hidden="false" type="rule" targetId="0b40-8f83-f3d3-545f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="4237-0642-8cc9-54d5" name="Warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="aed5-9e20-4a27-54d3" name="Warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="36">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="e943-1913-12f4-56b4" name="Core Units" targetId="fd78-7310-aaf1-d819" primary="true" hidden="false" />
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="b828-9cd0-368f-50cd" name="Choose up to one" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="942f-3995-44f0-51be" type="max" field="selections" scope="parent" value="1" shared="false" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <entryLinks>
+            <entryLink id="925b-8bcd-8be4-528d" name="Fierce" targetId="9084-6d81-6ec6-5732" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="251e-0563-7230-584c" name="Resolute" targetId="b275-234e-b7b8-592c" type="selectionEntry" hidden="false" collective="false" import="true" />
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="98c8-cfad-9460-5ca0" name="Hill walkers" targetId="ed94-aa81-f1e7-59a4" type="selectionEntry" hidden="false" collective="false" import="true" />
+        <entryLink id="9c6a-db83-229d-5c96" name="Hero" targetId="cb4f-5bc4-54b0-57c6" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="24" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="3cc4-b08a-53c4-5204" name="Berserkers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="2efa-eda6-5b76-5df2" name="Berserkers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="36">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">3d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">3d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fierce, Impetuous</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="f70c-dd08-ed42-5e08" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <entryLinks>
+        <entryLink id="850b-5b0f-af99-5e5f" name="Hero" targetId="cb4f-5bc4-54b0-57c6" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="47" />
+      </costs>
+      <infoLinks>
+        <infoLink id="6248-e499-208c-5a8a" name="Fierce" hidden="false" type="rule" targetId="0b40-8f83-f3d3-545f" />
+        <infoLink id="7810-863d-84f5-5b97" name="Impetuous" hidden="false" type="rule" targetId="920f-7faf-bf5d-5038" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="46b9-cd64-960a-5355" name="Catapults" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="6423-ccb6-b69b-5cdb" name="Catapults" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="36">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">1d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">3d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">6</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Defensive, Powerful, Slow shot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="5fdc-6387-2ab6-5a88" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="41" />
+      </costs>
+      <infoLinks>
+        <infoLink id="f15c-2882-91cf-56d5" name="Defensive" hidden="false" type="rule" targetId="ca8b-2d5f-019f-5877" />
+        <infoLink id="b683-1742-edd8-5cb9" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+        <infoLink id="930c-5b07-db26-5a34" name="Slow shot" hidden="false" type="rule" targetId="7c83-1a18-cb39-5149" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="f65b-195a-065c-5900" name="Desert stingers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="bceb-307e-e7bb-552f" name="Desert stingers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="36">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Powerful</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="eca4-b2d2-3620-52a3" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="47" />
+      </costs>
+      <infoLinks>
+        <infoLink id="d1e8-ec39-69c7-50fa" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="c9d8-7264-ff0e-5a0f" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="d8c2-a440-e4da-5dc1" name="Fire elementals" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="f20f-82fd-354e-5ab9" name="Fire elementals" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="36">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">2d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">1</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">4d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">3d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">6</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Powerful, Skirmish</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="d8a4-d4cd-4f69-5ebe" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="107" />
+      </costs>
+      <infoLinks>
+        <infoLink id="350a-fb9d-a979-5e13" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="ab08-8766-25bd-5045" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+        <infoLink id="e0ba-2e5f-9cbf-5860" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="a2e6-7c2d-c805-54f9" name="Giant sand worms" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="03bb-b42a-8fa9-55a4" name="Giant sand worms" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="36">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">3d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">3d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Powerful, Skirmish</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="8609-bd83-c32e-55d5" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="60" />
+      </costs>
+      <infoLinks>
+        <infoLink id="1f17-7f79-b8d3-5b11" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="3980-1402-c8a3-5375" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+        <infoLink id="741a-42ac-505a-5d9d" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="2847-5f4f-9b6c-5d20" name="Icarusi" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="fe20-6a9d-dd80-53e6" name="Icarusi" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="36">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">3d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">3</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Flyers</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="b57c-9e6d-799a-5a53" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="54" />
+      </costs>
+      <infoLinks>
+        <infoLink id="6b0e-d74c-5e3b-502f" name="Flyers" hidden="false" type="rule" targetId="b0a8-7b43-d356-5566" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="3ddf-da79-d858-5f9d" name="Scouts" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="d6c3-56b4-d9a1-5e5b" name="Scouts" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="36">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">2</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Skirmish</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="1624-d157-9e31-5c97" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <entryLinks>
+        <entryLink id="3ec2-05e6-3e9b-5cbe" name="Parting shot" targetId="81cb-cff1-19b5-585b" type="selectionEntry" hidden="false" collective="false" import="true" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="26" />
+      </costs>
+      <infoLinks>
+        <infoLink id="b59e-50f6-646a-5b5e" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="1273-69d7-6cc9-5ec6" name="War mammoth" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="95aa-1da6-9523-5c53" name="War mammoth" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="36">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">4d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">3d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">5</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Fierce, Powerful</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="f546-a39d-19b3-53b1" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="90" />
+      </costs>
+      <infoLinks>
+        <infoLink id="9686-47ce-6efc-5080" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="080b-9057-976f-5cb1" name="Fierce" hidden="false" type="rule" targetId="0b40-8f83-f3d3-545f" />
+        <infoLink id="5d3c-b89a-a289-5dcb" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+      </infoLinks>
+    </selectionEntry>
+  </selectionEntries>
+  <sharedSelectionEntries>
+    <selectionEntry id="9084-6d81-6ec6-5732" name="Fierce" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="4212-b6fb-c236-53c8" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+      <infoLinks>
+        <infoLink id="f189-b1ab-d3a1-5d4c" name="Fierce" hidden="false" type="rule" targetId="0b40-8f83-f3d3-545f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="b275-234e-b7b8-592c" name="Resolute" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="891b-1fff-2c04-5c34" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+      <infoLinks>
+        <infoLink id="1bb4-5338-7263-5ac6" name="Resolute" hidden="false" type="rule" targetId="a140-3a16-229b-5a42" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="328d-3602-2e0d-5bbf" name="Skirmish" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="16dd-5a28-8d82-5eda" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+      <infoLinks>
+        <infoLink id="9f84-8c51-0e3b-583d" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="cb4f-5bc4-54b0-57c6" name="Hero" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="6418-be40-f1ba-5f96" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+        <constraint id="ddb7-e836-8e1e-5d48" type="max" field="selections" scope="roster" value="1" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="true" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="10" />
+      </costs>
+      <infoLinks>
+        <infoLink id="a554-0ef2-d9ea-55aa" name="Hero" hidden="false" type="rule" targetId="80b3-46c5-8aa9-205f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="ed94-aa81-f1e7-59a4" name="Hill walkers" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="e17f-3d4f-472f-5017" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+      <infoLinks>
+        <infoLink id="3b2a-e53a-7ca9-56ea" name="Hill walkers" hidden="false" type="rule" targetId="75c4-6d37-a1e5-9b02" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="81cb-cff1-19b5-585b" name="Parting shot" type="upgrade" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="d86f-da6f-f7fc-5849" type="max" field="selections" scope="parent" value="1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="5" />
+      </costs>
+      <infoLinks>
+        <infoLink id="685c-5c49-f3df-53c4" name="Parting shot" hidden="false" type="rule" targetId="8f9d-1ba8-41d8-5bbd" />
+      </infoLinks>
+    </selectionEntry>
+  </sharedSelectionEntries>
+  <sharedRules>
+    <rule id="6195-00c6-8c19-5337" name="Fireball (1 MP)" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="37">
+      <description>Casting cost: 1 MP. Shooting phase. The shaman unit gains a shooting attack (Shooting 1d6, Range 2) for this shooting phase. This shooting attack can be modified by spending further magic points as follows: +1MP gives Shooting +1d6, +1MP gives Range +1, +1MP gives the powerful special ability.</description>
+    </rule>
+    <rule id="0b5e-7506-71af-5af0" name="Call Of The Icarusi (2 MP)" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="37">
+      <description>Casting cost: 2 MP. Movement phase. Choose a friendly unit within 2BW of the shaman unit. The unit chosen gains the flyers special ability (and loses the fierce special ability if it has it) this turn.</description>
+    </rule>
+    <rule id="51f4-042c-9689-5d5d" name="Fires Of Battle (3 MP)" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="37">
+      <description>Casting cost: 3 MP. Movement phase. Choose any number of friendly units within 2BW of the shaman unit. The units chosen gain the impetuous and skirmish special abilities this turn.</description>
+    </rule>
+    <rule id="94bc-5b00-8608-560e" name="Flaming Shroud (4 MP)" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="37">
+      <description>Casting cost: 4 MP. Initiative phase. The shaman unit and up to two friendly units within 2BW of the shaman unit gain Melee +1d6 and Protection +1d6 this turn.</description>
+    </rule>
+    <rule id="57d1-73c4-e9bd-5085" name="Conflagration (6 MP)" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="37">
+      <description>Casting cost: 6 MP. Protection and morale phase. All enemy and friendly units within 4BW of the shaman take 1 automatic hit; or, the shaman unit takes two automatic hits and all enemy units within 4BW of the shaman take 1 automatic hit.</description>
+    </rule>
+    <rule id="8138-cf7c-f80a-5a5b" name="Summon The Gods Of Storm And Flame (8 MP)" hidden="false" publicationId="e074-a1b5-83b9-0fd2" page="37">
+      <description>Casting cost: 8 MP. Initiative phase. The shaman unit and all friendly units may choose to gain either Melee +1d6 (or if they already have a shooting ability Shooting +1d6) and Protection +1d6, and the impetuous and powerful special abilities this turn.</description>
+    </rule>
+  </sharedRules>
+</catalogue>
