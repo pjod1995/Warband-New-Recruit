@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalogue id="8a98-a8fe-0c55-5e72" name="Dark Elves" revision="1" battleScribeVersion="2.03" gameSystemId="6e44-54cf-a3e9-0c43" gameSystemRevision="3" library="false" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue id="8a98-a8fe-0c55-5e72" name="Fantasy: Dark Elves" revision="2" battleScribeVersion="2.03" gameSystemId="6e44-54cf-a3e9-0c43" gameSystemRevision="3" library="false" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <selectionEntries>
     <selectionEntry id="dff7-f333-562b-579a" name="Chieftain (1d6+2)" type="unit" hidden="false" collective="false" import="true">
       <profiles>

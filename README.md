@@ -1,4 +1,4 @@
-# Warband — New Recruit data (v3.0)
+# Warband — New Recruit data (v3.1)
 
 A standalone game system, previously named Dwarven Armies. All existing game-system and catalogue IDs remain stable; the game selector now displays **Warband**. No dependencies on other projects or repositories.
 
@@ -7,7 +7,7 @@ A standalone game system, previously named Dwarven Armies. All existing game-sys
 1. In New Recruit, open **Games** (MySystems), choose **Add games**, and **Add from GitHub**.
 2. Enter `https://github.com/pjod1995/Dwarven-Armies-New-Recruit`.
 3. Select **Warband** and create a new roster. Existing users can refresh their installed game data.
-4. Select the army catalogue. One Army force per roster is the supported structure.
+4. Select the army catalogue, labelled **Fantasy: [army]** or **Middle-earth: [army]**. The prefixes sort and separate the two ranges in the faction picker; one Army force per roster is the supported structure.
 5. The default roster limit is 500 pts, editable in list settings.
 
 ## Included armies
@@ -38,6 +38,8 @@ A standalone game system, previously named Dwarven Armies. All existing game-sys
 | Taurians | Fantasy | 10 | 14 |
 | Undead | Fantasy | 18 | 22 |
 | Wood Elves | Fantasy | 12 | 15 |
+
+Faction catalogue display names now carry their range prefix. Catalogue IDs, unit IDs, stats, options, spells and points are unchanged.
 
 All twelve original Fantasy armies, the Amazons supplement, and all eleven *Armies of the War of the Ring* (2016) lists. Total: 24 army catalogues, 430 selectable profiles and 156 spell reference entries, including the distinct Gandalf list in Gondor and Rohan. All eight stat columns and printed Notes, eligible unambiguous upgrades, and 20 core special abilities are represented. Casting spells does not cost army roster points.
 
