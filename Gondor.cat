@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalogue id="5960-a6ff-11f1-5d6f" name="Middle-earth: Gondor" revision="2" battleScribeVersion="2.03" gameSystemId="6e44-54cf-a3e9-0c43" gameSystemRevision="3" library="false" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="5960-a6ff-11f1-5d6f" name="Middle-earth: Gondor" revision="3" battleScribeVersion="2.03" gameSystemId="6e44-54cf-a3e9-0c43" gameSystemRevision="3" library="false">
   <publications>
     <publication id="b0fa-4385-4fea-50af" name="Warband: Armies of the War of the Ring (2016)" publisher="Stephen Hardy" publicationDate="2016" />
   </publications>
@@ -766,6 +766,1741 @@
         <infoLink id="8c83-4ea6-54da-5a6a" name="Defensive" hidden="false" type="rule" targetId="ca8b-2d5f-019f-5877" />
         <infoLink id="d873-c60e-d80c-5fb9" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
         <infoLink id="f402-f4d5-f41f-5c1a" name="Slow shot" hidden="false" type="rule" targetId="7c83-1a18-cb39-5149" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="f11c-9f84-4291-2f24" name="Allied: Amazons — Crossbow warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="2a3f-1dab-e913-93c5" name="Crossbow warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">2d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">4</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Powerful, Slow shot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="2a2c-d1d3-d788-8756" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="30" />
+      </costs>
+      <infoLinks>
+        <infoLink id="fa91-6b1a-a469-130d" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+        <infoLink id="4a41-3dd9-a2f6-a074" name="Slow shot" hidden="false" type="rule" targetId="7c83-1a18-cb39-5149" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="2ab8-5183-4398-a98f" name="Allied: Amazons — Shield maidens" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="c01c-2a0e-4133-f2f0" name="Shield maidens" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="9af0-c3e3-e0b3-a8ac" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="27" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="fffc-36c8-5e63-6ab1" name="Allied: Amazons — Warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="bbc6-43de-d7a6-d549" name="Warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ac00-80d0-2848-a559" page="1">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="fc90-2f0b-d00f-0bab" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="24" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="791c-f40c-b444-d832" name="Allied: Barbarian Men — Archers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="ff0a-7ddd-c4dd-8046" name="Archers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="36">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">2d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">4</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="68bf-5f46-38c7-a058" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="40" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="08b9-1d1e-edcb-9350" name="Allied: Barbarian Men — Bison riders" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="da8a-0fa7-690b-31a9" name="Bison riders" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="36">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">3d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fierce</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="abb7-3076-ecf3-cbf4" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="42" />
+      </costs>
+      <infoLinks>
+        <infoLink id="c0e8-18e8-1b8e-df94" name="Fierce" hidden="false" type="rule" targetId="0b40-8f83-f3d3-545f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="8d3a-2081-b162-a3c0" name="Allied: Barbarian Men — Warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="f78a-e944-73f1-86cb" name="Warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="36">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="8434-9cfb-2ea0-28e2" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="24" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="28a9-28ed-efe6-9802" name="Allied: Dark Elves — Archers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="c27d-3fed-0cf8-7259" name="Archers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="38">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">2d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">4</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="e144-b5da-8c42-d991" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="40" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="829d-31c5-e46a-c79d" name="Allied: Dark Elves — Warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="3437-caf9-9df9-cd83" name="Warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="38">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="10ef-566f-d65d-98c4" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="28" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="3536-5fdf-945d-cd06" name="Allied: Dragon Men — Archers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="4a31-7a73-78b1-6513" name="Archers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="40">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">2d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">4</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="cd1a-03a0-1b55-fbaa" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="40" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="83e6-5f35-4e78-e824" name="Allied: Dragon Men — Archers-at-arms" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="7b3f-45ef-fb14-9027" name="Archers-at-arms" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="40">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">4</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Formed</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="fe59-1509-e134-e7f3" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="44" />
+      </costs>
+      <infoLinks>
+        <infoLink id="16e8-7b91-5dde-ec82" name="Formed" hidden="false" type="rule" targetId="a823-1d3a-5f08-b8c2" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="2885-95d0-0d27-52e0" name="Allied: Dragon Men — Crossbowmen" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="c0f0-16c6-02b3-264b" name="Crossbowmen" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="40">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">2d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">3</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Powerful, Slow shot</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="b84f-aaf6-cb2c-c46a" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="36" />
+      </costs>
+      <infoLinks>
+        <infoLink id="b55a-f796-c76f-644b" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+        <infoLink id="79f0-84cb-e3d0-d342" name="Slow shot" hidden="false" type="rule" targetId="7c83-1a18-cb39-5149" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="7c80-08e2-e04e-1ba1" name="Allied: Dragon Men — Men-at-arms" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="efbe-a293-da1a-4a1d" name="Men-at-arms" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="40">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="ea1f-c7a8-351d-fb03" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="28" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="aeba-7898-70bb-baec" name="Allied: Eldritch Vampires — Dire wolves" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="4e79-3374-389f-99e4" name="Dire wolves" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="42">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">3d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fierce, Impetuous</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="c2e8-ac7c-db10-3f5e" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="34" />
+      </costs>
+      <infoLinks>
+        <infoLink id="6752-c385-2495-6841" name="Fierce" hidden="false" type="rule" targetId="0b40-8f83-f3d3-545f" />
+        <infoLink id="43e8-6f52-6d2d-d74b" name="Impetuous" hidden="false" type="rule" targetId="920f-7faf-bf5d-5038" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="1674-42de-8877-df8a" name="Allied: Eldritch Vampires — Ghouls" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="aa31-77a9-ee2d-770d" name="Ghouls" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="42">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Skirmish</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="94f2-d6d9-ca7d-9260" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="33" />
+      </costs>
+      <infoLinks>
+        <infoLink id="51f3-9317-808e-988e" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="a0b9-dd1a-4ccd-8530" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="2a62-83cb-040d-545e" name="Allied: Eldritch Vampires — Thrall archers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="e659-6d76-b201-92b9" name="Thrall archers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="42">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">4</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="211c-fd09-e6f8-513b" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="27" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="7508-4e02-1ace-5dd2" name="Allied: Eldritch Vampires — Thralls" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="9572-108d-6e58-6c42" name="Thralls" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="42">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="6715-8107-08c9-0ced" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="28" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="70b0-0ff4-bcc6-71d1" name="Allied: Goblins &amp; Orcs — Archers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="fc01-c0ea-fee0-821d" name="Archers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="44">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">2d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">4</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="6289-1ff9-f0a0-e5a0" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="40" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="e9c6-7ec5-084b-6b08" name="Allied: Goblins &amp; Orcs — Warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="1593-23f1-81b4-79d5" name="Warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="44">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="aa91-4628-e7f6-8e16" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="28" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="074a-cdd9-253c-bae2" name="Allied: Goblins &amp; Orcs — Wolf riders" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="5c2c-7670-2f76-7860" name="Wolf riders" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="44">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="395a-9dca-5e31-3522" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="28" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="d372-e45f-cdd8-90f1" name="Allied: High Elves — Archers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="a0a2-2f8b-53fa-bec5" name="Archers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="46">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">2d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">4</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="3f4a-2eb0-6251-41a9" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="40" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="3e98-fb4b-1014-4063" name="Allied: High Elves — Knights" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="ce44-4d83-91eb-4af4" name="Knights" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="46">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">3d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Formed</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="0247-8b92-750b-f098" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="41" />
+      </costs>
+      <infoLinks>
+        <infoLink id="a179-69f0-ba3b-a0dc" name="Formed" hidden="false" type="rule" targetId="a823-1d3a-5f08-b8c2" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="ba2c-9ff6-e7d2-ff3c" name="Allied: High Elves — Warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="7a1a-ecb5-6f89-96fa" name="Warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="46">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="d012-43d4-71ef-7a29" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="28" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="8c1a-e6df-3576-947f" name="Allied: Hill Dwarves — Archers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="18e2-3f81-6322-c372" name="Archers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">2d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">4</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="47b7-defa-e514-2b01" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="44" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="ca25-9f3c-5f02-ecd8" name="Allied: Hill Dwarves — Warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="0369-26c5-3fac-ef77" name="Warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">3d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="e32b-b568-7e86-30ee" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="37" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="af78-a282-3e04-b919" name="Allied: Lizardmen — Lizardman hunters" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="520c-3fe7-e5a0-6580" name="Lizardman hunters" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="50">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">2d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">4</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="a6ef-08d1-f6e3-13ee" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="40" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="86ce-44cb-14dc-594a" name="Allied: Lizardmen — Lizardman warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="f1ce-549b-c1df-a1cf" name="Lizardman warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="50">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="8fd1-cecf-2246-3c5c" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="28" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="da15-fcd3-4cc5-fd02" name="Allied: Lizardmen — Newtmen hunters" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="e5fb-ac94-d6e1-a375" name="Newtmen hunters" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="50">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">3</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="c0bb-689b-e6d5-515a" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="24" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="10a2-7540-3c54-150a" name="Allied: Lizardmen — Newtmen warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="696b-8926-ab95-ac80" name="Newtmen warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="50">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="c04a-cbe9-a10d-5989" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="15" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="5bd0-a800-022f-c24e" name="Allied: Samurai Apes — Samurai archers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="0224-ef0d-d997-8ae7" name="Samurai archers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="52">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">2d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">4</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="c3db-eace-d3df-744a" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="44" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="6bb7-971c-6c88-7039" name="Allied: Samurai Apes — Samurai warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="7d83-618e-3c9f-01d6" name="Samurai warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="52">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="da4e-6b40-2928-607a" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="28" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="ed32-1407-3465-c5c7" name="Allied: Taurians — Centaur archers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="8c92-4f5a-15fe-7666" name="Centaur archers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="54">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">2d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">3</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Skirmish</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="e82e-cf31-20a6-6154" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="45" />
+      </costs>
+      <infoLinks>
+        <infoLink id="40ff-a42c-2350-0f19" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="f6cf-014d-40ce-2771" name="Allied: Taurians — Centaur knights" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="1176-dbc7-66ba-360f" name="Centaur knights" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="54">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Formed</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="c6f4-4e63-8fa3-0290" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="32" />
+      </costs>
+      <infoLinks>
+        <infoLink id="0205-3c65-c281-fd9a" name="Formed" hidden="false" type="rule" targetId="a823-1d3a-5f08-b8c2" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="e18b-99b5-035b-efbe" name="Allied: Taurians — Centaur warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="bc1b-3492-c497-46b6" name="Centaur warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="54">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">1</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="a9cb-5385-203b-61e8" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="32" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="54a5-9843-3788-9594" name="Allied: Taurians — Minotaur warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="2cd1-4991-439d-a486" name="Minotaur warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="54">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">3d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Fierce, Powerful</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="09a6-3fa4-b8e8-3889" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="61" />
+      </costs>
+      <infoLinks>
+        <infoLink id="4075-2bab-c233-3024" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="d253-823e-2848-79c0" name="Fierce" hidden="false" type="rule" targetId="0b40-8f83-f3d3-545f" />
+        <infoLink id="021d-5e96-4ed3-ca3d" name="Powerful" hidden="false" type="rule" targetId="adfa-fb14-2d85-5961" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="7044-49a4-718b-846e" name="Allied: Undead — Skeletal archers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="101f-66a2-3c55-15c6" name="Skeletal archers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">1d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">2d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">3</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">6</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Undead</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="8c6b-1782-fc56-66eb" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="58" />
+      </costs>
+      <infoLinks>
+        <infoLink id="c36a-e65d-55f9-2bbb" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="9372-8c50-3585-ac90" name="Undead" hidden="false" type="rule" targetId="5509-c240-e10d-54f5" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="1d16-f4d1-957c-fa77" name="Allied: Undead — Skeletal riders" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="9263-6cc2-80c2-2335" name="Skeletal riders" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">1d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">6</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Undead</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="2b04-3b69-c941-91b1" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="46" />
+      </costs>
+      <infoLinks>
+        <infoLink id="2dcd-487e-aee8-0c09" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="388f-ad4f-5162-4d37" name="Undead" hidden="false" type="rule" targetId="5509-c240-e10d-54f5" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="62b6-75f6-d24b-d013" name="Allied: Undead — Skeletal warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="d0e6-359b-3eb7-4743" name="Skeletal warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">1d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">6</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Undead</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="8256-2c96-05bc-9ce0" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="34" />
+      </costs>
+      <infoLinks>
+        <infoLink id="95db-ee35-80e2-e5f6" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="db08-4c3b-9807-cd85" name="Undead" hidden="false" type="rule" targetId="5509-c240-e10d-54f5" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="510e-e390-4739-556e" name="Allied: Undead — Zombies" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="998d-a4fe-8abb-07ed" name="Zombies" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="56">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">1d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">6</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fear, Undead</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="b9bf-3e77-8991-13bb" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="40" />
+      </costs>
+      <infoLinks>
+        <infoLink id="822e-9ce2-c1fa-029c" name="Fear" hidden="false" type="rule" targetId="189b-641b-a4f2-5961" />
+        <infoLink id="1adb-465f-cc22-c4a8" name="Undead" hidden="false" type="rule" targetId="5509-c240-e10d-54f5" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="ff5c-3cdd-26ba-038b" name="Allied: Wood Elves — Archers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="a110-8607-55c9-6701" name="Archers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="58">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">2d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">4</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="f207-8c45-1bfb-b05c" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="40" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="c7e2-5835-b9ff-7bb1" name="Allied: Wood Elves — Warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="ec7d-47e1-8faa-aa3d" name="Warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="58">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="fdb7-e1c3-02cc-5b5f" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="28" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="f5c8-5eab-79b2-c47e" name="Allied: Wood Elves — Wild riders" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="9786-8194-433f-9599" name="Wild riders" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e074-a1b5-83b9-0fd2" page="58">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">1</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">3d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="ff67-f639-a774-0816" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="45" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="356b-e83b-f446-ea99" name="Allied: Angmar — Orc archers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="ba31-b600-ce31-8f2f" name="Orc archers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e0b3-21bc-d1ba-5514" page="4">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">4</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="87fa-787b-675c-9cbc" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="27" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="3495-43e3-cb00-4e2d" name="Allied: Angmar — Orc skirmishers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="8f1d-b07f-bdd7-4f2d" name="Orc skirmishers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e0b3-21bc-d1ba-5514" page="4">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">2</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Skirmish</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="7110-cdde-98e0-3307" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="29" />
+      </costs>
+      <infoLinks>
+        <infoLink id="ae83-29ae-c53a-1b4b" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="d3ce-5ac9-6deb-3eb5" name="Allied: Angmar — Orc warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="cba5-6360-25e1-7d34" name="Orc warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="e0b3-21bc-d1ba-5514" page="4">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="9c91-9bcd-99c0-712b" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="21" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="6e1c-9983-89f6-d097" name="Allied: Dunlendings — Long spear warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="f639-92cd-42da-5061" name="Long spear warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="9f64-11dc-6e21-582a" page="6">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">1d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">3d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Formed</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="449b-f6ed-9ed6-b810" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="29" />
+      </costs>
+      <infoLinks>
+        <infoLink id="843f-59de-e337-1f95" name="Formed" hidden="false" type="rule" targetId="a823-1d3a-5f08-b8c2" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="f5b2-07e2-5c72-04e1" name="Allied: Dunlendings — Scouts on horses" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="7b7a-e162-d514-5ad2" name="Scouts on horses" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="9f64-11dc-6e21-582a" page="6">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">3d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">1</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Skirmish</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="bd5b-65b3-49fb-5b9c" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="34" />
+      </costs>
+      <infoLinks>
+        <infoLink id="f973-d001-fadd-b614" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="c0c6-35e2-ea4d-3f54" name="Allied: Dunlendings — Scouts — RA 1" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="fbdf-0a52-2336-cefb" name="Scouts — RA 1" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="9f64-11dc-6e21-582a" page="6">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">1</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Skirmish</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="54a3-31fc-3039-cdde" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="26" />
+      </costs>
+      <infoLinks>
+        <infoLink id="b2ef-1e32-3ce6-07b3" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="8d12-5949-dbee-a651" name="Allied: Dunlendings — Scouts — RA 2" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="1c87-2fdd-fb97-d6a7" name="Scouts — RA 2" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="9f64-11dc-6e21-582a" page="6">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">2</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Skirmish</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="27cb-f638-7cd7-c98b" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="29" />
+      </costs>
+      <infoLinks>
+        <infoLink id="99df-291a-b2ef-323d" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="43b8-9b34-1de3-8966" name="Allied: Dunlendings — Warriors — Javelins" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="8230-ca1b-7f18-785a" name="Warriors — Javelins" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="9f64-11dc-6e21-582a" page="6">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">1</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="b5c7-48b0-da81-c763" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="28" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="168c-e467-dcca-436d" name="Allied: Dunlendings — Warriors — Spears" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="0b04-8017-f937-9bfc" name="Warriors — Spears" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="9f64-11dc-6e21-582a" page="6">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="3a16-12f8-c6cd-c2a3" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="24" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="a588-fb1f-28ec-a7ac" name="Allied: Easterlings of Rhûn — Archers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="78ed-c9e2-a9d8-25a0" name="Archers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ebb7-0e1c-ebe5-517e" page="8">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">2d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">4</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="a13e-c20d-ea6a-8a5a" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="40" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="f0f2-5ca7-ec0d-3d4b" name="Allied: Easterlings of Rhûn — Infantry" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="c778-45dc-3973-7b2e" name="Infantry" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ebb7-0e1c-ebe5-517e" page="8">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="9b72-35e7-5f0f-83a6" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="28" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="9d4e-9717-4123-1a2e" name="Allied: Easterlings of Rhûn — Skirmishing archers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="d440-59de-3e7f-8ea5" name="Skirmishing archers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="ebb7-0e1c-ebe5-517e" page="8">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">3</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Skirmish</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="766a-aaba-a66d-eec3" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="32" />
+      </costs>
+      <infoLinks>
+        <infoLink id="5bac-35d9-bca5-a291" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="f174-6066-5c3b-1026" name="Allied: Goblin Tribes — Archers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="b636-df69-5e24-c06d" name="Archers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="fc82-368d-d2cb-5fd5" page="10">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">4</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="110b-661d-a7f4-f71e" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="27" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="84b4-9477-6063-6345" name="Allied: Goblin Tribes — Skirmishers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="7b20-2f50-8543-be12" name="Skirmishers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="fc82-368d-d2cb-5fd5" page="10">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">2</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Skirmish</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="1bd6-4d67-f377-776f" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="29" />
+      </costs>
+      <infoLinks>
+        <infoLink id="bf5b-4fc4-3047-352a" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="d125-2070-ae7b-77ea" name="Allied: Goblin Tribes — Warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="880a-d832-0ea8-7dfd" name="Warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="fc82-368d-d2cb-5fd5" page="10">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="4494-c0bf-eb13-976d" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="21" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="c32d-75aa-e8a3-b89d" name="Allied: Goblin Tribes — Wolf riders" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="61d6-f6e9-2b4a-9f7e" name="Wolf riders" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="fc82-368d-d2cb-5fd5" page="10">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Fierce, Skirmish</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="7e25-a664-e3d8-9053" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="28" />
+      </costs>
+      <infoLinks>
+        <infoLink id="f420-826c-d5e9-258e" name="Fierce" hidden="false" type="rule" targetId="0b40-8f83-f3d3-545f" />
+        <infoLink id="3fd2-cfde-d49c-16d4" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="c76f-b69c-ca97-0da2" name="Allied: Haradrim — Archers — Foot" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="eba6-67a7-08a8-63d1" name="Archers — Foot" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="c9c4-0051-41f3-582b" page="14">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">2d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">4</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="c155-4440-c24b-d38b" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="30" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="cd8d-f8cc-3efb-7bbb" name="Allied: Haradrim — Archers — Skirmishers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="12b8-72df-383a-22e5" name="Archers — Skirmishers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="c9c4-0051-41f3-582b" page="14">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">3</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Skirmish</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="72c8-ce29-3e0d-6c8e" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="29" />
+      </costs>
+      <infoLinks>
+        <infoLink id="6b41-f733-34fc-0c8b" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="9154-b4ba-ece2-1df7" name="Allied: Haradrim — Cavalry" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="f687-78a1-9c81-71db" name="Cavalry" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="c9c4-0051-41f3-582b" page="14">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="b49f-5e13-8b33-ed81" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="28" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="9fca-1684-4e8e-f8ad" name="Allied: Haradrim — Light cavalry" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="4dda-0f49-f2df-50c6" name="Light cavalry" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="c9c4-0051-41f3-582b" page="14">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">1</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Skirmish</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="74cc-816c-308d-20f9" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="29" />
+      </costs>
+      <infoLinks>
+        <infoLink id="6e96-729d-6c50-a67e" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="b33e-9b43-8d5f-2260" name="Allied: Isengard — Orc warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="f40b-e85f-4bf2-1cfb" name="Orc warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="465e-f903-0d50-54b6" page="16">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="21f4-98b0-a7e6-2487" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="28" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="2a0e-08be-ff7d-4f46" name="Allied: Isengard — Uruk-hai" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="502b-0359-37d3-70e8" name="Uruk-hai" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="465e-f903-0d50-54b6" page="16">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">2</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Swift</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="acd3-1cfa-6f60-c6ed" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="41" />
+      </costs>
+      <infoLinks>
+        <infoLink id="0d16-8466-47a4-ded6" name="Swift" hidden="false" type="rule" targetId="75eb-885d-7ac1-52e1" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="f97d-851d-decf-8748" name="Allied: Isengard — Wild men" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="9c00-89e6-c5cb-074e" name="Wild men" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="465e-f903-0d50-54b6" page="16">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Hill walkers</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="0892-a528-dabf-2a5e" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="29" />
+      </costs>
+      <infoLinks>
+        <infoLink id="5ba3-f8b3-14a9-c2fb" name="Hill walkers" hidden="false" type="rule" targetId="75c4-6d37-a1e5-9b02" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="1c10-609d-3a5a-914c" name="Allied: Khazâd — Warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="98e8-bf29-5292-8daf" name="Warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="5520-5158-2a2f-5b15" page="18">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">1</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">3d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="9363-8406-1842-f120" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="41" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="3a0e-421f-d52c-b006" name="Allied: Laiquendi Elves — Archers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="adaa-edad-8f66-2fcf" name="Archers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="5172-b14f-61d4-562d" page="20">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">2d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">4</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Forest walkers</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="ba45-5dba-36cf-edc2" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="45" />
+      </costs>
+      <infoLinks>
+        <infoLink id="a45f-07d1-a198-12fd" name="Forest walkers" hidden="false" type="rule" targetId="effc-e175-075b-5037" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="f964-869e-d1a4-02db" name="Allied: Laiquendi Elves — Scouts" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="52b6-784a-7c5c-fd4c" name="Scouts" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="5172-b14f-61d4-562d" page="20">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">2</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Forest walkers, Skirmish</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="fe1e-aa45-4a84-9b30" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="34" />
+      </costs>
+      <infoLinks>
+        <infoLink id="8fee-1deb-3631-1bf0" name="Forest walkers" hidden="false" type="rule" targetId="effc-e175-075b-5037" />
+        <infoLink id="9ce0-adfb-f4b4-c66a" name="Skirmish" hidden="false" type="rule" targetId="697b-5ccc-9bd9-5d4f" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="4b86-477d-e492-4d91" name="Allied: Laiquendi Elves — Warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="2283-f296-01c0-af31" name="Warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="5172-b14f-61d4-562d" page="20">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Forest walkers</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="1d63-083e-e8e1-ef73" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="33" />
+      </costs>
+      <infoLinks>
+        <infoLink id="c550-ef2b-021d-b035" name="Forest walkers" hidden="false" type="rule" targetId="effc-e175-075b-5037" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="df77-518e-6234-04e2" name="Allied: Mordor — Orc archers" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="b967-7e3a-e908-06cc" name="Orc archers" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="cf16-6616-c416-5d9a" page="22">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">1d6</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">3</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">1d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">1d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="7d8d-7eb6-5c4a-36b0" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="24" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="fdf5-44fa-2b49-1439" name="Allied: Mordor — Orc warriors" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="bc98-9039-bd36-d539" name="Orc warriors" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="cf16-6616-c416-5d9a" page="22">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">1</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">3</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="b03e-8f48-cac3-b6de" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="21" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="d565-8208-6bf3-c940" name="Allied: Rohan — Riders" type="unit" hidden="false" collective="false" import="true">
+      <profiles>
+        <profile id="ad37-fb78-6f09-8710" name="Riders" hidden="false" typeId="4382-6da2-ee53-5398" typeName="Unit" publicationId="6b45-015b-3e98-5d35" page="24">
+          <characteristics>
+            <characteristic name="CP/MP" typeId="b2ed-219e-0461-ed4f">-</characteristic>
+            <characteristic name="MT" typeId="7dbd-d9ab-5849-52ff">2d6</characteristic>
+            <characteristic name="MV" typeId="7c5f-fd8e-74eb-ccb0">2</characteristic>
+            <characteristic name="SH" typeId="10b2-a5e1-78ce-6bd4">-</characteristic>
+            <characteristic name="RA" typeId="b61f-d033-f928-87f2">-</characteristic>
+            <characteristic name="ML" typeId="991f-9f38-f25a-c335">2d6</characteristic>
+            <characteristic name="PR" typeId="64dc-cb1f-5b42-6eb4">2d6</characteristic>
+            <characteristic name="MO" typeId="180c-5bd4-a7cd-0e3e">4</characteristic>
+            <characteristic name="Notes" typeId="2710-22c1-de58-116c">Formed</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="b43c-531f-7959-f148" name="Optional Units" targetId="2293-05e4-0bf1-fba8" primary="true" hidden="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="78cb-7318-bcb7-bcf0" value="32" />
+      </costs>
+      <infoLinks>
+        <infoLink id="4b22-95e7-d871-93e6" name="Formed" hidden="false" type="rule" targetId="a823-1d3a-5f08-b8c2" />
       </infoLinks>
     </selectionEntry>
   </selectionEntries>

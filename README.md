@@ -1,11 +1,11 @@
-# Warband — New Recruit data (v3.1)
+# Warband — New Recruit data (v3.2)
 
 A standalone game system, previously named Dwarven Armies. All existing game-system and catalogue IDs remain stable; the game selector now displays **Warband**. No dependencies on other projects or repositories.
 
 ## Install or update
 
 1. In New Recruit, open **Games** (MySystems), choose **Add games**, and **Add from GitHub**.
-2. Enter `https://github.com/pjod1995/Dwarven-Armies-New-Recruit`.
+2. Enter `https://github.com/pjod1995/Warband-New-Recruit`.
 3. Select **Warband** and create a new roster. Existing users can refresh their installed game data.
 4. Select the army catalogue, labelled **Fantasy: [army]** or **Middle-earth: [army]**. The prefixes sort and separate the two ranges in the faction picker; one Army force per roster is the supported structure.
 5. The default roster limit is 500 pts, editable in list settings.
@@ -39,7 +39,7 @@ A standalone game system, previously named Dwarven Armies. All existing game-sys
 | Undead | Fantasy | 18 | 22 |
 | Wood Elves | Fantasy | 12 | 15 |
 
-Faction catalogue display names now carry their range prefix. Catalogue IDs, unit IDs, stats, options, spells and points are unchanged.
+Faction catalogue display names carry their range prefix. In v3.2 each faction includes allied versions of all Core units from the other 23 army lists, in Optional Units. Original catalogue IDs, unit IDs, stats, upgrades, spells and points are unchanged.
 
 All twelve original Fantasy armies, the Amazons supplement, and all eleven *Armies of the War of the Ring* (2016) lists. Total: 24 army catalogues, 430 selectable profiles and 156 spell reference entries, including the distinct Gandalf list in Gondor and Rohan. All eight stat columns and printed Notes, eligible unambiguous upgrades, and 20 core special abilities are represented. Casting spells does not cost army roster points.
 
@@ -54,7 +54,7 @@ The source rulebook specifies the following for a 500-point army (p. 35):
 - Optional units at most 200 points.
 - Upgrade costs count toward the owning unit and category limits.
 
-The points limit is editable; the category limits are currently fixed at the printed 500-point composition thresholds. Mixed-army allies and mercenaries (p. 35) are **not** implemented in this release. Use the standalone army catalogues; do not assume the builder validates allied contingents.
+The points limit is editable; the category limits are currently fixed at the printed 500-point composition thresholds. Allies and mercenaries (p. 35) are implemented. In Optional Units, choose an entry labelled **Allied: [source faction] — [unit]**. All 75 original Core profiles are available to other army lists, including across the Fantasy and Middle-earth ranges. A roster cannot recruit its own Core units as allies. Allied units keep their original base points, characteristics and inherent special abilities but have no selectable upgrades, including free upgrades. They share the main army’s 200-point Optional limit and do not contribute to its 200-point Core minimum. No commanders, magic users or Optional profiles can be recruited as allies. They count as friendly units of the main army during play and may receive command points. The original units in the main faction retain their normal upgrade choices.
 
 Where the lists state alternative options, they are mutually exclusive; where an exclusive branch includes a number of optional abilities, combinations are represented as a single selection for the appropriate summed cost. Free options are selectable, not automatically applied. Hero is capped at one where the list gives a single army-wide pool. Dragon knights can separately buy Hero per unit; the Eldritch Vampire list gives Lesser vampires access to Hero per unit and specifies no army-wide pool.
 
@@ -71,7 +71,7 @@ Where the lists state alternative options, they are mutually exclusive; where an
 
 ## Validation
 
-Offline checks verify all 24 army-catalogue XML files, IDs, references, printed unit characteristics/points for all eleven Middle-earth lists, option eligibility and costs, the distinct Gandalf and ordinary wizard spell lists, and the 500-point default. Prior Fantasy and Khazâd IDs remain stable. Live New Recruit import, every UI constraint, and roster output have not been independently tested in this release.
+Offline checks verify all 24 army-catalogue XML files, IDs, references, printed unit characteristics/points for all eleven Middle-earth lists, option eligibility and costs, the distinct Gandalf and ordinary wizard spell lists, and the 500-point default. Prior faction and entry IDs remain stable. v3.2 additionally validates all 1,725 allied entries against their source Core profiles, including unique IDs, original base stats/costs/innate rules, Optional category membership, and the absence of selectable upgrades. The game-system category constraints are unchanged.
 
 Publisher rulebook information: https://www.pendraken.co.uk/rules-warband
 New Recruit import guidance: https://www.newrecruit.eu/tutorials/data
